@@ -5,7 +5,14 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇩🇪 德国 01 (移动家宽)|cp甄选
-  server: 8.209.117.187
+  server: 47.254.170.95
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇩🇪 德国 02 (移动家宽)|cp甄选
+  server: 47.254.128.109
   port: 443
   udp: true
   type: ss
@@ -17,11 +24,13 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇩🇪 德国 01 (移动家宽)|cp甄选
+  - 🇩🇪 德国 02 (移动家宽)|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇩🇪 德国 01 (移动家宽)|cp甄选
+  - 🇩🇪 德国 02 (移动家宽)|cp甄选
 rules:
 - MATCH,PROXIES

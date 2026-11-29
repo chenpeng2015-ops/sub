@@ -6,6 +6,18 @@
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 01|cp甄选",
+      "server": "89.167.80.209",
+      "server_port": 443,
+      "uuid": "87bd811a-09d0-4eb8-a391-2d3b739ab4c3",
+      "tls": {
+        "enabled": true,
+        "server_name": "edge-test-01.arrowinout.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 02|cp甄选",
       "server": "83.143.112.79",
       "server_port": 443,
       "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
@@ -26,7 +38,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 02|cp甄选",
+      "tag": "🇫🇮 芬兰 03|cp甄选",
       "server": "201.58.176.19",
       "server_port": 443,
       "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
@@ -43,18 +55,6 @@
           "public_key": "LkXRut71yrHguNpmKfCrLITrAxk7amJiI2npZ4jRYx8",
           "short_id": "06df4d3e93672c24"
         }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 03|cp甄选",
-      "server": "89.167.80.209",
-      "server_port": 443,
-      "uuid": "87bd811a-09d0-4eb8-a391-2d3b739ab4c3",
-      "tls": {
-        "enabled": true,
-        "server_name": "edge-test-01.arrowinout.com",
-        "insecure": false
       }
     },
     {

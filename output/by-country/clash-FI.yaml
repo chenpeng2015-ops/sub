@@ -5,6 +5,15 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇫🇮 芬兰 01|cp甄选
+  server: 89.167.80.209
+  port: 443
+  udp: true
+  type: vless
+  uuid: 87bd811a-09d0-4eb8-a391-2d3b739ab4c3
+  tls: true
+  servername: edge-test-01.arrowinout.com
+  skip-cert-verify: false
+- name: 🇫🇮 芬兰 02|cp甄选
   server: 83.143.112.79
   port: 443
   udp: true
@@ -17,7 +26,7 @@ proxies:
     short-id: c9899c71959d69e4
   servername: lesson10.schoolpizorbz.xyz
   client-fingerprint: firefox
-- name: 🇫🇮 芬兰 02|cp甄选
+- name: 🇫🇮 芬兰 03|cp甄选
   server: 201.58.176.19
   port: 443
   udp: true
@@ -30,15 +39,6 @@ proxies:
     short-id: 06df4d3e93672c24
   servername: lesson9.schoolpizorbz.xyz
   client-fingerprint: chrome
-- name: 🇫🇮 芬兰 03|cp甄选
-  server: 89.167.80.209
-  port: 443
-  udp: true
-  type: vless
-  uuid: 87bd811a-09d0-4eb8-a391-2d3b739ab4c3
-  tls: true
-  servername: edge-test-01.arrowinout.com
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select

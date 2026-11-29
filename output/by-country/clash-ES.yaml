@@ -12,6 +12,13 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: qItG8SueYQcP
 - name: 🇪🇸 西班牙 02|cp甄选
+  server: 85.155.226.213
+  port: 2089
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: R02KmzzSD7PeZ_DosF87xZ7zIn8jLtyP
+- name: 🇪🇸 西班牙 03|cp甄选
   server: 196.199.122.2
   port: 443
   udp: true
@@ -23,7 +30,7 @@ proxies:
     public-key: ZSmetD4e9QG5CiXhniHg5HJB68L4kwbgAkJmMHtVwEE
     short-id: 42426c882c5fcd41
   servername: 7aa271t.es1.h1clayd.click
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -31,6 +38,7 @@ proxy-groups:
   - AUTO
   - 🇪🇸 西班牙 01|cp甄选
   - 🇪🇸 西班牙 02|cp甄选
+  - 🇪🇸 西班牙 03|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -38,5 +46,6 @@ proxy-groups:
   proxies:
   - 🇪🇸 西班牙 01|cp甄选
   - 🇪🇸 西班牙 02|cp甄选
+  - 🇪🇸 西班牙 03|cp甄选
 rules:
 - MATCH,PROXIES
