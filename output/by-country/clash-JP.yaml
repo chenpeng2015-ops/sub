@@ -5,26 +5,42 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇯🇵 日本 01|cp甄选
-  server: 149.22.87.241
-  port: 443
+  server: 57.129.130.57
+  port: 52014
   udp: true
-  type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
+  type: vless
+  uuid: 201e0019-2e79-4147-8a09-e510d630abeb
+  tls: true
+  servername: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
 - name: 🇯🇵 日本 02|cp甄选
-  server: 8.216.7.48
+  server: 57.129.130.10
+  port: 52014
+  udp: true
+  type: vless
+  uuid: bca740c6-6704-48ba-99da-7d7a31768d73
+  tls: true
+  servername: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
+- name: 🇯🇵 日本 03|cp甄选
+  server: 47.74.9.21
   port: 5555
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: '123456'
-- name: 🇯🇵 日本 03|cp甄选
-  server: 149.22.87.204
-  port: 443
-  udp: true
-  type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
 - name: 🇯🇵 日本 04|cp甄选
   server: 149.22.87.240
   port: 443
@@ -33,6 +49,72 @@ proxies:
   cipher: aes-128-gcm
   password: shadowsocks
 - name: 🇯🇵 日本 05|cp甄选
+  server: 149.22.87.241
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: 🇯🇵 日本 06|cp甄选
+  server: 8.216.9.154
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 07|cp甄选
+  server: 129.153.71.28
+  port: 28863
+  udp: true
+  type: vless
+  uuid: b3a15df4-c8ad-4e98-b427-7a679aee2b18
+  tls: true
+  servername: 8n9qi6t-owl.gevc9s4n60cc3wzcmwhjyezydpmbchocxp.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 8n9qi6t-owl.gevc9s4n60cc3wzcmwhjyezydpmbchocxp.workers.dev
+- name: 🇯🇵 日本 08|cp甄选
+  server: 79.137.199.52
+  port: 21
+  udp: true
+  type: vless
+  uuid: 763e2ddd-c830-4f4f-801c-f6f2c3418d4f
+  tls: true
+  servername: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
+- name: 🇯🇵 日本 09|cp甄选
+  server: 147.45.42.73
+  port: 20443
+  udp: true
+  type: vless
+  uuid: f293db4d-7ab1-4faf-bb15-89540d8709cb
+  tls: true
+  servername: 8n9qi6t-owl.gevc9s4n60cc3wzcmwhjyezydpmbchocxp.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: 8n9qi6t-owl.gevc9s4n60cc3wzcmwhjyezydpmbchocxp.workers.dev
+- name: 🇯🇵 日本 10|cp甄选
+  server: 8.216.11.25
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 11|cp甄选
   server: 8.209.247.109
   port: 443
   udp: true
@@ -40,7 +122,7 @@ proxies:
   password: usqmqUKJFIlCmvkCNSY64L3k
   sni: bing.com
   skip-cert-verify: true
-- name: 🇯🇵 日本 06|cp甄选
+- name: 🇯🇵 日本 12|cp甄选
   server: 172.237.14.205
   port: 443
   udp: true
@@ -57,7 +139,7 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 07|cp甄选
+- name: 🇯🇵 日本 13|cp甄选
   server: 172.237.27.143
   port: 443
   udp: true
@@ -74,7 +156,7 @@ proxies:
     path: /ws
     headers:
       Host: itunes.apple.com
-- name: 🇯🇵 日本 08|cp甄选
+- name: 🇯🇵 日本 14|cp甄选
   server: 168.138.43.75
   port: 80
   udp: true
@@ -85,8 +167,52 @@ proxies:
   network: ws
   ws-opts:
     path: /cctv13.m3u8
-- name: 🇯🇵 日本 09|cp甄选
-  server: 104.21.70.228
+- name: 🇯🇵 日本 15|cp甄选
+  server: 149.22.87.204
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: 🇯🇵 日本 16|cp甄选
+  server: 84.22.150.39
+  port: 7443
+  udp: true
+  type: vless
+  uuid: 9d5cbb90-876b-448d-9874-27ab35bae6e7
+  tls: true
+  servername: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: woc0zvrf11w2endu.dphdlc1u77bs3y4kvussbuap4p576f1ws7igthq8zbf3.workers.dev
+- name: 🇯🇵 日本 17|cp甄选
+  server: 47.74.40.77
+  port: 5555
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+- name: 🇯🇵 日本 18|cp甄选
+  server: 45.77.241.190
+  port: 8441
+  udp: true
+  type: vless
+  uuid: 3011e40c-228f-4f2e-9dbf-5b256887e071
+  tls: true
+  servername: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
+- name: 🇯🇵 日本 19|cp甄选
+  server: 162.159.254.3
   port: 443
   udp: true
   type: vless
@@ -100,14 +226,6 @@ proxies:
     path: /tyxyws
     headers:
       Host: jp3.yohototo.top
-- name: 🇯🇵 日本 10|cp甄选
-  server: 8.211.175.236
-  port: 8443
-  udp: true
-  type: hysteria2
-  password: u63SxILNwtrQZ7Y1ZrFaZfsA
-  sni: bing.com
-  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -123,6 +241,15 @@ proxy-groups:
   - 🇯🇵 日本 08|cp甄选
   - 🇯🇵 日本 09|cp甄选
   - 🇯🇵 日本 10|cp甄选
+  - 🇯🇵 日本 11|cp甄选
+  - 🇯🇵 日本 12|cp甄选
+  - 🇯🇵 日本 13|cp甄选
+  - 🇯🇵 日本 14|cp甄选
+  - 🇯🇵 日本 15|cp甄选
+  - 🇯🇵 日本 16|cp甄选
+  - 🇯🇵 日本 17|cp甄选
+  - 🇯🇵 日本 18|cp甄选
+  - 🇯🇵 日本 19|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -138,5 +265,14 @@ proxy-groups:
   - 🇯🇵 日本 08|cp甄选
   - 🇯🇵 日本 09|cp甄选
   - 🇯🇵 日本 10|cp甄选
+  - 🇯🇵 日本 11|cp甄选
+  - 🇯🇵 日本 12|cp甄选
+  - 🇯🇵 日本 13|cp甄选
+  - 🇯🇵 日本 14|cp甄选
+  - 🇯🇵 日本 15|cp甄选
+  - 🇯🇵 日本 16|cp甄选
+  - 🇯🇵 日本 17|cp甄选
+  - 🇯🇵 日本 18|cp甄选
+  - 🇯🇵 日本 19|cp甄选
 rules:
 - MATCH,PROXIES
