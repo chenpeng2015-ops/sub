@@ -4,24 +4,25 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇩 印尼 01|cp甄选
-  server: 8.215.79.72
-  port: 443
+- name: 🇲🇽 墨西哥 01|cp甄选
+  server: 38.60.224.173
+  port: 32153
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: amazonskr05
+  type: vmess
+  uuid: 5cf1f470-3f70-4589-a2a4-4657ea3a1edf
+  alterId: 0
+  cipher: auto
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇮🇩 印尼 01|cp甄选
+  - 🇲🇽 墨西哥 01|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇩 印尼 01|cp甄选
+  - 🇲🇽 墨西哥 01|cp甄选
 rules:
 - MATCH,PROXIES
