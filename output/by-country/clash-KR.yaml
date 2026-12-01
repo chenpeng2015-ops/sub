@@ -13,6 +13,13 @@ proxies:
   alterId: 0
   cipher: auto
 - name: 🇰🇷 韩国 02|cp甄选
+  server: 218.237.185.234
+  port: 4652
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: qwerREWQ@@
+- name: 🇰🇷 韩国 03|cp甄选
   server: 140.238.2.250
   port: 443
   udp: true
@@ -20,32 +27,7 @@ proxies:
   uuid: 41a7089a-040b-4538-8b8d-010902405bde
   alterId: 0
   cipher: auto
-- name: 🇰🇷 韩国 03|cp甄选
-  server: 152.69.226.63
-  port: 25555
-  udp: true
-  type: vless
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  network: ws
-  ws-opts:
-    path: /
 - name: 🇰🇷 韩国 04|cp甄选
-  server: 152.67.200.82
-  port: 50160
-  udp: true
-  type: hysteria2
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  sni: t.me
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 05|cp甄选
-  server: 152.69.231.175
-  port: 50160
-  udp: true
-  type: hysteria2
-  password: 1beb216e3f60aea9555dae60d219a5ca
-  sni: 152.69.231.175
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 06|cp甄选
   server: 132.226.226.189
   port: 50160
   udp: true
@@ -53,7 +35,7 @@ proxies:
   password: 1671a252e2a97dc2bda4e515475931da
   sni: 132.226.226.189
   skip-cert-verify: true
-- name: 🇰🇷 韩国 07|cp甄选
+- name: 🇰🇷 韩国 05|cp甄选
   server: 132.145.80.230
   port: 80
   udp: true
@@ -64,9 +46,32 @@ proxies:
   network: ws
   ws-opts:
     path: /cctv13.m3u8
-    headers:
-      Host: 132.145.80.230
+- name: 🇰🇷 韩国 06|cp甄选
+  server: 152.69.231.175
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: 1beb216e3f60aea9555dae60d219a5ca
+  sni: 152.69.231.175
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 07|cp甄选
+  server: 152.70.237.123
+  port: 2053
+  udp: true
+  type: hysteria2
+  password: maintell
+  sni: bing.com
+  skip-cert-verify: true
 - name: 🇰🇷 韩国 08|cp甄选
+  server: 152.69.226.63
+  port: 25555
+  udp: true
+  type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇰🇷 韩国 09|cp甄选
   server: 193.122.106.29
   port: 20000
   udp: true
@@ -76,36 +81,75 @@ proxies:
   skip-cert-verify: false
   obfs: salamander
   obfs-password: C0DD7bgChaltqnh/T2az6ijM
-- name: 🇰🇷 韩国 09|cp甄选
-  server: 152.70.237.123
+- name: 🇰🇷 韩国 10|cp甄选
+  server: 151.245.106.49
   port: 2053
   udp: true
-  type: hysteria2
-  password: maintell
-  sni: bing.com
+  type: vless
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
+  tls: true
+  reality-opts:
+    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
+    short-id: c78cf8492031bfb0
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇰🇷 韩国 11|cp甄选
+  server: 162.159.130.234
+  port: 443
+  udp: true
+  type: vless
+  uuid: 0e0582c8-4a9a-48eb-b877-b463a6ec38f1
+  tls: true
+  servername: realistic-artist-settled-ladder.trycloudflare.com
   skip-cert-verify: true
-- name: 🇰🇷 韩国 10|cp甄选
+  network: ws
+  ws-opts:
+    path: /vl-0e0582c8
+    headers:
+      Host: realistic-artist-settled-ladder.trycloudflare.com
+- name: 🇰🇷 韩国 12|cp甄选
+  server: 140.245.78.119
+  port: 8443
+  udp: true
+  type: vless
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  tls: true
+  servername: senflarelink-node-4ov84o.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /flow=
+    headers:
+      Host: senflarelink-node-4ov84o.pages.dev
+- name: 🇰🇷 韩国 13|cp甄选
   server: 211.178.105.134
   port: 6123
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: qwerREWQ@@
-- name: 🇰🇷 韩国 11|cp甄选
-  server: 43.164.191.170
+- name: 🇰🇷 韩国 14|cp甄选
+  server: 152.67.200.82
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  sni: speedtest.tinkoff.ru
+  skip-cert-verify: true
+- name: 🇰🇷 韩国 15|cp甄选
+  server: 43.155.208.90
   port: 443
   udp: true
   type: vless
-  uuid: db906786-8c49-4b17-9182-cea680ef954d
+  uuid: 21096a6d-88df-49c7-8882-d09e73b4da95
+  flow: xtls-rprx-vision
   tls: true
-  servername: krd.80782636.xyz
-  skip-cert-verify: false
+  reality-opts:
+    public-key: J2yp_4F_8h4hHTntLf3URZRrdScOhOPOt1ct9LZJ5n4
+    short-id: 9cab9354c40d5f68
+  servername: w.fugui.us
   client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /kw7x2mq9
-    headers:
-      Host: krd.80782636.xyz
 proxy-groups:
 - name: PROXIES
   type: select
@@ -122,6 +166,10 @@ proxy-groups:
   - 🇰🇷 韩国 09|cp甄选
   - 🇰🇷 韩国 10|cp甄选
   - 🇰🇷 韩国 11|cp甄选
+  - 🇰🇷 韩国 12|cp甄选
+  - 🇰🇷 韩国 13|cp甄选
+  - 🇰🇷 韩国 14|cp甄选
+  - 🇰🇷 韩国 15|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -138,5 +186,9 @@ proxy-groups:
   - 🇰🇷 韩国 09|cp甄选
   - 🇰🇷 韩国 10|cp甄选
   - 🇰🇷 韩国 11|cp甄选
+  - 🇰🇷 韩国 12|cp甄选
+  - 🇰🇷 韩国 13|cp甄选
+  - 🇰🇷 韩国 14|cp甄选
+  - 🇰🇷 韩国 15|cp甄选
 rules:
 - MATCH,PROXIES
