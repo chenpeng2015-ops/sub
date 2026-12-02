@@ -5,13 +5,13 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇰🇿 哈萨克斯坦 01|cp甄选",
-      "server": "38.107.234.57",
-      "server_port": 8443,
-      "uuid": "2424febb-43cb-488d-bdd1-401e923c8e48",
+      "tag": "🇰🇷 韩国 01 (家宽)|cp甄选",
+      "server": "188.114.97.1",
+      "server_port": 443,
+      "uuid": "7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311",
       "tls": {
         "enabled": true,
-        "server_name": "3h-kazakhstan1.09vpn.com",
+        "server_name": "orc.a56.me",
         "insecure": false,
         "utls": {
           "enabled": true,
@@ -20,9 +20,9 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/vless/",
+        "path": "/cdnws",
         "headers": {
-          "Host": "3h-kazakhstan1.09vpn.com"
+          "Host": "orc.a56.me"
         }
       }
     },
@@ -31,14 +31,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇿 哈萨克斯坦 01|cp甄选"
+        "🇰🇷 韩国 01 (家宽)|cp甄选"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇿 哈萨克斯坦 01|cp甄选"
+        "🇰🇷 韩国 01 (家宽)|cp甄选"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

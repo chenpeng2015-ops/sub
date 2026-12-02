@@ -4,32 +4,32 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇿 哈萨克斯坦 01|cp甄选
-  server: 38.107.234.57
-  port: 8443
+- name: 🇰🇷 韩国 01 (家宽)|cp甄选
+  server: 188.114.97.1
+  port: 443
   udp: true
   type: vless
-  uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
+  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
   tls: true
-  servername: 3h-kazakhstan1.09vpn.com
+  servername: orc.a56.me
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /vless/
+    path: /cdnws
     headers:
-      Host: 3h-kazakhstan1.09vpn.com
+      Host: orc.a56.me
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇰🇿 哈萨克斯坦 01|cp甄选
+  - 🇰🇷 韩国 01 (家宽)|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇿 哈萨克斯坦 01|cp甄选
+  - 🇰🇷 韩国 01 (家宽)|cp甄选
 rules:
 - MATCH,PROXIES
