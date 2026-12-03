@@ -5,21 +5,21 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇷 韩国 01|cp甄选
-  server: 211.178.105.134
-  port: 6123
+  server: 146.56.112.110
+  port: 8888
   udp: true
-  type: ss
-  cipher: aes-256-cfb
-  password: qwerREWQ@@
+  type: vmess
+  uuid: e7c302f3-90d6-42dd-9d7d-94a3683a3707
+  alterId: 0
+  cipher: auto
 - name: 🇰🇷 韩国 02|cp甄选
-  server: 152.69.226.63
-  port: 25555
+  server: 152.67.200.82
+  port: 50160
   udp: true
-  type: vless
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  network: ws
-  ws-opts:
-    path: /
+  type: hysteria2
+  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
+  sni: css.rbxcdn.com
+  skip-cert-verify: true
 - name: 🇰🇷 韩国 03|cp甄选
   server: 140.238.2.250
   port: 443
@@ -37,22 +37,6 @@ proxies:
   sni: www.bing.com
   skip-cert-verify: true
 - name: 🇰🇷 韩国 05|cp甄选
-  server: 152.70.237.123
-  port: 2053
-  udp: true
-  type: hysteria2
-  password: maintell
-  sni: bing.com
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 06|cp甄选
-  server: 152.67.200.82
-  port: 50160
-  udp: true
-  type: hysteria2
-  password: 3d7634af8cb2c6cb4bac1c0efad8b43d
-  sni: 152.67.200.82
-  skip-cert-verify: true
-- name: 🇰🇷 韩国 07|cp甄选
   server: 151.245.106.49
   port: 2053
   udp: true
@@ -63,7 +47,15 @@ proxies:
     public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
     short-id: c78cf8492031bfb0
   servername: www.cloudflare.com
-  client-fingerprint: edge
+  client-fingerprint: chrome
+- name: 🇰🇷 韩国 06|cp甄选
+  server: 152.70.237.123
+  port: 2053
+  udp: true
+  type: hysteria2
+  password: maintell
+  sni: bing.com
+  skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
   type: select
@@ -75,7 +67,6 @@ proxy-groups:
   - 🇰🇷 韩国 04|cp甄选
   - 🇰🇷 韩国 05|cp甄选
   - 🇰🇷 韩国 06|cp甄选
-  - 🇰🇷 韩国 07|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -87,6 +78,5 @@ proxy-groups:
   - 🇰🇷 韩国 04|cp甄选
   - 🇰🇷 韩国 05|cp甄选
   - 🇰🇷 韩国 06|cp甄选
-  - 🇰🇷 韩国 07|cp甄选
 rules:
 - MATCH,PROXIES

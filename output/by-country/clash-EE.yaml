@@ -5,6 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇪🇪 爱沙尼亚 01|cp甄选
+  server: leviko-us8450.shopingggg.ir
+  port: 2095
+  udp: true
+  type: vless
+  uuid: ed809ef1-338d-4355-b9e8-2de0e522202f
+  network: httpupgrade
+  httpupgrade-opts:
+    path: /
+    headers:
+      Host: xn--alspeedtest.net.onlinewebsite24.ir
+- name: 🇪🇪 爱沙尼亚 02|cp甄选
   server: 31.58.212.76
   port: 8443
   udp: true
@@ -16,18 +27,20 @@ proxies:
     public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
     short-id: 8c5d1aac44870976
   servername: frames.larchstatic.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇪🇪 爱沙尼亚 01|cp甄选
+  - 🇪🇪 爱沙尼亚 02|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇪🇪 爱沙尼亚 01|cp甄选
+  - 🇪🇪 爱沙尼亚 02|cp甄选
 rules:
 - MATCH,PROXIES

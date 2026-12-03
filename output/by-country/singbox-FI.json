@@ -6,90 +6,6 @@
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 01|cp甄选",
-      "server": "31.76.21.252",
-      "server_port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "lesson5.schoolpizorbz.xyz",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "hkbj7k2VDqVjrwQLXhoWIgjUwGOKFJ9Y1gdCv2YGQik",
-          "short_id": "190004e1840538bf"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 02|cp甄选",
-      "server": "48.102.138.212",
-      "server_port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "lesson13.schoolpizorbz.xyz",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "luf3doVXhkblZF7R3E5m1hc_e6dYmEn2rrgoGBvQaEU",
-          "short_id": "68bf8009e520f8da"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 03|cp甄选",
-      "server": "48.102.201.124",
-      "server_port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "lesson11.schoolpizorbz.xyz",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "safari"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "bkgMxOi6NnagiY8Cc8PzW9skQSk9LDKmFtjGfqrlXHE",
-          "short_id": "a16c828fc2b70207"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 04|cp甄选",
-      "server": "83.143.112.79",
-      "server_port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "lesson10.schoolpizorbz.xyz",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA",
-          "short_id": "c9899c71959d69e4"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇫🇮 芬兰 05|cp甄选",
       "server": "201.58.176.19",
       "server_port": 443,
       "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
@@ -110,7 +26,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 06|cp甄选",
+      "tag": "🇫🇮 芬兰 02|cp甄选",
       "server": "77.90.161.15",
       "server_port": 443,
       "uuid": "0bd8c571-79e9-413a-8d82-e59ee8654834",
@@ -118,9 +34,12 @@
         "enabled": true,
         "server_name": "help-b8i3.saffronheath.org",
         "insecure": false,
+        "alpn": [
+          "h2"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "ios"
+          "fingerprint": "firefox"
         }
       },
       "transport": {
@@ -130,41 +49,102 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 07|cp甄选",
-      "server": "e89c7eg.fi7.h1clayd.click",
+      "tag": "🇫🇮 芬兰 03|cp甄选",
+      "server": "83.143.112.79",
       "server_port": 443,
-      "uuid": "cfe9ba69-d3a8-4fc5-bca9-a9d5d3ce277f",
+      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "e89c7eg.fi7.h1clayd.click",
+        "server_name": "lesson10.schoolpizorbz.xyz",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "IL8J51YZ8vzSpHXhvBNQUnACZjGKuSYLIDPLH5tZ4BA",
+          "short_id": "c9899c71959d69e4"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 04|cp甄选",
+      "server": "148.135.208.244",
+      "server_port": 24461,
+      "uuid": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
+      "tls": {
+        "enabled": true,
+        "server_name": "04ca25g.fi7.h1clayd.lol",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "rFlgELqjJIipJVkXwK3-o1dWm27lnRRpTTc-zTpu7jc",
-          "short_id": "cf582b0f1496cbdd"
+          "public_key": "0k-0Xj7IeDFQQ13Qeb-bekHNIi6KPr4Ef-EVFa5JQUA",
+          "short_id": "90c8f85c290a5705"
         }
       },
       "transport": {
         "type": "grpc",
-        "service_name": "5c6699e0638c"
+        "service_name": "e4c119f45dcb"
       }
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 芬兰 08|cp甄选",
-      "server": "46.62.152.237",
-      "server_port": 8009,
-      "uuid": "d5d738da-85e7-5ed0-fad0-491488c77ccf",
+      "tag": "🇫🇮 芬兰 05|cp甄选",
+      "server": "72.35.246.39",
+      "server_port": 2053,
+      "uuid": "b6c29ae7-4748-4049-b642-b695c0d2c776",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "hy.cksurge.ir",
-        "insecure": false,
+        "server_name": "vk.ru",
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "TSOm7XIZvGzYoCbh_lFFA9PTQJqI-JU5kKIAffGmUWg",
+          "short_id": "5e39e518bfac6392"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 06|cp甄选",
+      "server": "lesson13.schoolpizorbz.xyz",
+      "server_port": 443,
+      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "lesson13.schoolpizorbz.xyz",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "luf3doVXhkblZF7R3E5m1hc_e6dYmEn2rrgoGBvQaEU",
+          "short_id": "68bf8009e520f8da"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇮 芬兰 07|cp甄选",
+      "server": "45.144.234.157",
+      "server_port": 14430,
+      "uuid": "59b0d30e-9b29-4fda-a35c-b2901ec32db7",
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {
+          "Host": "45.144.234.157"
         }
       }
     },
@@ -179,8 +159,7 @@
         "🇫🇮 芬兰 04|cp甄选",
         "🇫🇮 芬兰 05|cp甄选",
         "🇫🇮 芬兰 06|cp甄选",
-        "🇫🇮 芬兰 07|cp甄选",
-        "🇫🇮 芬兰 08|cp甄选"
+        "🇫🇮 芬兰 07|cp甄选"
       ]
     },
     {
@@ -193,8 +172,7 @@
         "🇫🇮 芬兰 04|cp甄选",
         "🇫🇮 芬兰 05|cp甄选",
         "🇫🇮 芬兰 06|cp甄选",
-        "🇫🇮 芬兰 07|cp甄选",
-        "🇫🇮 芬兰 08|cp甄选"
+        "🇫🇮 芬兰 07|cp甄选"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

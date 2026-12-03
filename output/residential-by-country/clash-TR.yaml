@@ -4,30 +4,28 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇿 捷克 01|cp甄选
-  server: 153.76.190.31
-  port: 2083
+- name: 🇹🇷 土耳其 01 (移动家宽)|cp甄选
+  server: v2new.nimbaha9.ir
+  port: 8080
   udp: true
   type: vless
-  uuid: d6eb8a46-e6a4-4891-b22e-dfaa609c6afd
-  tls: true
-  servername: speedtestmark.com
-  skip-cert-verify: false
-  client-fingerprint: ios
+  uuid: 89957791-e6ac-4c07-a2b2-ea0af997a433
   network: ws
   ws-opts:
-    path: /vless-ws
+    path: /XDS45
+    headers:
+      Host: v2new.nimbaha9.ir
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇿 捷克 01|cp甄选
+  - 🇹🇷 土耳其 01 (移动家宽)|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇿 捷克 01|cp甄选
+  - 🇹🇷 土耳其 01 (移动家宽)|cp甄选
 rules:
 - MATCH,PROXIES

@@ -5,24 +5,15 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇰🇷 韩国 01 (家宽)|cp甄选",
-      "server": "188.114.97.1",
-      "server_port": 443,
-      "uuid": "7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311",
-      "tls": {
-        "enabled": true,
-        "server_name": "orc.a56.me",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
+      "tag": "🇹🇷 土耳其 01 (移动家宽)|cp甄选",
+      "server": "v2new.nimbaha9.ir",
+      "server_port": 8080,
+      "uuid": "89957791-e6ac-4c07-a2b2-ea0af997a433",
       "transport": {
         "type": "ws",
-        "path": "/cdnws",
+        "path": "/XDS45",
         "headers": {
-          "Host": "orc.a56.me"
+          "Host": "v2new.nimbaha9.ir"
         }
       }
     },
@@ -31,14 +22,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇷 韩国 01 (家宽)|cp甄选"
+        "🇹🇷 土耳其 01 (移动家宽)|cp甄选"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇷 韩国 01 (家宽)|cp甄选"
+        "🇹🇷 土耳其 01 (移动家宽)|cp甄选"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
