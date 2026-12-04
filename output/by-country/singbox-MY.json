@@ -4,8 +4,16 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇲🇾 马来西亚 01|cp甄选",
+      "server": "47.254.200.156",
+      "server_port": 443,
+      "method": "aes-256-cfb",
+      "password": "amazonskr05"
+    },
+    {
+      "type": "vless",
+      "tag": "🇲🇾 马来西亚 02|cp甄选",
       "server": "my-kajang-01.822997.xyz",
       "server_port": 50022,
       "uuid": "31860780-52e5-4778-883f-899b6a478a0e",
@@ -29,14 +37,16 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇲🇾 马来西亚 01|cp甄选"
+        "🇲🇾 马来西亚 01|cp甄选",
+        "🇲🇾 马来西亚 02|cp甄选"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇲🇾 马来西亚 01|cp甄选"
+        "🇲🇾 马来西亚 01|cp甄选",
+        "🇲🇾 马来西亚 02|cp甄选"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

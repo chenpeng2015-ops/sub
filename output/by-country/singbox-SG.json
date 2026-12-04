@@ -6,6 +6,14 @@
     {
       "type": "shadowsocks",
       "tag": "🇸🇬 新加坡 01|cp甄选",
+      "server": "149.88.106.73",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇸🇬 新加坡 02|cp甄选",
       "server": "149.88.107.74",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -13,19 +21,11 @@
     },
     {
       "type": "vmess",
-      "tag": "🇸🇬 新加坡 02|cp甄选",
+      "tag": "🇸🇬 新加坡 03|cp甄选",
       "server": "149.88.23.202",
       "server_port": 18000,
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
       "security": "auto"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇸🇬 新加坡 03|cp甄选",
-      "server": "149.88.107.47",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "shadowsocks",
@@ -38,6 +38,22 @@
     {
       "type": "shadowsocks",
       "tag": "🇸🇬 新加坡 05|cp甄选",
+      "server": "149.88.107.47",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇬 新加坡 06|cp甄选",
+      "server": "149.88.23.207",
+      "server_port": 18000,
+      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
+      "security": "auto"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇸🇬 新加坡 07|cp甄选",
       "server": "129.150.59.74",
       "server_port": 14384,
       "method": "2022-blake3-aes-256-gcm",
@@ -45,59 +61,19 @@
     },
     {
       "type": "hysteria2",
-      "tag": "🇸🇬 新加坡 06|cp甄选",
+      "tag": "🇸🇬 新加坡 08|cp甄选",
       "server": "172.236.139.236",
       "server_port": 443,
-      "password": "c12f73f6-e8c7-11ed-9246-f23c9164ca5d",
+      "password": "ae5338ae-9a70-58c9-3d47-7d54a5675715",
       "tls": {
         "enabled": true,
-        "server_name": "4a453e27-tm96o0-tnggms-6gn6.sg7.hyhuawei.com",
+        "server_name": "90d8cc5f-tpneo0-tv7dx2-py5w.sg7.hyhuawei.com",
         "insecure": false
       }
     },
     {
-      "type": "shadowsocks",
-      "tag": "🇸🇬 新加坡 07|cp甄选",
-      "server": "128.199.172.224",
-      "server_port": 8080,
-      "method": "rc4-md5",
-      "password": "14fFPrbezE3HDZzsMOr6"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇸🇬 新加坡 08|cp甄选",
-      "server": "68.183.227.45",
-      "server_port": 8080,
-      "method": "rc4-md5",
-      "password": "14fFPrbezE3HDZzsMOr6"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇸🇬 新加坡 09|cp甄选",
-      "server": "128.1.186.132",
-      "server_port": 8080,
-      "method": "rc4-md5",
-      "password": "14fFPrbezE3HDZzsMOr6"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇸🇬 新加坡 10|cp甄选",
-      "server": "68.183.235.240",
-      "server_port": 8080,
-      "method": "rc4-md5",
-      "password": "14fFPrbezE3HDZzsMOr6"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇸🇬 新加坡 11|cp甄选",
-      "server": "68.183.227.236",
-      "server_port": 8080,
-      "method": "rc4-md5",
-      "password": "14fFPrbezE3HDZzsMOr6"
-    },
-    {
       "type": "vless",
-      "tag": "🇸🇬 新加坡 12|cp甄选",
+      "tag": "🇸🇬 新加坡 09|cp甄选",
       "server": "47.84.226.221",
       "server_port": 443,
       "uuid": "49b91402-f8e3-4390-9d7b-b7eddc2684a4",
@@ -107,7 +83,7 @@
         "server_name": "www.samsung.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -117,29 +93,36 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇸🇬 新加坡 13|cp甄选",
-      "server": "149.88.106.72",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
+      "type": "shadowsocks",
+      "tag": "🇸🇬 新加坡 10|cp甄选",
+      "server": "128.199.172.224",
+      "server_port": 8080,
+      "method": "rc4-md5",
+      "password": "14fFPrbezE3HDZzsMOr6"
+    },
+    {
+      "type": "trojan",
+      "tag": "🇸🇬 新加坡 11|cp甄选",
+      "server": "173.234.15.84",
+      "server_port": 48994,
+      "password": "Z5lvhmLqSc",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
+        "server_name": "173.234.15.84",
+        "insecure": true
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇸🇬 新加坡 12|cp甄选",
+      "server": "68.183.235.122",
+      "server_port": 8080,
+      "method": "rc4-md5",
+      "password": "14fFPrbezE3HDZzsMOr6"
+    },
+    {
       "type": "vless",
-      "tag": "🇸🇬 新加坡 14|cp甄选",
+      "tag": "🇸🇬 新加坡 13|cp甄选",
       "server": "45.32.126.249",
       "server_port": 443,
       "uuid": "96288035-2526-4bc6-83f2-efbe3814d6c3",
@@ -159,16 +142,16 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇸🇬 新加坡 15|cp甄选",
-      "server": "149.88.23.207",
-      "server_port": 18000,
-      "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe",
-      "security": "auto"
+      "type": "shadowsocks",
+      "tag": "🇸🇬 新加坡 14|cp甄选",
+      "server": "128.1.186.132",
+      "server_port": 8080,
+      "method": "rc4-md5",
+      "password": "14fFPrbezE3HDZzsMOr6"
     },
     {
       "type": "vmess",
-      "tag": "🇸🇬 新加坡 16|cp甄选",
+      "tag": "🇸🇬 新加坡 15|cp甄选",
       "server": "149.88.107.51",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -180,76 +163,76 @@
       }
     },
     {
-      "type": "trojan",
-      "tag": "🇸🇬 新加坡 17|cp甄选",
-      "server": "173.234.15.84",
-      "server_port": 48994,
-      "password": "Z5lvhmLqSc",
-      "tls": {
-        "enabled": true,
-        "server_name": "173.234.15.84",
-        "insecure": true
-      }
-    },
-    {
       "type": "shadowsocks",
-      "tag": "🇸🇬 新加坡 18|cp甄选",
+      "tag": "🇸🇬 新加坡 16|cp甄选",
       "server": "128.1.186.73",
       "server_port": 8080,
       "method": "rc4-md5",
       "password": "14fFPrbezE3HDZzsMOr6"
     },
     {
-      "type": "hysteria2",
+      "type": "shadowsocks",
+      "tag": "🇸🇬 新加坡 17|cp甄选",
+      "server": "68.183.227.45",
+      "server_port": 8080,
+      "method": "rc4-md5",
+      "password": "14fFPrbezE3HDZzsMOr6"
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇸🇬 新加坡 18|cp甄选",
+      "server": "68.183.227.4",
+      "server_port": 8080,
+      "method": "rc4-md5",
+      "password": "14fFPrbezE3HDZzsMOr6"
+    },
+    {
+      "type": "shadowsocks",
       "tag": "🇸🇬 新加坡 19|cp甄选",
-      "server": "138.2.73.238",
-      "server_port": 50160,
-      "password": "f87376e17da040ed04c9665ce8972930",
-      "tls": {
-        "enabled": true,
-        "server_name": "138.2.73.238",
-        "insecure": true
-      }
+      "server": "68.183.235.240",
+      "server_port": 8080,
+      "method": "rc4-md5",
+      "password": "14fFPrbezE3HDZzsMOr6"
     },
     {
       "type": "vless",
       "tag": "🇸🇬 新加坡 20|cp甄选",
-      "server": "13.229.226.96",
-      "server_port": 2087,
-      "uuid": "bf5129f1-31f5-4edf-a07a-27ec31b26c1d",
+      "server": "149.88.106.72",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "sg-sgp-16.skyapp.me",
+        "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
-          "public_key": "H0dDVjwNAkNU9u1vyWWrf8D14Yam2BnoaBZ1oH5WgDE",
-          "short_id": "3b41440ab6399385"
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
         }
       }
     },
     {
       "type": "vless",
       "tag": "🇸🇬 新加坡 21|cp甄选",
-      "server": "13.250.26.48",
-      "server_port": 2087,
-      "uuid": "bf5129f1-31f5-4edf-a07a-27ec31b26c1d",
+      "server": "206.206.78.36",
+      "server_port": 443,
+      "uuid": "e3f0c894-0f76-4683-a751-6a93da8fd14d",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.hunterguide.com.hk",
+        "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "bE_VLLLDleIGZ8-cWkz9JWpyzFUaOQHfPBOj0ZTSgBU",
-          "short_id": "57a64e59d90aba8d"
+          "public_key": "UOLfRKeEoVxkp-APTF2OlvFkKSoiR2mWzUuhSWxcVmQ",
+          "short_id": "133a3f10a1581047"
         }
       }
     },
@@ -277,28 +260,45 @@
     {
       "type": "vless",
       "tag": "🇸🇬 新加坡 23|cp甄选",
-      "server": "140.245.113.33",
+      "server": "cloudzy.tvbs747.eu.cc",
       "server_port": 443,
-      "uuid": "f4ca59b2-767d-3425-8dfc-95a96a0e6802",
-      "flow": "xtls-rprx-vision",
+      "uuid": "3efb8794-e226-4e87-a3df-0eddf5f5b17d",
       "tls": {
         "enabled": true,
-        "server_name": "learn.microsoft.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "tF9nKF6amexok5wKbieQ2QRKQI5_ZTFE6MUj1hUBBkY",
-          "short_id": "c940a3b6d60b8611"
+        "server_name": "cloudzy.tvbs747.eu.cc",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/vless",
+        "headers": {
+          "Host": "cloudzy.tvbs747.eu.cc"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇸🇬 新加坡 24|cp甄选",
+      "server": "141.193.213.20",
+      "server_port": 8443,
+      "uuid": "bd67fcd2-ec34-40a6-aac6-67731f2d7011",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "matrix.phonicsindia.mobi",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "headers": {
+          "Host": "matrix.phonicsindia.mobi"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇸🇬 新加坡 24|cp甄选",
-      "server": "www.zoom.us",
+      "tag": "🇸🇬 新加坡 25|cp甄选",
+      "server": "170.114.52.2",
       "server_port": 443,
       "uuid": "b19c62cc-f2c2-4895-aee1-978a0f58f8c8",
       "tls": {
@@ -311,19 +311,6 @@
         "path": "/",
         "headers": {
           "Host": "matrix.phonicsindia.mobi"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇬 新加坡 25|cp甄选",
-      "server": "support.zoom.us",
-      "server_port": 80,
-      "uuid": "018a0a24-2004-4a65-9a84-45b90773ba2a",
-      "transport": {
-        "type": "ws",
-        "headers": {
-          "Host": "sg2.encryzon.com"
         }
       }
     },
