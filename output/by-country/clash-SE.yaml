@@ -23,6 +23,32 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇸🇪 瑞典 03|cp甄选
+  server: 138.199.55.246
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: safari
+- name: 🇸🇪 瑞典 04|cp甄选
+  server: 62.93.166.168
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: ios
+- name: 🇸🇪 瑞典 05|cp甄选
   server: 138.199.55.230
   port: 1270
   udp: true
@@ -33,7 +59,20 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇪 瑞典 04|cp甄选
+- name: 🇸🇪 瑞典 06|cp甄选
+  server: 138.124.86.230
+  port: 48115
+  udp: true
+  type: vless
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  tls: true
+  servername: 138-124-86-230.sslip.io
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 138-124-86-230-sslip-io
+- name: 🇸🇪 瑞典 07|cp甄选
   server: 5.178.109.174
   port: 14430
   udp: true
@@ -44,6 +83,18 @@ proxies:
     path: /vless
     headers:
       Host: 5.178.109.174
+- name: 🇸🇪 瑞典 08|cp甄选
+  server: 196.196.148.227
+  port: 443
+  udp: true
+  type: vless
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  tls: true
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -53,6 +104,10 @@ proxy-groups:
   - 🇸🇪 瑞典 02|cp甄选
   - 🇸🇪 瑞典 03|cp甄选
   - 🇸🇪 瑞典 04|cp甄选
+  - 🇸🇪 瑞典 05|cp甄选
+  - 🇸🇪 瑞典 06|cp甄选
+  - 🇸🇪 瑞典 07|cp甄选
+  - 🇸🇪 瑞典 08|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -62,5 +117,9 @@ proxy-groups:
   - 🇸🇪 瑞典 02|cp甄选
   - 🇸🇪 瑞典 03|cp甄选
   - 🇸🇪 瑞典 04|cp甄选
+  - 🇸🇪 瑞典 05|cp甄选
+  - 🇸🇪 瑞典 06|cp甄选
+  - 🇸🇪 瑞典 07|cp甄选
+  - 🇸🇪 瑞典 08|cp甄选
 rules:
 - MATCH,PROXIES

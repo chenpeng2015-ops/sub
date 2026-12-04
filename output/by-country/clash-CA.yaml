@@ -5,28 +5,26 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇨🇦 加拿大 01|cp甄选
-  server: 134.195.196.211
-  port: 18000
-  udp: true
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-- name: 🇨🇦 加拿大 02|cp甄选
-  server: 23.162.200.198
-  port: 18000
-  udp: true
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-- name: 🇨🇦 加拿大 03|cp甄选
-  server: 184.107.106.77
+  server: 192.99.151.230
   port: 8388
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: itzvpn@321
+- name: 🇨🇦 加拿大 02|cp甄选
+  server: 134.195.198.163
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: PmCqK98WqhSC
+- name: 🇨🇦 加拿大 03|cp甄选
+  server: 137.184.174.93
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
 - name: 🇨🇦 加拿大 04|cp甄选
   server: 51.222.136.236
   port: 8882
@@ -35,20 +33,82 @@ proxies:
   cipher: aes-256-gcm
   password: kDWvXYZoTBcGkC4
 - name: 🇨🇦 加拿大 05|cp甄选
-  server: 134.195.198.163
+  server: 134.195.196.211
+  port: 18000
+  udp: true
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇨🇦 加拿大 06|cp甄选
+  server: 184.107.106.77
+  port: 8388
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: itzvpn@321
+- name: 🇨🇦 加拿大 07|cp甄选
+  server: 51.79.85.185
+  port: 8118
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: cdBIDV42DCwnfIN
+- name: 🇨🇦 加拿大 08|cp甄选
+  server: 51.79.49.116
+  port: 8882
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+- name: 🇨🇦 加拿大 09|cp甄选
+  server: wallweb-46a4.acq.lat
   port: 443
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: PmCqK98WqhSC
-- name: 🇨🇦 加拿大 06|cp甄选
-  server: 137.184.174.93
-  port: 8080
+  type: vless
+  uuid: 46a4e674-653f-42eb-b405-9f6b08d4ff72
+  tls: true
+  servername: wallweb-46a4.acq.lat
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: wallweb-46a4.acq.lat
+- name: 🇨🇦 加拿大 10|cp甄选
+  server: 23.162.200.198
+  port: 18000
   udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇨🇦 加拿大 07|cp甄选
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇨🇦 加拿大 11|cp甄选
+  server: 103.106.229.177
+  port: 21003
+  udp: true
+  type: vless
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+  tls: true
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: f3602a3a1cf928b7
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇨🇦 加拿大 12|cp甄选
+  server: 103.106.229.177
+  port: 21001
+  udp: true
+  type: vless
+  uuid: 67952583-8572-42e1-943d-0602794f885b
+  tls: true
+  reality-opts:
+    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
+    short-id: a51c3ccb2320024a
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇨🇦 加拿大 13|cp甄选
   server: 103.106.229.177
   port: 21002
   udp: true
@@ -59,8 +119,8 @@ proxies:
     public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
     short-id: d9a6b52e98121db2
   servername: www.cloudflare.com
-  client-fingerprint: random
-- name: 🇨🇦 加拿大 08|cp甄选
+  client-fingerprint: chrome
+- name: 🇨🇦 加拿大 14|cp甄选
   server: 103.106.229.177
   port: 21004
   udp: true
@@ -72,65 +132,27 @@ proxies:
     short-id: 4e0418d648f86141
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇨🇦 加拿大 09|cp甄选
-  server: 510.150333.xyz
-  port: 21003
+- name: 🇨🇦 加拿大 15|cp甄选
+  server: 138.197.141.58
+  port: 8080
   udp: true
-  type: vless
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-  tls: true
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: f3602a3a1cf928b7
-  servername: www.cloudflare.com
-  client-fingerprint: random
-- name: 🇨🇦 加拿大 10|cp甄选
-  server: 510.150333.xyz
-  port: 21001
-  udp: true
-  type: vless
-  uuid: 67952583-8572-42e1-943d-0602794f885b
-  tls: true
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: a51c3ccb2320024a
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇨🇦 加拿大 11|cp甄选
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇨🇦 加拿大 16|cp甄选
   server: 51.222.12.127
   port: 445
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: zDNVedRFPQexG9v
-- name: 🇨🇦 加拿大 12|cp甄选
+- name: 🇨🇦 加拿大 17|cp甄选
   server: 51.222.141.125
   port: 445
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: zDNVedRFPQexG9v
-- name: 🇨🇦 加拿大 13|cp甄选
-  server: 51.222.155.32
-  port: 5003
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: g5MeD6Ft3CWlJId
-- name: 🇨🇦 加拿大 14|cp甄选
-  server: 51.222.200.165
-  port: 5000
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: Y6R9pAtvxxzmGC
-- name: 🇨🇦 加拿大 15|cp甄选
-  server: 51.79.85.185
-  port: 8118
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: cdBIDV42DCwnfIN
 proxy-groups:
 - name: PROXIES
   type: select
@@ -151,6 +173,8 @@ proxy-groups:
   - 🇨🇦 加拿大 13|cp甄选
   - 🇨🇦 加拿大 14|cp甄选
   - 🇨🇦 加拿大 15|cp甄选
+  - 🇨🇦 加拿大 16|cp甄选
+  - 🇨🇦 加拿大 17|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -171,5 +195,7 @@ proxy-groups:
   - 🇨🇦 加拿大 13|cp甄选
   - 🇨🇦 加拿大 14|cp甄选
   - 🇨🇦 加拿大 15|cp甄选
+  - 🇨🇦 加拿大 16|cp甄选
+  - 🇨🇦 加拿大 17|cp甄选
 rules:
 - MATCH,PROXIES

@@ -4,30 +4,32 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇲🇩 摩尔多瓦 01|cp甄选
-  server: 188.225.44.208
+- name: 🌐 其他地区 (Other) 01|cp甄选
+  server: 162.159.254.3
   port: 443
   udp: true
   type: vless
-  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   tls: true
-  servername: origin.dgmasterai.org
+  servername: jp3.yohototo.top
   skip-cert-verify: false
-  client-fingerprint: ios
-  network: grpc
-  grpc-opts:
-    grpc-service-name: rpc.v2.ObjectService
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇲🇩 摩尔多瓦 01|cp甄选
+  - 🌐 其他地区 (Other) 01|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇲🇩 摩尔多瓦 01|cp甄选
+  - 🌐 其他地区 (Other) 01|cp甄选
 rules:
 - MATCH,PROXIES
