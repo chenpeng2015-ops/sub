@@ -5,33 +5,31 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇰🇷 韩国 01|cp甄选
-  server: 13.124.183.182
+  server: 3.36.122.11
   port: 443
   udp: true
   type: ss
   cipher: aes-256-cfb
   password: amazonskr05
 - name: 🇰🇷 韩国 02|cp甄选
-  server: 132.145.80.230
-  port: 80
+  server: 13.124.183.182
+  port: 443
   udp: true
-  type: vmess
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /cctv13.m3u8
-    headers:
-      Host: kr02.a0a.xyz
+  type: ss
+  cipher: aes-256-cfb
+  password: amazonskr05
 - name: 🇰🇷 韩国 03|cp甄选
-  server: 152.70.237.123
+  server: 151.245.106.49
   port: 2053
   udp: true
-  type: hysteria2
-  password: maintell
-  sni: 152.70.237.123
-  skip-cert-verify: true
+  type: vless
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
+  tls: true
+  reality-opts:
+    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
+    short-id: c78cf8492031bfb0
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
 - name: 🇰🇷 韩国 04|cp甄选
   server: 132.226.226.189
   port: 50160
@@ -41,18 +39,13 @@ proxies:
   sni: 132.226.226.189
   skip-cert-verify: true
 - name: 🇰🇷 韩国 05|cp甄选
-  server: 27.102.129.91
-  port: 443
+  server: 152.70.237.123
+  port: 2053
   udp: true
-  type: vless
-  uuid: 3904fbb9-6981-4269-9ee3-a05ca187f964
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: Xfj9bft2aZL8ZzwehQOpdIQUhSn46141CoEi2P5oG3U
-    short-id: 0a8811f9c2090394
-  servername: erp.earsheen.com
-  client-fingerprint: chrome
+  type: hysteria2
+  password: maintell
+  sni: 152.70.237.123
+  skip-cert-verify: true
 - name: 🇰🇷 韩国 06|cp甄选
   server: 152.69.226.63
   port: 25555
@@ -65,31 +58,6 @@ proxies:
     headers:
       Host: 152.69.226.63
 - name: 🇰🇷 韩国 07|cp甄选
-  server: 151.245.106.49
-  port: 2053
-  udp: true
-  type: vless
-  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
-  tls: true
-  reality-opts:
-    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
-    short-id: c78cf8492031bfb0
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-- name: 🇰🇷 韩国 08|cp甄选
-  server: se1.kr.fastline0927.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4f2a8d29-99ad-4775-a7a5-10f56a70414b
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: hEQvdFmBWO9brCiQRp9qxS493ak_AxvUiAbThukwY1M
-    short-id: eae565feb749662c
-  servername: www.apple.com
-  client-fingerprint: chrome
-- name: 🇰🇷 韩国 09|cp甄选
   server: 152.67.200.82
   port: 50160
   udp: true
@@ -97,17 +65,6 @@ proxies:
   password: 3d7634af8cb2c6cb4bac1c0efad8b43d
   sni: 152.67.200.82
   skip-cert-verify: true
-- name: 🇰🇷 韩国 10|cp甄选
-  server: 161.118.136.62
-  port: 23620
-  udp: true
-  type: vmess
-  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /
 proxy-groups:
 - name: PROXIES
   type: select
@@ -120,9 +77,6 @@ proxy-groups:
   - 🇰🇷 韩国 05|cp甄选
   - 🇰🇷 韩国 06|cp甄选
   - 🇰🇷 韩国 07|cp甄选
-  - 🇰🇷 韩国 08|cp甄选
-  - 🇰🇷 韩国 09|cp甄选
-  - 🇰🇷 韩国 10|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -135,8 +89,5 @@ proxy-groups:
   - 🇰🇷 韩国 05|cp甄选
   - 🇰🇷 韩国 06|cp甄选
   - 🇰🇷 韩国 07|cp甄选
-  - 🇰🇷 韩国 08|cp甄选
-  - 🇰🇷 韩国 09|cp甄选
-  - 🇰🇷 韩国 10|cp甄选
 rules:
 - MATCH,PROXIES

@@ -27,19 +27,13 @@ proxies:
   network: ws
   ws-opts:
     path: /vless
-    headers:
-      Host: 95.174.68.188
 - name: 🇦🇪 阿联酋 04|cp甄选
-  server: 84.235.244.108
-  port: 22573
+  server: 89.125.151.127
+  port: 443
   udp: true
-  type: vless
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: uae.unixzone.us
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 2RXtncRmxOCPnNJvr9E2Ko
 proxy-groups:
 - name: PROXIES
   type: select

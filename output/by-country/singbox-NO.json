@@ -4,31 +4,23 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇱🇹 立陶宛 01|cp甄选",
-      "server": "195.238.126.84",
-      "server_port": 9039,
-      "method": "aes-256-cfb",
-      "password": "qYEN5HX4JKeVCdEC"
-    },
-    {
       "type": "vless",
-      "tag": "🇱🇹 立陶宛 02|cp甄选",
-      "server": "lt.glassgrove.cloud",
+      "tag": "🇳🇴 挪威 01|cp甄选",
+      "server": "91.217.206.61",
       "server_port": 443,
-      "uuid": "bb91dcce-035d-4759-b2d5-bd5bd63a283c",
+      "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "lt.glassgrove.cloud",
+        "server_name": "no2.starmy.store",
         "utls": {
           "enabled": true,
           "fingerprint": ""
         },
         "reality": {
           "enabled": true,
-          "public_key": "QPj-ZKNv0duWyAyI8vbBedzxtoansEwxi9SF4XEJWjQ",
-          "short_id": "a1ab5a56bcca15"
+          "public_key": "dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM",
+          "short_id": "e956f10dc81ca4e0"
         }
       }
     },
@@ -37,16 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇱🇹 立陶宛 01|cp甄选",
-        "🇱🇹 立陶宛 02|cp甄选"
+        "🇳🇴 挪威 01|cp甄选"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇱🇹 立陶宛 01|cp甄选",
-        "🇱🇹 立陶宛 02|cp甄选"
+        "🇳🇴 挪威 01|cp甄选"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
