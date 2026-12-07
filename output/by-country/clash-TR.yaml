@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 01|cp甄选
+  server: 194.87.41.228
+  port: 443
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: JU2q16VbzePsdasZEbPXWT
+- name: 🇹🇷 土耳其 02|cp甄选
   server: 188.132.174.237
   port: 44309
   udp: true
@@ -16,11 +23,13 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇹🇷 土耳其 01|cp甄选
+  - 🇹🇷 土耳其 02|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇹🇷 土耳其 01|cp甄选
+  - 🇹🇷 土耳其 02|cp甄选
 rules:
 - MATCH,PROXIES
