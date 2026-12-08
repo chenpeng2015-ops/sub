@@ -5,6 +5,21 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 01|cp甄选
+  server: 217.30.10.44
+  port: 9041
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: U6qnYRhfyDmn8sgn
+- name: 🇵🇱 波兰 02|cp甄选
+  server: 151.115.101.137
+  port: 443
+  udp: true
+  type: trojan
+  password: B-70cy1QP1N_4kLM9gmHoJH6_9Ab4dmg
+  sni: static.24ip.me
+  skip-cert-verify: false
+- name: 🇵🇱 波兰 03|cp甄选
   server: 217.11.164.195
   port: 443
   udp: true
@@ -19,7 +34,7 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: b5211231c2f7
-- name: 🇵🇱 波兰 02|cp甄选
+- name: 🇵🇱 波兰 04|cp甄选
   server: 45.92.143.22
   port: 443
   udp: true
@@ -31,35 +46,25 @@ proxies:
     short-id: 1463e3da6fb051f8
   servername: 95e489t.pl17.hopnode.icu
   client-fingerprint: chrome
-- name: 🇵🇱 波兰 03|cp甄选
-  server: 82.118.22.161
+- name: 🇵🇱 波兰 05|cp甄选
+  server: 51.83.225.123
+  port: 1080
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: tQEAA77-kx0ciqh-3lu_pIlD
+- name: 🇵🇱 波兰 06|cp甄选
+  server: 45.194.66.177
   port: 443
   udp: true
   type: vless
-  uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
+  uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
   flow: xtls-rprx-vision
   tls: true
-  reality-opts:
-    public-key: xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E
-    short-id: fa3ea655619a3e78
-  servername: www.cloudflare.com
+  servername: 31tawwo0.virtual-network.lol
+  skip-cert-verify: false
   client-fingerprint: chrome
-- name: 🇵🇱 波兰 04|cp甄选
-  server: 153.56.231.249
-  port: 443
-  udp: true
-  type: vless
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-  tls: true
-  reality-opts:
-    public-key: IbrCHP5QoxtZUsiQ52wbZ2HRJqDLD5WErUHSFzCNWAQ
-    short-id: 761e084bfa7e0c78
-  servername: b1fca7g.pl11.hopnode.icu
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 9de69a52a650
-- name: 🇵🇱 波兰 05|cp甄选
+- name: 🇵🇱 波兰 07|cp甄选
   server: 150.251.113.34
   port: 443
   udp: true
@@ -82,6 +87,8 @@ proxy-groups:
   - 🇵🇱 波兰 03|cp甄选
   - 🇵🇱 波兰 04|cp甄选
   - 🇵🇱 波兰 05|cp甄选
+  - 🇵🇱 波兰 06|cp甄选
+  - 🇵🇱 波兰 07|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -92,5 +99,7 @@ proxy-groups:
   - 🇵🇱 波兰 03|cp甄选
   - 🇵🇱 波兰 04|cp甄选
   - 🇵🇱 波兰 05|cp甄选
+  - 🇵🇱 波兰 06|cp甄选
+  - 🇵🇱 波兰 07|cp甄选
 rules:
 - MATCH,PROXIES
