@@ -12,203 +12,74 @@ proxies:
   cipher: chacha20-ietf-poly1305
   password: SWBJ2eOCrLJkAAA
 - name: 🇩🇪 德国 02|cp甄选
-  server: 54.216.85.209
+  server: 8.220.81.25
   port: 443
   udp: true
   type: ss
   cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 - name: 🇩🇪 德国 03|cp甄选
-  server: 159.195.207.238
-  port: 49313
-  udp: true
-  type: vless
-  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
-- name: 🇩🇪 德国 04|cp甄选
-  server: 47.254.175.2
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇩🇪 德国 05|cp甄选
-  server: 8.211.33.153
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇩🇪 德国 06|cp甄选
-  server: 8.211.56.132
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇩🇪 德国 07|cp甄选
   server: 193.108.116.98
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 08|cp甄选
-  server: 107.151.141.97
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
-- name: 🇩🇪 德国 09|cp甄选
-  server: 8.211.50.195
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇩🇪 德国 10|cp甄选
-  server: 8.211.56.98
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇩🇪 德国 11|cp甄选
-  server: 8.220.83.236
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇩🇪 德国 12|cp甄选
-  server: 138.201.189.65
-  port: 1080
+- name: 🇩🇪 德国 04|cp甄选
+  server: 185.176.204.18
+  port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
-  password: tQEAA77-kx0ciqh-3lu_pIlD
-- name: 🇩🇪 德国 13|cp甄选
-  server: 188.114.96.9
-  port: 443
-  udp: true
-  type: vless
-  uuid: 2e305ebe-f6e6-4689-b32f-cd04ab5ff541
-  tls: true
-  servername: IdB8ONMVbntuYT5t7t6cEJfw8vLrb.paGEs.DeV
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /vl/9yvcoLdzdOXLUYfH7r5gwJhu1CHrjfp=chrome
-    headers:
-      Host: idb8onmvbntuyt5t7t6cejfw8vlrb.pages.dev
-- name: 🇩🇪 德国 14|cp甄选
-  server: 178.162.254.38
-  port: 8388
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: itzvpn@321
-- name: 🇩🇪 德国 15|cp甄选
-  server: 163.245.42.56
-  port: 443
-  udp: true
-  type: vless
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: mother-earth.fyi
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 16|cp甄选
-  server: 163.245.42.56
-  port: 443
-  udp: true
-  type: vless
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: mother-earth.fyi
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 17|cp甄选
-  server: 57.129.113.16
-  port: 8388
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: NcAXc0UZI6yQJE1p8QmOv8
-- name: 🇩🇪 德国 18|cp甄选
-  server: 45.129.242.56
-  port: 443
-  udp: true
-  type: vless
-  uuid: ebdfaf99-41d8-4e48-8196-d54510ffb556
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: YURKlEQ3rap4KOXXGsVFZyYev2oDU2gCEbNTXPdKWRY
-    short-id: abcdef
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 19|cp甄选
-  server: 9.247.23.209
-  port: 443
-  udp: true
-  type: vless
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: mother-earth.fyi
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 20|cp甄选
-  server: 9.247.23.209
-  port: 443
-  udp: true
-  type: vless
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: mother-earth.fyi
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 21|cp甄选
-  server: 152.53.182.222
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
-    short-id: 10e6b484e4ec
-  servername: www.github.com
-  client-fingerprint: firefox
-- name: 🇩🇪 德国 22|cp甄选
-  server: 178.105.180.142
-  port: 4443
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国 05|cp甄选
+  server: 193.108.119.87
+  port: 1270
   udp: true
   type: vmess
-  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
-- name: 🇩🇪 德国 23|cp甄选
-  server: 57.129.41.216
-  port: 80
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 06|cp甄选
+  server: 193.108.117.61
+  port: 1270
   udp: true
-  type: vless
-  uuid: 7d74eae4-8a06-4306-a923-ad686f30bf26
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: OV-Germany1.09vpn.com
-- name: 🇩🇪 德国 24|cp甄选
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 07|cp甄选
+  server: 47.254.128.109
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇩🇪 德国 08|cp甄选
+  server: 146.70.20.147
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇩🇪 德国 09|cp甄选
+  server: 185.177.229.95
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 10|cp甄选
   server: 45.86.158.161
   port: 443
   udp: true
@@ -219,24 +90,132 @@ proxies:
     public-key: zdSHdLFPJY5Q7VRu0oKW_EOF0vZdF5h1DwE1WuLvRng
     short-id: b6bad1d8c4bb927c
   servername: 3b7aa1g.de15.hopnode.icu
-  client-fingerprint: ios
+  client-fingerprint: edge
   network: grpc
   grpc-opts:
     grpc-service-name: 70cb2491eae5
-- name: 🇩🇪 德国 25|cp甄选
-  server: 151.241.173.122
+- name: 🇩🇪 德国 11|cp甄选
+  server: 179.254.148.55
   port: 443
   udp: true
   type: vless
-  uuid: 61e05716-d2dd-47e0-914e-8d1eb6e7f952
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: IkfL34MRRnevuuUTIL21FaLNPO5YycYiMlSykwu6_FA
-    short-id: 4fc5cca298754087
-  servername: www.apple.com
-  client-fingerprint: safari
-- name: 🇩🇪 德国 26|cp甄选
+    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
+    short-id: c47eebaddf019503
+  servername: ger4.nfnpx.online
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 12|cp甄选
+  server: 9.247.23.209
+  port: 443
+  udp: true
+  type: vless
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: mother-earth.fyi
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 13|cp甄选
+  server: 172.104.240.130
+  port: 8080
+  udp: true
+  type: vmess
+  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /vmess
+    headers:
+      Host: vlesse.fsonwon.tech
+- name: 🇩🇪 德国 14|cp甄选
+  server: 138.201.189.65
+  port: 1080
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: tQEAA77-kx0ciqh-3lu_pIlD
+- name: 🇩🇪 德国 15|cp甄选
+  server: 91.107.169.224
+  port: 80
+  udp: true
+  type: vmess
+  uuid: 014f8bf6-9221-4f99-838f-4c16ca90334f
+  alterId: 0
+  cipher: auto
+  network: httpupgrade
+- name: 🇩🇪 德国 16|cp甄选
+  server: de004.fjolskylduoryggisverndar.com
+  port: 443
+  udp: true
+  type: anytls
+  password: 01a2471c-8430-7592-81d4-f7ae9bfa2a00
+  sni: de004.fjolskylduoryggisverndar.com
+  skip-cert-verify: false
+- name: 🇩🇪 德国 17|cp甄选
+  server: n-eu-kdcs.cedarloopsync.com
+  port: 3444
+  udp: true
+  type: vless
+  uuid: ec55cce3-9349-42a5-a90e-75755f636a4a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: -pP_Mp8kCBEGi61JzGMBpoibEHT8DM2OdYfduztguRc
+    short-id: ee51be1a0a1a8ca7
+  servername: cdn.jsdelivr.net
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 18|cp甄选
+  server: n-eu-oidh.amberfieldtech.com
+  port: 2443
+  udp: true
+  type: vless
+  uuid: b8f74944-eece-4b77-bd5e-d7a37a737275
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: BSTPquAsnsvB1y9zVfljcvDGPpZFPk6RjAOxrDrhrRw
+    short-id: a4dd201f832f2605
+  servername: cdn.jsdelivr.net
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 19|cp甄选
+  server: n-eu-oidh.amberfieldtech.com
+  port: 3443
+  udp: true
+  type: vless
+  uuid: b8f74944-eece-4b77-bd5e-d7a37a737275
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: BSTPquAsnsvB1y9zVfljcvDGPpZFPk6RjAOxrDrhrRw
+    short-id: 3b729f8520c65f30
+  servername: cdn.jsdelivr.net
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 20|cp甄选
+  server: n-eu-kdcs.cedarloopsync.com
+  port: 8444
+  udp: true
+  type: hysteria2
+  password: /ePbb0p3SYbaNNNHIaV+f9jineCeAv0h
+  sni: n-eu-kdcs.cedarloopsync.com
+  skip-cert-verify: false
+  obfs: salamander
+  obfs-password: sKt8jyHeuoAfPlYZqNqULtZAknPZatHF
+- name: 🇩🇪 德国 21|cp甄选
+  server: n-eu-oidh.amberfieldtech.com
+  port: 8444
+  udp: true
+  type: hysteria2
+  password: PxIE6CPCwqanLO9RUSz88f9jELFR1H5B
+  sni: n-eu-oidh.amberfieldtech.com
+  skip-cert-verify: false
+  obfs: salamander
+  obfs-password: s5QzprxeXIlUCLrTILWcY/n7XwLUTzYv
+- name: 🇩🇪 德国 22|cp甄选
   server: 82.118.19.153
   port: 443
   udp: true
@@ -249,75 +228,54 @@ proxies:
     short-id: 670ed9f350bd8ee0
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- name: 🇩🇪 德国 27|cp甄选
-  server: 193.108.119.87
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 28|cp甄选
-  server: vlesse.fsonwon.tech
-  port: 8080
-  udp: true
-  type: vmess
-  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /vmess
-    headers:
-      Host: vlesse.fsonwon.tech
-- name: 🇩🇪 德国 29|cp甄选
-  server: 91.107.185.86
-  port: 16893
+- name: 🇩🇪 德国 23|cp甄选
+  server: n-eu-oidh.amberfieldtech.com
+  port: 9443
   udp: true
   type: vless
-  uuid: 80256d6f-7cd3-4a3a-8df6-2981e52551dc
+  uuid: 3878cfe7-36be-44d3-916d-08eb1ae0cec0
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I
-    short-id: 849711f2b99d1176
-  servername: play.google.com
+    public-key: BSTPquAsnsvB1y9zVfljcvDGPpZFPk6RjAOxrDrhrRw
+    short-id: f0e7bc9cbdf5eab3
+  servername: cdn.jsdelivr.net
   client-fingerprint: chrome
-- name: 🇩🇪 德国 30|cp甄选
-  server: 49.12.106.247
+- name: 🇩🇪 德国 24|cp甄选
+  server: 152.53.182.222
   port: 8443
   udp: true
-  type: hysteria2
-  password: psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY
-  sni: 49.12.106.247
-  skip-cert-verify: false
-  obfs: salamander
-  obfs-password: bGsXvXtL2Zg6qOCqIm1G9-sqr9qOcpsxZdnohYMUJdI
-- name: 🇩🇪 德国 31|cp甄选
-  server: 185.177.229.95
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 9e42c913-9d18-46ba-8017-93bcd6fce6c2
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇩🇪 德国 32|cp甄选
-  server: 193.108.117.61
-  port: 1270
+  reality-opts:
+    public-key: KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU
+    short-id: 10e6b484e4ec
+  servername: www.github.com
+  client-fingerprint: firefox
+- name: 🇩🇪 德国 25|cp甄选
+  server: n-eu-kdcs.cedarloopsync.com
+  port: 8443
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 88896e1e-f57f-4756-8b8c-03c957c52638
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
+  reality-opts:
+    public-key: -pP_Mp8kCBEGi61JzGMBpoibEHT8DM2OdYfduztguRc
+    short-id: 05f38d9594e5b99b
+  servername: n-eu-kdcs.cedarloopsync.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 26|cp甄选
+  server: 157.254.38.210
+  port: 20003
+  udp: true
+  type: trojan
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  sni: hk.catxstar.com
   skip-cert-verify: false
-- name: 🇩🇪 德国 33|cp甄选
+- name: 🇩🇪 德国 27|cp甄选
   server: 31.58.118.183
   port: 443
   udp: true
@@ -325,7 +283,20 @@ proxies:
   password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
   sni: dc1.evilnet.lat
   skip-cert-verify: false
-- name: 🇩🇪 德国 34|cp甄选
+- name: 🇩🇪 德国 28|cp甄选
+  server: 146.103.41.6
+  port: 9543
+  udp: true
+  type: vless
+  uuid: ff893538-4260-4236-8a20-055e9d45c0ce
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc
+    short-id: 123abcdf
+  servername: storage.yandexcloud.net
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 29|cp甄选
   server: 89.150.40.253
   port: 443
   udp: true
@@ -340,127 +311,7 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: 7b9452553f64
-- name: 🇩🇪 德国 35|cp甄选
-  server: 179.254.148.55
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4
-    short-id: c47eebaddf019503
-  servername: ger4.nfnpx.online
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 36|cp甄选
-  server: 177.3.216.57
-  port: 443
-  udp: true
-  type: vless
-  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
-    short-id: 8f3c6e2a1b5d4f09
-  servername: tradingview.com
-  client-fingerprint: firefox
-- name: 🇩🇪 德国 37|cp甄选
-  server: vlesse.fsonwon.tech
-  port: 443
-  udp: true
-  type: vmess
-  uuid: 1100b632-d82f-4427-ae6b-608cbeb48d46
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: vlesse.fsonwon.tech
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /vmess
-    headers:
-      Host: vlesse.fsonwon.tech
-- name: 🇩🇪 德国 38|cp甄选
-  server: 72.56.243.30
-  port: 25566
-  udp: true
-  type: vless
-  uuid: ab1cd3b1-db08-4088-9a1a-c4de97a62789
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA
-    short-id: 43dcff53849b81e6
-  servername: kookas.fi
-  client-fingerprint: ''
-- name: 🇩🇪 德国 39|cp甄选
-  server: 46.62.152.237
-  port: 8009
-  udp: true
-  type: vless
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
-  tls: true
-  servername: hy.cksurge.ir
-  skip-cert-verify: false
-- name: 🇩🇪 德国 40|cp甄选
-  server: 91.199.147.41
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4d945644-69ab-47e0-98b3-d43a6313135d
-  tls: true
-  servername: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /vl/SaXqikbSPA3ImtmZKAFin?ed=2560fp=chrome
-    headers:
-      Host: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
-- name: 🇩🇪 德国 41|cp甄选
-  server: 79.137.199.52
-  port: 21
-  udp: true
-  type: vless
-  uuid: 763e2ddd-c830-4f4f-801c-f6f2c3418d4f
-  tls: true
-  servername: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /@Marisa_kristi
-    headers:
-      Host: bapj1qapjk4.0sds0li1bwcz0i76it0gjxv1.workers.dev
-- name: 🇩🇪 德国 42|cp甄选
-  server: 191.217.215.228
-  port: 2096
-  udp: true
-  type: vless
-  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
-  tls: true
-  servername: st3b6e5.rumedia-cdn.com
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /cdn/v3/live
-- name: 🇩🇪 德国 43|cp甄选
-  server: files.plumstatic.com
-  port: 443
-  udp: true
-  type: vless
-  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
-  tls: true
-  servername: files.plumstatic.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /ws
-- name: 🇩🇪 德国 44|cp甄选
+- name: 🇩🇪 德国 30|cp甄选
   server: 162.159.152.118
   port: 2083
   udp: true
@@ -475,43 +326,168 @@ proxies:
     path: /
     headers:
       Host: site.check-looks.space
-- name: 🇩🇪 德国 45|cp甄选
-  server: 157.254.38.210
-  port: 20003
+- name: 🇩🇪 德国 31|cp甄选
+  server: 57.129.113.16
+  port: 8388
   udp: true
-  type: trojan
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  sni: hk.catxstar.com
-  skip-cert-verify: true
-- name: 🇩🇪 德国 46|cp甄选
-  server: 192.9.250.241
-  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: NcAXc0UZI6yQJE1p8QmOv8
+- name: 🇩🇪 德国 32|cp甄选
+  server: areal1.greewebservices.ir
+  port: 2425
   udp: true
-  type: vmess
-  uuid: ee716238-0808-4db5-a6be-145dab475114
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 805176fb-9aef-4dd9-88de-ffa8d66d7b83
   tls: true
-  servername: avgobeat.org
+  reality-opts:
+    public-key: MnPGY1Vo4ZbYdpLRTYHoolv5s_pwO41karyJfnQ0F3o
+    short-id: 9b60d3
+  servername: play.googleapis.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 33|cp甄选
+  server: 159.195.207.238
+  port: 49313
+  udp: true
+  type: vless
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+- name: 🇩🇪 德国 34|cp甄选
+  server: 46.62.152.237
+  port: 8009
+  udp: true
+  type: vless
+  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
+  tls: true
+  servername: hy.cksurge.ir
   skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /linkvws
-    headers:
-      Host: avgobeat.org
-- name: 🇩🇪 德国 47|cp甄选
-  server: 151.241.173.79
+- name: 🇩🇪 德国 35|cp甄选
+  server: wallweb-dd2e-69e6-ilg7rc.cranl.net
   port: 443
   udp: true
   type: vless
-  uuid: 9be4a83d-3717-418d-a845-e49147cf7d63
+  uuid: 69e67b28-2e41-4ded-b66e-5a1bba9d4cfd
+  tls: true
+  servername: wallweb-dd2e-69e6-ilg7rc.cranl.net
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: wallweb-dd2e-69e6-ilg7rc.cranl.net
+- name: 🇩🇪 德国 36|cp甄选
+  server: 178.162.254.38
+  port: 8388
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: itzvpn@321
+- name: 🇩🇪 德国 37|cp甄选
+  server: 45.129.242.56
+  port: 443
+  udp: true
+  type: vless
+  uuid: ebdfaf99-41d8-4e48-8196-d54510ffb556
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 2xM5VDhb-h96TPPJ68J9oTt8PI6bBPGT7Alz0N60qlw
-    short-id: c0129ed0f372d951
+    public-key: YURKlEQ3rap4KOXXGsVFZyYev2oDU2gCEbNTXPdKWRY
+    short-id: abcdef
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 38|cp甄选
+  server: 71b840t.de7.h1clayd.click
+  port: 443
+  udp: true
+  type: vless
+  uuid: 26843758-24de-4f76-b5d0-624038e353c4
+  tls: true
+  reality-opts:
+    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+    short-id: e572b6579ea525d4
+  servername: 71b840t.de7.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 39|cp甄选
+  server: 15.188.78.80
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+- name: 🇩🇪 德国 40|cp甄选
+  server: 191.217.215.228
+  port: 2096
+  udp: true
+  type: vless
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  tls: true
+  servername: st3b6e5.rumedia-cdn.com
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /cdn/v3/live
+- name: 🇩🇪 德国 41|cp甄选
+  server: n-eu-oidh.amberfieldtech.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: b8f74944-eece-4b77-bd5e-d7a37a737275
+  tls: true
+  servername: n-eu-oidh.amberfieldtech.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws-vless
+    headers:
+      Host: n-eu-oidh.amberfieldtech.com
+- name: 🇩🇪 德国 42|cp甄选
+  server: n-eu-oidh.amberfieldtech.com
+  port: 8443
+  udp: true
+  type: vless
+  uuid: b8f74944-eece-4b77-bd5e-d7a37a737275
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: BSTPquAsnsvB1y9zVfljcvDGPpZFPk6RjAOxrDrhrRw
+    short-id: 3315a86ce173209a
+  servername: n-eu-oidh.amberfieldtech.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 43|cp甄选
+  server: 151.241.173.122
+  port: 443
+  udp: true
+  type: vless
+  uuid: 61e05716-d2dd-47e0-914e-8d1eb6e7f952
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: IkfL34MRRnevuuUTIL21FaLNPO5YycYiMlSykwu6_FA
+    short-id: 4fc5cca298754087
   servername: www.apple.com
   client-fingerprint: safari
+- name: 🇩🇪 德国 44|cp甄选
+  server: cloud-de01.dynv6.net
+  port: 443
+  udp: true
+  type: vless
+  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
+    short-id: 8f3c6e2a1b5d4f09
+  servername: tradingview.com
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 45|cp甄选
+  server: 47.254.149.216
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
 proxy-groups:
 - name: PROXIES
   type: select
@@ -562,8 +538,6 @@ proxy-groups:
   - 🇩🇪 德国 43|cp甄选
   - 🇩🇪 德国 44|cp甄选
   - 🇩🇪 德国 45|cp甄选
-  - 🇩🇪 德国 46|cp甄选
-  - 🇩🇪 德国 47|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -614,7 +588,5 @@ proxy-groups:
   - 🇩🇪 德国 43|cp甄选
   - 🇩🇪 德国 44|cp甄选
   - 🇩🇪 德国 45|cp甄选
-  - 🇩🇪 德国 46|cp甄选
-  - 🇩🇪 德国 47|cp甄选
 rules:
 - MATCH,PROXIES

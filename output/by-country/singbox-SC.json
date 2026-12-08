@@ -6,25 +6,6 @@
     {
       "type": "vless",
       "tag": "🇸🇨 塞舌尔 01|cp甄选",
-      "server": "45.145.56.45",
-      "server_port": 443,
-      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
-      "tls": {
-        "enabled": true,
-        "server_name": "45.145.56.78",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "grpc"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇨 塞舌尔 02|cp甄选",
       "server": "201.4.100.9",
       "server_port": 443,
       "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
@@ -45,7 +26,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇨 塞舌尔 03|cp甄选",
+      "tag": "🇸🇨 塞舌尔 02|cp甄选",
       "server": "45.158.185.170",
       "server_port": 443,
       "uuid": "d7ab345b-c269-4add-812d-d63d6a6642df",
@@ -66,69 +47,24 @@
     },
     {
       "type": "vless",
-      "tag": "🇸🇨 塞舌尔 04|cp甄选",
-      "server": "51.20.202.203",
+      "tag": "🇸🇨 塞舌尔 03|cp甄选",
+      "server": "45.145.56.45",
       "server_port": 443,
-      "uuid": "dcf8afe4-f082-43cd-9c7e-efabc25fa905",
+      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
       "tls": {
         "enabled": true,
-        "server_name": "aiyawoqushangtoule.dpdns.org",
+        "server_name": "45.145.56.78",
         "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "edge"
         }
       },
       "transport": {
-        "type": "ws",
-        "path": "/pyip=ProxyIP.SE.CMLiussss.net",
-        "headers": {
-          "Host": "aiyawoqushangtoule.dpdns.org"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇨 塞舌尔 05|cp甄选",
-      "server": "196.196.5.28",
-      "server_port": 443,
-      "uuid": "dcf8afe4-f082-43cd-9c7e-efabc25fa905",
-      "tls": {
-        "enabled": true,
-        "server_name": "aiyawoqushangtoule.dpdns.org",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/pyip=ProxyIP.SE.CMLiussss.net",
-        "headers": {
-          "Host": "aiyawoqushangtoule.dpdns.org"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇨 塞舌尔 06|cp甄选",
-      "server": "da1c91t.es2.hopnode.icu",
-      "server_port": 443,
-      "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "da1c91t.es2.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ",
-          "short_id": "495b02e4ce9bacd3"
-        }
+        "type": "grpc"
       }
     },
     {
@@ -138,10 +74,7 @@
         "auto",
         "🇸🇨 塞舌尔 01|cp甄选",
         "🇸🇨 塞舌尔 02|cp甄选",
-        "🇸🇨 塞舌尔 03|cp甄选",
-        "🇸🇨 塞舌尔 04|cp甄选",
-        "🇸🇨 塞舌尔 05|cp甄选",
-        "🇸🇨 塞舌尔 06|cp甄选"
+        "🇸🇨 塞舌尔 03|cp甄选"
       ]
     },
     {
@@ -150,10 +83,7 @@
       "outbounds": [
         "🇸🇨 塞舌尔 01|cp甄选",
         "🇸🇨 塞舌尔 02|cp甄选",
-        "🇸🇨 塞舌尔 03|cp甄选",
-        "🇸🇨 塞舌尔 04|cp甄选",
-        "🇸🇨 塞舌尔 05|cp甄选",
-        "🇸🇨 塞舌尔 06|cp甄选"
+        "🇸🇨 塞舌尔 03|cp甄选"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
