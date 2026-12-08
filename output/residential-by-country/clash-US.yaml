@@ -4,28 +4,32 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇱🇰 斯里兰卡 01|cp甄选
-  server: 199.181.197.1
-  port: 8080
+- name: 🇺🇸 美国 01 (家宽)|cp甄选
+  server: 172.66.47.45
+  port: 2083
   udp: true
   type: vless
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
+  tls: true
+  servername: wk1.f1w.de5.net
+  skip-cert-verify: false
+  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: free.nadun.store
+      Host: wk1.f1w.de5.net
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇱🇰 斯里兰卡 01|cp甄选
+  - 🇺🇸 美国 01 (家宽)|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇱🇰 斯里兰卡 01|cp甄选
+  - 🇺🇸 美国 01 (家宽)|cp甄选
 rules:
 - MATCH,PROXIES

@@ -18,20 +18,300 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: chrome
 - name: 🇱🇻 拉脱维亚 02|cp甄选
-  server: 144.31.18.183
-  port: 8443
+  server: 217.60.60.38
+  port: 443
   udp: true
   type: vless
-  uuid: 868f8edb-1dad-4ce5-bb3a-57eee507650b
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
   tls: true
-  reality-opts:
-    public-key: KVxmRyMeJumhNsTDyn6mcdP-hrqqiGIag137qMeotX8
-    short-id: a7c29e15f40b8d63
-  servername: lv1front.alexdevtool.com
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 拉脱维亚 03|cp甄选
+  server: 31.57.106.35
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 拉脱维亚 04|cp甄选
+  server: 31.59.41.159
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 拉脱维亚 05|cp甄选
+  server: 31.57.24.217
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 拉脱维亚 06|cp甄选
+  server: 193.47.60.247
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 拉脱维亚 07|cp甄选
+  server: 185.242.107.169
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 拉脱维亚 08|cp甄选
+  server: 31.56.113.17
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 拉脱维亚 09|cp甄选
+  server: 46.8.228.102
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 拉脱维亚 10|cp甄选
+  server: 31.57.26.96
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 拉脱维亚 11|cp甄选
+  server: 31.56.206.215
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 拉脱维亚 12|cp甄选
+  server: 81.85.74.208
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 拉脱维亚 13|cp甄选
+  server: 188.130.206.87
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 拉脱维亚 14|cp甄选
+  server: 104.252.127.58
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 拉脱维亚 15|cp甄选
+  server: 31.57.105.140
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 拉脱维亚 16|cp甄选
+  server: 31.59.41.193
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 拉脱维亚 17|cp甄选
+  server: 95.182.90.125
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 拉脱维亚 18|cp甄选
+  server: 31.58.77.150
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 拉脱维亚 19|cp甄选
+  server: dl.plumstatic.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  tls: true
+  servername: dl.plumstatic.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+- name: 🇱🇻 拉脱维亚 20|cp甄选
+  server: s3.plumstatic.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  tls: true
+  servername: s3.plumstatic.com
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /ws
+- name: 🇱🇻 拉脱维亚 21|cp甄选
+  server: 31.57.106.126
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
 proxy-groups:
 - name: PROXIES
   type: select
@@ -39,6 +319,25 @@ proxy-groups:
   - AUTO
   - 🇱🇻 拉脱维亚 01|cp甄选
   - 🇱🇻 拉脱维亚 02|cp甄选
+  - 🇱🇻 拉脱维亚 03|cp甄选
+  - 🇱🇻 拉脱维亚 04|cp甄选
+  - 🇱🇻 拉脱维亚 05|cp甄选
+  - 🇱🇻 拉脱维亚 06|cp甄选
+  - 🇱🇻 拉脱维亚 07|cp甄选
+  - 🇱🇻 拉脱维亚 08|cp甄选
+  - 🇱🇻 拉脱维亚 09|cp甄选
+  - 🇱🇻 拉脱维亚 10|cp甄选
+  - 🇱🇻 拉脱维亚 11|cp甄选
+  - 🇱🇻 拉脱维亚 12|cp甄选
+  - 🇱🇻 拉脱维亚 13|cp甄选
+  - 🇱🇻 拉脱维亚 14|cp甄选
+  - 🇱🇻 拉脱维亚 15|cp甄选
+  - 🇱🇻 拉脱维亚 16|cp甄选
+  - 🇱🇻 拉脱维亚 17|cp甄选
+  - 🇱🇻 拉脱维亚 18|cp甄选
+  - 🇱🇻 拉脱维亚 19|cp甄选
+  - 🇱🇻 拉脱维亚 20|cp甄选
+  - 🇱🇻 拉脱维亚 21|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -46,5 +345,24 @@ proxy-groups:
   proxies:
   - 🇱🇻 拉脱维亚 01|cp甄选
   - 🇱🇻 拉脱维亚 02|cp甄选
+  - 🇱🇻 拉脱维亚 03|cp甄选
+  - 🇱🇻 拉脱维亚 04|cp甄选
+  - 🇱🇻 拉脱维亚 05|cp甄选
+  - 🇱🇻 拉脱维亚 06|cp甄选
+  - 🇱🇻 拉脱维亚 07|cp甄选
+  - 🇱🇻 拉脱维亚 08|cp甄选
+  - 🇱🇻 拉脱维亚 09|cp甄选
+  - 🇱🇻 拉脱维亚 10|cp甄选
+  - 🇱🇻 拉脱维亚 11|cp甄选
+  - 🇱🇻 拉脱维亚 12|cp甄选
+  - 🇱🇻 拉脱维亚 13|cp甄选
+  - 🇱🇻 拉脱维亚 14|cp甄选
+  - 🇱🇻 拉脱维亚 15|cp甄选
+  - 🇱🇻 拉脱维亚 16|cp甄选
+  - 🇱🇻 拉脱维亚 17|cp甄选
+  - 🇱🇻 拉脱维亚 18|cp甄选
+  - 🇱🇻 拉脱维亚 19|cp甄选
+  - 🇱🇻 拉脱维亚 20|cp甄选
+  - 🇱🇻 拉脱维亚 21|cp甄选
 rules:
 - MATCH,PROXIES
