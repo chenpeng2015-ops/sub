@@ -4,26 +4,30 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇧🇭 BH 01|cp甄选",
-      "server": "credit.last-man-app.tokenized.name",
-      "server_port": 21655,
-      "method": "2022-blake3-aes-256-gcm",
-      "password": "xsJ1P6STGKfIMQeEYxV7nz/89/4UARIulGK8gpJ5OnU=:0iv4j7EdPy80EPDNTH1phHEr7nFGA3Ciuw2di1+FURw="
+      "type": "hysteria2",
+      "tag": "🇹🇷 土耳其 01|cp甄选",
+      "server": "tr-bur-01.theunknows.com",
+      "server_port": 444,
+      "password": "a8dffcbf-d83e-4711-8694-3a865c39704f",
+      "tls": {
+        "enabled": true,
+        "server_name": "tr-bur-01.theunknows.com",
+        "insecure": false
+      }
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇭 BH 01|cp甄选"
+        "🇹🇷 土耳其 01|cp甄选"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇭 BH 01|cp甄选"
+        "🇹🇷 土耳其 01|cp甄选"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

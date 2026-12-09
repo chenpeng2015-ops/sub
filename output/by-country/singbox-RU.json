@@ -4,23 +4,15 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "hysteria2",
       "tag": "🇷🇺 俄罗斯 01|cp甄选",
-      "server": "187.55.172.172",
-      "server_port": 443,
-      "uuid": "36c7a91d-d589-4c26-ac59-a4999d700eb2",
-      "flow": "xtls-rprx-vision",
+      "server": "103.88.243.142",
+      "server_port": 11592,
+      "password": "41edb44c8e",
       "tls": {
         "enabled": true,
-        "server_name": "news.cityguide.site",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
+        "server_name": "srv-17e124.21freedom.net",
+        "insecure": true
       }
     },
     {
@@ -48,15 +40,45 @@
       }
     },
     {
-      "type": "hysteria2",
+      "type": "vless",
       "tag": "🇷🇺 俄罗斯 03|cp甄选",
-      "server": "103.88.243.142",
-      "server_port": 11592,
-      "password": "41edb44c8e",
+      "server": "46.243.234.230",
+      "server_port": 2053,
+      "uuid": "ecf8ecaa-2a11-43ac-93fb-8b02a11f4668",
       "tls": {
         "enabled": true,
-        "server_name": "srv-17e124",
-        "insecure": true
+        "server_name": "burstwe.net",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ]
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/api/v2/events",
+        "headers": {
+          "Host": "burstwe.net"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 04|cp甄选",
+      "server": "81.177.219.9",
+      "server_port": 443,
+      "uuid": "c7cfb9df-6669-0001-b067-a6cebd156aa9",
+      "tls": {
+        "enabled": true,
+        "server_name": "qospnctxoflmacqsro.fcloudservices.site",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       }
     },
     {
@@ -66,7 +88,8 @@
         "auto",
         "🇷🇺 俄罗斯 01|cp甄选",
         "🇷🇺 俄罗斯 02|cp甄选",
-        "🇷🇺 俄罗斯 03|cp甄选"
+        "🇷🇺 俄罗斯 03|cp甄选",
+        "🇷🇺 俄罗斯 04|cp甄选"
       ]
     },
     {
@@ -75,7 +98,8 @@
       "outbounds": [
         "🇷🇺 俄罗斯 01|cp甄选",
         "🇷🇺 俄罗斯 02|cp甄选",
-        "🇷🇺 俄罗斯 03|cp甄选"
+        "🇷🇺 俄罗斯 03|cp甄选",
+        "🇷🇺 俄罗斯 04|cp甄选"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
