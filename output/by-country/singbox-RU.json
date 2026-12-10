@@ -4,16 +4,40 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "hysteria2",
       "tag": "🇷🇺 俄罗斯 01|cp甄选",
-      "server": "130.49.189.158",
-      "server_port": 43558,
-      "method": "chacha20-ietf-poly1305",
-      "password": "LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog="
+      "server": "103.88.243.142",
+      "server_port": 11592,
+      "password": "41edb44c8e",
+      "tls": {
+        "enabled": true,
+        "server_name": "103.88.243.142",
+        "insecure": true
+      }
     },
     {
       "type": "vless",
       "tag": "🇷🇺 俄罗斯 02|cp甄选",
+      "server": "5.23.53.44",
+      "server_port": 443,
+      "uuid": "62713f49-9138-410b-b249-7a53c843c5d2",
+      "tls": {
+        "enabled": true,
+        "server_name": "baza221.wba-pn.ru",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 03|cp甄选",
       "server": "9a7c6ct.msk5.hopnode.icu",
       "server_port": 443,
       "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
@@ -33,15 +57,23 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇷🇺 俄罗斯 03|cp甄选",
-      "server": "103.88.243.142",
-      "server_port": 11592,
-      "password": "41edb44c8e",
+      "type": "vless",
+      "tag": "🇷🇺 俄罗斯 04|cp甄选",
+      "server": "178.18.158.244",
+      "server_port": 443,
+      "uuid": "7a87ea64-2889-4a45-a94c-10633df85b5c",
       "tls": {
         "enabled": true,
-        "server_name": "srv-17e124.21freedom.net",
-        "insecure": false
+        "server_name": "aparat.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "tAf5cO0hH7qjNby2LJ92RNW9lHKqBWptP7k8NAZlcWo",
+          "short_id": "9678f70a3852"
+        }
       }
     },
     {
@@ -51,7 +83,8 @@
         "auto",
         "🇷🇺 俄罗斯 01|cp甄选",
         "🇷🇺 俄罗斯 02|cp甄选",
-        "🇷🇺 俄罗斯 03|cp甄选"
+        "🇷🇺 俄罗斯 03|cp甄选",
+        "🇷🇺 俄罗斯 04|cp甄选"
       ]
     },
     {
@@ -60,7 +93,8 @@
       "outbounds": [
         "🇷🇺 俄罗斯 01|cp甄选",
         "🇷🇺 俄罗斯 02|cp甄选",
-        "🇷🇺 俄罗斯 03|cp甄选"
+        "🇷🇺 俄罗斯 03|cp甄选",
+        "🇷🇺 俄罗斯 04|cp甄选"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -5,55 +5,23 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 01|cp甄选
-  server: 107.161.174.215
+  server: tr.subscriptionservice.ir
   port: 2089
   udp: true
   type: ss
   cipher: chacha20-ietf-poly1305
-  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
-- name: 🇹🇷 土耳其 02|cp甄选
-  server: 45.141.148.251
-  port: 2083
-  udp: true
-  type: vless
-  uuid: a12875f4-5f79-463c-8f16-6b4099ccb24c
-  tls: true
-  servername: 45.141.148.251
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: insta-52d8d9b3
-- name: 🇹🇷 土耳其 03|cp甄选
-  server: 45.141.148.251
-  port: 2087
-  udp: true
-  type: vless
-  uuid: a12875f4-5f79-463c-8f16-6b4099ccb24c
-  tls: true
-  servername: 45.141.148.251
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /yt-28aa510a
-    headers:
-      Host: 45.141.148.251
+  password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇹🇷 土耳其 01|cp甄选
-  - 🇹🇷 土耳其 02|cp甄选
-  - 🇹🇷 土耳其 03|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇹🇷 土耳其 01|cp甄选
-  - 🇹🇷 土耳其 02|cp甄选
-  - 🇹🇷 土耳其 03|cp甄选
 rules:
 - MATCH,PROXIES

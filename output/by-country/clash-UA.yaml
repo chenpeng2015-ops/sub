@@ -4,30 +4,30 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇩🇰 丹麦 01|cp甄选
-  server: 9.205.153.93
+- name: 🇺🇦 乌克兰 01|cp甄选
+  server: 87.76.164.4
   port: 443
   udp: true
   type: vless
-  uuid: 4001213f-540e-42b3-8b70-b812a6ae981f
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 2aaXoXf7hqQi_f0vYkhu_1oAcxrwwf4F6h51ljvz-lg
-    short-id: 3e58f1cd0d95a553
-  servername: www.msftconnecttest.com
-  client-fingerprint: chrome
+    public-key: tkvZv6vOQHNQIhbPTf-RakrxeCoM0ZMFbje6aGbVohE
+    short-id: f88163fb9c4da491
+  servername: lv-outgress.cdn.msemse.ru
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇩🇰 丹麦 01|cp甄选
+  - 🇺🇦 乌克兰 01|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇰 丹麦 01|cp甄选
+  - 🇺🇦 乌克兰 01|cp甄选
 rules:
 - MATCH,PROXIES
