@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇮🇹 意大利 01|cp甄选",
-      "server": "202.50.253.72",
+      "server": "202.50.253.90",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -22,7 +22,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇮🇹 意大利 03|cp甄选",
-      "server": "202.50.253.81",
+      "server": "202.50.253.72",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -30,22 +30,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇮🇹 意大利 04|cp甄选",
-      "server": "202.50.253.27",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 05|cp甄选",
-      "server": "202.50.253.54",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 06|cp甄选",
       "server": "202.50.253.36",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -53,23 +37,23 @@
     },
     {
       "type": "shadowsocks",
+      "tag": "🇮🇹 意大利 05|cp甄选",
+      "server": "202.50.253.27",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇮🇹 意大利 06|cp甄选",
+      "server": "185.164.175.81",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
       "tag": "🇮🇹 意大利 07|cp甄选",
-      "server": "202.50.253.63",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 08|cp甄选",
-      "server": "202.50.253.18",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 09|cp甄选",
       "server": "202.50.253.45",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -77,8 +61,24 @@
     },
     {
       "type": "shadowsocks",
+      "tag": "🇮🇹 意大利 08|cp甄选",
+      "server": "202.50.253.54",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇮🇹 意大利 09|cp甄选",
+      "server": "202.50.253.18",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
       "tag": "🇮🇹 意大利 10|cp甄选",
-      "server": "202.50.253.90",
+      "server": "202.50.253.63",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -86,7 +86,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇮🇹 意大利 11|cp甄选",
-      "server": "185.164.175.81",
+      "server": "202.50.253.81",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -94,38 +94,31 @@
     {
       "type": "vless",
       "tag": "🇮🇹 意大利 12|cp甄选",
-      "server": "82.118.16.187",
+      "server": "172.213.240.54",
       "server_port": 443,
-      "uuid": "dc2259c4-388e-4285-ba18-df619b6672b6",
+      "uuid": "385773c5-dcda-436f-a271-7226ec6da178",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "dl.google.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": ""
         },
         "reality": {
           "enabled": true,
-          "public_key": "R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU",
-          "short_id": "cd6065902eea7a02"
+          "public_key": "NQNGpXmYPxeXuLlEQhWppsXRqCiv1MT2M5ry7gmVSAE",
+          "short_id": "8d068b86dc62227f"
         }
       }
     },
     {
-      "type": "shadowsocks",
+      "type": "vless",
       "tag": "🇮🇹 意大利 13|cp甄选",
-      "server": "91.201.65.122",
-      "server_port": 9002,
-      "method": "aes-256-cfb",
-      "password": "b8KkNDjEd5QqFyRm"
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇹 意大利 14|cp甄选",
-      "server": "57.131.38.163",
-      "server_port": 2053,
-      "uuid": "06184d34-c8c0-403b-9df7-f5cbd865650f",
+      "server": "104.105.78.166",
+      "server_port": 63409,
+      "uuid": "ace100cb-9a4b-4412-ae3c-92de6d3362ff",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
         "server_name": "www.cloudflare.com",
@@ -135,29 +128,8 @@
         },
         "reality": {
           "enabled": true,
-          "public_key": "r0dikfj3S7_pyyxCvciNVDIlCHhM3JUgWbqCOOeAIVI",
-          "short_id": "26add55edd7d1e11"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇹 意大利 15|cp甄选",
-      "server": "82.118.16.189",
-      "server_port": 443,
-      "uuid": "29f178f7-f96f-46ba-8fc0-bbcd690ba788",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "zmo2VkZkfjh2kWjaRghXUs39ImQo87LmPhjvzbX3yB4",
-          "short_id": "1e9a49dd374c1191"
+          "public_key": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
+          "short_id": "1f2519bb96e5589c"
         }
       }
     },
@@ -178,9 +150,7 @@
         "🇮🇹 意大利 10|cp甄选",
         "🇮🇹 意大利 11|cp甄选",
         "🇮🇹 意大利 12|cp甄选",
-        "🇮🇹 意大利 13|cp甄选",
-        "🇮🇹 意大利 14|cp甄选",
-        "🇮🇹 意大利 15|cp甄选"
+        "🇮🇹 意大利 13|cp甄选"
       ]
     },
     {
@@ -199,9 +169,7 @@
         "🇮🇹 意大利 10|cp甄选",
         "🇮🇹 意大利 11|cp甄选",
         "🇮🇹 意大利 12|cp甄选",
-        "🇮🇹 意大利 13|cp甄选",
-        "🇮🇹 意大利 14|cp甄选",
-        "🇮🇹 意大利 15|cp甄选"
+        "🇮🇹 意大利 13|cp甄选"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
