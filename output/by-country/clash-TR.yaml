@@ -5,19 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇷 土耳其 01|cp甄选
-  server: 144.31.130.96
-  port: 443
-  udp: true
-  type: vless
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I
-    short-id: 76fcb5564b425e62
-  servername: tr1.nfnpx.online
-  client-fingerprint: chrome
-- name: 🇹🇷 土耳其 02|cp甄选
   server: 45.92.219.110
   port: 2089
   udp: true
@@ -30,13 +17,11 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇹🇷 土耳其 01|cp甄选
-  - 🇹🇷 土耳其 02|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇹🇷 土耳其 01|cp甄选
-  - 🇹🇷 土耳其 02|cp甄选
 rules:
 - MATCH,PROXIES

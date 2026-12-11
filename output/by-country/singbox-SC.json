@@ -6,6 +6,25 @@
     {
       "type": "vless",
       "tag": "🇸🇨 塞舌尔 01|cp甄选",
+      "server": "45.145.56.45",
+      "server_port": 443,
+      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
+      "tls": {
+        "enabled": true,
+        "server_name": "45.145.56.78",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      },
+      "transport": {
+        "type": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇸🇨 塞舌尔 02|cp甄选",
       "server": "201.4.100.9",
       "server_port": 443,
       "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
@@ -25,53 +44,8 @@
       }
     },
     {
-      "type": "trojan",
-      "tag": "🇸🇨 塞舌尔 02|cp甄选",
-      "server": "31.77.138.59",
-      "server_port": 443,
-      "password": "wmE07TDrSE4z1-c6weJurQP827HLp6wQ",
-      "tls": {
-        "enabled": true,
-        "server_name": "fl.global-cdn.org",
-        "insecure": false,
-        "alpn": [
-          "h2"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "ajv"
-      }
-    },
-    {
       "type": "vless",
       "tag": "🇸🇨 塞舌尔 03|cp甄选",
-      "server": "45.145.56.45",
-      "server_port": 443,
-      "uuid": "c23c9520-ae93-4380-8328-921fd7bedc5f",
-      "tls": {
-        "enabled": true,
-        "server_name": "45.145.56.78",
-        "insecure": false,
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
-      },
-      "transport": {
-        "type": "grpc"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇸🇨 塞舌尔 04|cp甄选",
       "server": "196.196.149.4",
       "server_port": 443,
       "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
@@ -100,8 +74,7 @@
         "auto",
         "🇸🇨 塞舌尔 01|cp甄选",
         "🇸🇨 塞舌尔 02|cp甄选",
-        "🇸🇨 塞舌尔 03|cp甄选",
-        "🇸🇨 塞舌尔 04|cp甄选"
+        "🇸🇨 塞舌尔 03|cp甄选"
       ]
     },
     {
@@ -110,8 +83,7 @@
       "outbounds": [
         "🇸🇨 塞舌尔 01|cp甄选",
         "🇸🇨 塞舌尔 02|cp甄选",
-        "🇸🇨 塞舌尔 03|cp甄选",
-        "🇸🇨 塞舌尔 04|cp甄选"
+        "🇸🇨 塞舌尔 03|cp甄选"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
