@@ -4,26 +4,30 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇧🇭 BH 01|cp甄选",
-      "server": "16.192.160.83",
-      "server_port": 21655,
-      "method": "2022-blake3-aes-256-gcm",
-      "password": "xsJ1P6STGKfIMQeEYxV7nz/89/4UARIulGK8gpJ5OnU=:0iv4j7EdPy80EPDNTH1phHEr7nFGA3Ciuw2di1+FURw="
+      "type": "trojan",
+      "tag": "🇭🇰 中国香港 01 (家宽)|cp甄选",
+      "server": "hkff.fzvip1.com",
+      "server_port": 27110,
+      "password": "9ec9f3de-cb43-418e-9377-22e5e404c784",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.biliimg.com",
+        "insecure": true
+      }
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇭 BH 01|cp甄选"
+        "🇭🇰 中国香港 01 (家宽)|cp甄选"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇭 BH 01|cp甄选"
+        "🇭🇰 中国香港 01 (家宽)|cp甄选"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -12,6 +12,20 @@ proxies:
   cipher: aes-256-cfb
   password: U6qnYRhfyDmn8sgn
 - name: 🇵🇱 波兰 02|cp甄选
+  server: 217.30.10.44
+  port: 9071
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: mENfxTFQpRKKh4As
+- name: 🇵🇱 波兰 03|cp甄选
+  server: 217.30.10.44
+  port: 9099
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: 7heRqkPG3hg4UnRm
+- name: 🇵🇱 波兰 04|cp甄选
   server: 144.31.171.12
   port: 443
   udp: true
@@ -24,7 +38,7 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: ''
-- name: 🇵🇱 波兰 03|cp甄选
+- name: 🇵🇱 波兰 05|cp甄选
   server: 84.75.64.244
   port: 443
   udp: true
@@ -36,34 +50,66 @@ proxies:
     short-id: 3931b14844ada3ca
   servername: 619d4dt.pl12.safetunn.shop
   client-fingerprint: firefox
-- name: 🇵🇱 波兰 04|cp甄选
-  server: 82.22.41.62
+- name: 🇵🇱 波兰 06|cp甄选
+  server: 150.251.113.34
   port: 443
   udp: true
   type: vless
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  uuid: d7d724b5-17ce-4f3c-877d-dfbf0f07afa1
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: HceWPISvmIXkrF7LdkHgBvnTP2wScV7veWbEpODRTQM
-    short-id: db6c5ea1b87e1f59
-  servername: usher.ttvnw.net
-  client-fingerprint: firefox
-- name: 🇵🇱 波兰 05|cp甄选
-  server: 151.115.101.137
+    public-key: 8yMLSTbkpJFfbgTjNzotzz7U8OT6AERrclgKdKrXXW8
+    short-id: 150a627d15154cf2
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 07|cp甄选
+  server: 151.115.101.142
   port: 443
   udp: true
   type: trojan
-  password: 2wVh7zEyoTHQ6VXyzWq_2spKGsGaXhKh
+  password: PogNeek8Yh2tkoL-SPqroS86LVUMRXj3
   sni: static.24ip.me
   skip-cert-verify: false
-- name: 🇵🇱 波兰 06|cp甄选
-  server: 16.192.160.83
-  port: 21652
+- name: 🇵🇱 波兰 08|cp甄选
+  server: 45.194.66.177
+  port: 443
   udp: true
-  type: ss
-  cipher: 2022-blake3-aes-256-gcm
-  password: adgmxvCMpQrseAKMNL4jpL46M9go7CjHvvrdVuRy5Fg=:0iv4j7EdPy80EPDNTH1phHEr7nFGA3Ciuw2di1+FURw=
+  type: vless
+  uuid: 352a250d-080b-47b5-b7db-f9f8fa31c551
+  flow: xtls-rprx-vision
+  tls: true
+  servername: 31tawwo0.virtual-network.lol
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🇵🇱 波兰 09|cp甄选
+  server: 177.1.183.158
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6b45f166-225a-4b96-8d6b-a33fcabfb54f
+  tls: true
+  servername: fieldnotes.invisiblepath.beauty
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: glush.pl.wifi.v1
+- name: 🇵🇱 波兰 10|cp甄选
+  server: 103.112.70.144
+  port: 32812
+  udp: true
+  type: vless
+  uuid: 77fe9ae4-4f51-407e-bfe5-26ea32988f98
+  tls: true
+  reality-opts:
+    public-key: rQ9qSUUEQCECErU7IKTfEg_EQ1ZSyQUoSxiOLACaJ0E
+    short-id: d43a51d6b0196f97
+  servername: pl2.jetstoreapp.ru
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 9d0812dacc59
 proxy-groups:
 - name: PROXIES
   type: select
@@ -75,6 +121,10 @@ proxy-groups:
   - 🇵🇱 波兰 04|cp甄选
   - 🇵🇱 波兰 05|cp甄选
   - 🇵🇱 波兰 06|cp甄选
+  - 🇵🇱 波兰 07|cp甄选
+  - 🇵🇱 波兰 08|cp甄选
+  - 🇵🇱 波兰 09|cp甄选
+  - 🇵🇱 波兰 10|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -86,5 +136,9 @@ proxy-groups:
   - 🇵🇱 波兰 04|cp甄选
   - 🇵🇱 波兰 05|cp甄选
   - 🇵🇱 波兰 06|cp甄选
+  - 🇵🇱 波兰 07|cp甄选
+  - 🇵🇱 波兰 08|cp甄选
+  - 🇵🇱 波兰 09|cp甄选
+  - 🇵🇱 波兰 10|cp甄选
 rules:
 - MATCH,PROXIES

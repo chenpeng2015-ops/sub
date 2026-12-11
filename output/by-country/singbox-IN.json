@@ -4,21 +4,60 @@
   },
   "outbounds": [
     {
-      "type": "hysteria2",
+      "type": "vless",
       "tag": "🇮🇳 印度 01|cp甄选",
-      "server": "starlink-fin1.251313.xyz",
-      "server_port": 443,
-      "password": "G56238Q0EQESm3j5LFzql2DR",
+      "server": "194.61.31.126",
+      "server_port": 2053,
+      "uuid": "5417d0d9-ba23-42a1-9425-bba5567a85e3",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "insecure": true
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI",
+          "short_id": "83877c9bc8b1934e"
+        }
       }
     },
     {
       "type": "vless",
       "tag": "🇮🇳 印度 02|cp甄选",
-      "server": "93.152.217.175",
+      "server": "13.140.56.100",
+      "server_port": 14430,
+      "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
+      "transport": {
+        "type": "ws",
+        "path": "/vless"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇳 印度 03|cp甄选",
+      "server": "178.212.35.198",
+      "server_port": 443,
+      "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q",
+          "short_id": "6bdc8320"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇳 印度 04|cp甄选",
+      "server": "insightfailover.ratethatrestaurant.org",
       "server_port": 443,
       "uuid": "cb37b50d-6568-0003-a138-793bc34e02ca",
       "tls": {
@@ -37,58 +76,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇮🇳 印度 03|cp甄选",
-      "server": "178.212.35.198",
-      "server_port": 443,
-      "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q",
-          "short_id": "6bdc8320"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇳 印度 04|cp甄选",
-      "server": "194.61.31.126",
-      "server_port": 2053,
-      "uuid": "5417d0d9-ba23-42a1-9425-bba5567a85e3",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI",
-          "short_id": "83877c9bc8b1934e"
-        }
-      }
-    },
-    {
-      "type": "vless",
       "tag": "🇮🇳 印度 05|cp甄选",
-      "server": "13.140.56.100",
-      "server_port": 14430,
-      "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
-      "transport": {
-        "type": "ws",
-        "path": "/vless"
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇮🇳 印度 06|cp甄选",
       "server": "xray-ikmqcro3-rapid-river-6.cloady.io",
       "server_port": 443,
       "uuid": "213224a4-6cd1-b7f4-8bbc-4f50e5ed847b",
@@ -103,18 +91,6 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇮🇳 印度 07|cp甄选",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
-      "security": "auto",
-      "transport": {
-        "type": "ws",
-        "path": "/"
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -123,9 +99,7 @@
         "🇮🇳 印度 02|cp甄选",
         "🇮🇳 印度 03|cp甄选",
         "🇮🇳 印度 04|cp甄选",
-        "🇮🇳 印度 05|cp甄选",
-        "🇮🇳 印度 06|cp甄选",
-        "🇮🇳 印度 07|cp甄选"
+        "🇮🇳 印度 05|cp甄选"
       ]
     },
     {
@@ -136,9 +110,7 @@
         "🇮🇳 印度 02|cp甄选",
         "🇮🇳 印度 03|cp甄选",
         "🇮🇳 印度 04|cp甄选",
-        "🇮🇳 印度 05|cp甄选",
-        "🇮🇳 印度 06|cp甄选",
-        "🇮🇳 印度 07|cp甄选"
+        "🇮🇳 印度 05|cp甄选"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
