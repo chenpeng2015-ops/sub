@@ -1,0 +1,65 @@
+{
+  "log": {
+    "level": "warn"
+  },
+  "outbounds": [
+    {
+      "type": "vmess",
+      "tag": "🇹🇷 土耳其 01|cp甄选",
+      "server": "155.103.70.195",
+      "server_port": 26779,
+      "uuid": "82648b5b-b01f-4bee-b9dd-260144fe6be4",
+      "security": "auto"
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 02|cp甄选",
+      "server": "game.celvixo.ir",
+      "server_port": 2087,
+      "uuid": "5901d318-a4d7-4b6e-5528-17febccab1a0",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "cp.xelzano.ir"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇹🇷 土耳其 03|cp甄选",
+      "server": "45.92.219.110",
+      "server_port": 2089,
+      "method": "chacha20-ietf-poly1305",
+      "password": "T199MCnogZBKi0QJdcSgUnoL3U9wl7t1"
+    },
+    {
+      "type": "selector",
+      "tag": "select",
+      "outbounds": [
+        "auto",
+        "🇹🇷 土耳其 01|cp甄选",
+        "🇹🇷 土耳其 02|cp甄选",
+        "🇹🇷 土耳其 03|cp甄选"
+      ]
+    },
+    {
+      "type": "urltest",
+      "tag": "auto",
+      "outbounds": [
+        "🇹🇷 土耳其 01|cp甄选",
+        "🇹🇷 土耳其 02|cp甄选",
+        "🇹🇷 土耳其 03|cp甄选"
+      ],
+      "url": "https://www.gstatic.com/generate_204"
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    },
+    {
+      "type": "block",
+      "tag": "block"
+    }
+  ]
+}

@@ -5,38 +5,26 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇵🇱 波兰 01|cp甄选
-  server: 144.31.171.20
-  port: 443
-  udp: true
-  type: vless
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
-  tls: true
-  servername: pl2.omgcloud.ru
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: ''
-- name: 🇵🇱 波兰 02|cp甄选
-  server: pl5.starmy.store
-  port: 443
-  udp: true
-  type: vless
-  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: qPOGBkAI43ljz30wiuldy-99drHjAzZRo8ihELJbaU8
-    short-id: 0f8671ebcdfb3d6b
-  servername: pl5.starmy.store
-  client-fingerprint: edge
-- name: 🇵🇱 波兰 03|cp甄选
   server: 217.30.10.44
-  port: 9099
+  port: 9062
   udp: true
   type: ss
   cipher: aes-256-cfb
-  password: 7heRqkPG3hg4UnRm
+  password: tkhHVxxfM2QErBWe
+- name: 🇵🇱 波兰 02|cp甄选
+  server: 217.30.10.44
+  port: 9042
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: S7KwUu7yBy58S3Ga
+- name: 🇵🇱 波兰 03|cp甄选
+  server: 217.30.10.44
+  port: 9041
+  udp: true
+  type: ss
+  cipher: aes-256-cfb
+  password: U6qnYRhfyDmn8sgn
 - name: 🇵🇱 波兰 04|cp甄选
   server: 45.194.66.177
   port: 443
@@ -47,7 +35,28 @@ proxies:
   tls: true
   servername: 31tawwo0.virtual-network.lol
   skip-cert-verify: false
+  client-fingerprint: firefox
 - name: 🇵🇱 波兰 05|cp甄选
+  server: 151.115.101.137
+  port: 443
+  udp: true
+  type: trojan
+  password: bp5vE3EF4eXZAECBsRmtd7rHCR28B0-w
+  sni: 151.115.101.137
+  skip-cert-verify: true
+- name: 🇵🇱 波兰 06|cp甄选
+  server: 144.31.171.1
+  port: 443
+  udp: true
+  type: vless
+  uuid: aa3a0bcb-41e9-42cf-b083-b1fce7fc950f
+  tls: true
+  servername: pl2.omgcloud.ru
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: ''
+- name: 🇵🇱 波兰 07|cp甄选
   server: 103.112.70.144
   port: 32812
   udp: true
@@ -72,6 +81,8 @@ proxy-groups:
   - 🇵🇱 波兰 03|cp甄选
   - 🇵🇱 波兰 04|cp甄选
   - 🇵🇱 波兰 05|cp甄选
+  - 🇵🇱 波兰 06|cp甄选
+  - 🇵🇱 波兰 07|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -82,5 +93,7 @@ proxy-groups:
   - 🇵🇱 波兰 03|cp甄选
   - 🇵🇱 波兰 04|cp甄选
   - 🇵🇱 波兰 05|cp甄选
+  - 🇵🇱 波兰 06|cp甄选
+  - 🇵🇱 波兰 07|cp甄选
 rules:
 - MATCH,PROXIES

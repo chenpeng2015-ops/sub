@@ -4,52 +4,28 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇵🇱 波兰 01|cp甄选",
-      "server": "144.31.171.20",
-      "server_port": 443,
-      "uuid": "743064d5-f1d6-4c04-bc2d-280eb047a750",
-      "tls": {
-        "enabled": true,
-        "server_name": "pl2.omgcloud.ru",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "grpc"
-      }
+      "server": "217.30.10.44",
+      "server_port": 9062,
+      "method": "aes-256-cfb",
+      "password": "tkhHVxxfM2QErBWe"
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇵🇱 波兰 02|cp甄选",
-      "server": "pl5.starmy.store",
-      "server_port": 443,
-      "uuid": "2c503dae-01ce-48f3-9cca-2bfd360d0e5a",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "pl5.starmy.store",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "qPOGBkAI43ljz30wiuldy-99drHjAzZRo8ihELJbaU8",
-          "short_id": "0f8671ebcdfb3d6b"
-        }
-      }
+      "server": "217.30.10.44",
+      "server_port": 9042,
+      "method": "aes-256-cfb",
+      "password": "S7KwUu7yBy58S3Ga"
     },
     {
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 03|cp甄选",
       "server": "217.30.10.44",
-      "server_port": 9099,
+      "server_port": 9041,
       "method": "aes-256-cfb",
-      "password": "7heRqkPG3hg4UnRm"
+      "password": "U6qnYRhfyDmn8sgn"
     },
     {
       "type": "vless",
@@ -61,12 +37,43 @@
       "tls": {
         "enabled": true,
         "server_name": "31tawwo0.virtual-network.lol",
-        "insecure": false
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇵🇱 波兰 05|cp甄选",
+      "server": "151.115.101.137",
+      "server_port": 443,
+      "password": "bp5vE3EF4eXZAECBsRmtd7rHCR28B0-w",
+      "tls": {
+        "enabled": true,
+        "server_name": "151.115.101.137",
+        "insecure": true
       }
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 05|cp甄选",
+      "tag": "🇵🇱 波兰 06|cp甄选",
+      "server": "144.31.171.1",
+      "server_port": 443,
+      "uuid": "aa3a0bcb-41e9-42cf-b083-b1fce7fc950f",
+      "tls": {
+        "enabled": true,
+        "server_name": "pl2.omgcloud.ru",
+        "insecure": false
+      },
+      "transport": {
+        "type": "grpc"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 07|cp甄选",
       "server": "103.112.70.144",
       "server_port": 32812,
       "uuid": "77fe9ae4-4f51-407e-bfe5-26ea32988f98",
@@ -97,7 +104,9 @@
         "🇵🇱 波兰 02|cp甄选",
         "🇵🇱 波兰 03|cp甄选",
         "🇵🇱 波兰 04|cp甄选",
-        "🇵🇱 波兰 05|cp甄选"
+        "🇵🇱 波兰 05|cp甄选",
+        "🇵🇱 波兰 06|cp甄选",
+        "🇵🇱 波兰 07|cp甄选"
       ]
     },
     {
@@ -108,7 +117,9 @@
         "🇵🇱 波兰 02|cp甄选",
         "🇵🇱 波兰 03|cp甄选",
         "🇵🇱 波兰 04|cp甄选",
-        "🇵🇱 波兰 05|cp甄选"
+        "🇵🇱 波兰 05|cp甄选",
+        "🇵🇱 波兰 06|cp甄选",
+        "🇵🇱 波兰 07|cp甄选"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
