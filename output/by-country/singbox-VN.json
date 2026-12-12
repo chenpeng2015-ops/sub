@@ -4,26 +4,25 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇹🇷 土耳其 01|cp甄选",
-      "server": "45.92.219.110",
-      "server_port": 2089,
-      "method": "chacha20-ietf-poly1305",
-      "password": "T199MCnogZBKi0QJdcSgUnoL3U9wl7t1"
+      "type": "vless",
+      "tag": "🇻🇳 越南 01|cp甄选",
+      "server": "leviko-vn7994.shopingggg.ir",
+      "server_port": 2086,
+      "uuid": "b83faafc-cbb7-4655-99d4-2c4c39a49d1b"
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇷 土耳其 01|cp甄选"
+        "🇻🇳 越南 01|cp甄选"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇷 土耳其 01|cp甄选"
+        "🇻🇳 越南 01|cp甄选"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

@@ -4,28 +4,28 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇨🇱 智利 01|cp甄选
-  server: 170.239.86.176
-  port: 40708
+- name: 🇮🇩 印尼 01|cp甄选
+  server: 170.114.45.6
+  port: 443
   udp: true
-  type: vmess
-  uuid: 53005ac8-eed1-4e32-8183-7152e099877a
-  alterId: 0
-  cipher: auto
+  type: trojan
+  password: 4d14d439-4f2e-4b71-a0e2-b49ed44c9396
+  sni: support.nathaya.web.id
+  skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /arki
+    path: /trojan-ws
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇨🇱 智利 01|cp甄选
+  - 🇮🇩 印尼 01|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇱 智利 01|cp甄选
+  - 🇮🇩 印尼 01|cp甄选
 rules:
 - MATCH,PROXIES

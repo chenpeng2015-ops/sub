@@ -13,10 +13,9 @@
         "enabled": true,
         "server_name": "45.145.56.78",
         "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        }
+        "alpn": [
+          "http/1.1"
+        ]
       },
       "transport": {
         "type": "grpc"
@@ -25,21 +24,21 @@
     {
       "type": "vless",
       "tag": "🇸🇨 塞舌尔 02|cp甄选",
-      "server": "201.4.100.9",
-      "server_port": 443,
-      "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
+      "server": "35752dr.es1.hopnode.icu",
+      "server_port": 25330,
+      "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "betmenvpn.store",
+        "server_name": "35752dr.es1.hopnode.icu",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA",
-          "short_id": "29ec2393169cc890"
+          "public_key": "-F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8",
+          "short_id": "d5ecb7f638c7d229"
         }
       }
     },

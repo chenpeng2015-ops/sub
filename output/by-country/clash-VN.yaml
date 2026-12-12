@@ -4,24 +4,23 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇷 土耳其 01|cp甄选
-  server: 45.92.219.110
-  port: 2089
+- name: 🇻🇳 越南 01|cp甄选
+  server: leviko-vn7994.shopingggg.ir
+  port: 2086
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: T199MCnogZBKi0QJdcSgUnoL3U9wl7t1
+  type: vless
+  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇷 土耳其 01|cp甄选
+  - 🇻🇳 越南 01|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇷 土耳其 01|cp甄选
+  - 🇻🇳 越南 01|cp甄选
 rules:
 - MATCH,PROXIES

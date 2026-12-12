@@ -4,50 +4,35 @@
   },
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇰🇷 韩国 01|cp甄选",
-      "server": "152.69.226.63",
-      "server_port": 25555,
-      "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
-      "transport": {
-        "type": "ws"
-      }
-    },
-    {
       "type": "vmess",
-      "tag": "🇰🇷 韩国 02|cp甄选",
+      "tag": "🇰🇷 韩国 01|cp甄选",
       "server": "132.145.80.230",
       "server_port": 80,
       "uuid": "5155860e-d07d-46c3-9128-3afbd84626c7",
       "security": "auto",
       "transport": {
         "type": "ws",
-        "path": "/cctv13.m3u8"
+        "path": "/cctv13.m3u8",
+        "headers": {
+          "Host": "null"
+        }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇰🇷 韩国 02|cp甄选",
+      "server": "152-69-231-175.liao.kdns.fr",
+      "server_port": 50160,
+      "password": "1beb216e3f60aea9555dae60d219a5ca",
+      "tls": {
+        "enabled": true,
+        "server_name": "152-69-231-175.liao.kdns.fr",
+        "insecure": true
       }
     },
     {
       "type": "vless",
       "tag": "🇰🇷 韩国 03|cp甄选",
-      "server": "151.245.106.49",
-      "server_port": 2053,
-      "uuid": "97b915bb-f536-4565-8044-8c11b6cf8fd7",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY",
-          "short_id": "c78cf8492031bfb0"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇰🇷 韩国 04|cp甄选",
       "server": "43.155.208.90",
       "server_port": 443,
       "uuid": "21096a6d-88df-49c7-8882-d09e73b4da95",
@@ -73,8 +58,7 @@
         "auto",
         "🇰🇷 韩国 01|cp甄选",
         "🇰🇷 韩国 02|cp甄选",
-        "🇰🇷 韩国 03|cp甄选",
-        "🇰🇷 韩国 04|cp甄选"
+        "🇰🇷 韩国 03|cp甄选"
       ]
     },
     {
@@ -83,8 +67,7 @@
       "outbounds": [
         "🇰🇷 韩国 01|cp甄选",
         "🇰🇷 韩国 02|cp甄选",
-        "🇰🇷 韩国 03|cp甄选",
-        "🇰🇷 韩国 04|cp甄选"
+        "🇰🇷 韩国 03|cp甄选"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
