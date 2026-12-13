@@ -4,29 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇰🇿 哈萨克斯坦 01|cp甄选
-  server: 38.107.234.57
-  port: 8443
+- name: 🇭🇺 匈牙利 01|cp甄选
+  server: 172.67.131.125
+  port: 2083
   udp: true
   type: vless
-  uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
+  uuid: f418674e-f518-4318-8ff9-e10000000046
   tls: true
-  servername: 3h-kazakhstan1.09vpn.com
+  servername: smart-edge-424.arti98399-1905.workers.dev
   skip-cert-verify: false
   network: ws
   ws-opts:
-    path: /vless/
+    path: /sync
+    headers:
+      Host: smart-edge-424.arti98399-1905.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇰🇿 哈萨克斯坦 01|cp甄选
+  - 🇭🇺 匈牙利 01|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇿 哈萨克斯坦 01|cp甄选
+  - 🇭🇺 匈牙利 01|cp甄选
 rules:
 - MATCH,PROXIES

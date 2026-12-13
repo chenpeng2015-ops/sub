@@ -5,18 +5,28 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇰🇿 哈萨克斯坦 01|cp甄选",
-      "server": "38.107.234.57",
-      "server_port": 8443,
-      "uuid": "2424febb-43cb-488d-bdd1-401e923c8e48",
+      "tag": "🇳🇴 挪威 01|cp甄选",
+      "server": "18.66.102.79",
+      "server_port": 443,
+      "uuid": "c3a8fe3a-5203-44dd-b301-28815e71dcf6",
       "tls": {
         "enabled": true,
-        "server_name": "3h-kazakhstan1.09vpn.com",
-        "insecure": false
+        "server_name": "d1y5cwafaum5pz.cloudfront.net",
+        "insecure": false,
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       },
       "transport": {
         "type": "ws",
-        "path": "/vless/"
+        "path": "/",
+        "headers": {
+          "Host": "d1y5cwafaum5pz.cloudfront.net"
+        }
       }
     },
     {
@@ -24,14 +34,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇰🇿 哈萨克斯坦 01|cp甄选"
+        "🇳🇴 挪威 01|cp甄选"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇰🇿 哈萨克斯坦 01|cp甄选"
+        "🇳🇴 挪威 01|cp甄选"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
