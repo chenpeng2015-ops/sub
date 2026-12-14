@@ -5,20 +5,27 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇬 新加坡 01|cp甄选
-  server: 172.237.73.233
-  port: 1081
+  server: 104.17.3.81
+  port: 443
+  udp: true
+  type: vless
+  uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
+  tls: true
+  servername: nautica-cff.kloningstrife002.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /138.2.74.219-28616
+    headers:
+      Host: nautica-cff.kloningstrife002.workers.dev
+- name: 🇸🇬 新加坡 02|cp甄选
+  server: 149.88.106.73
+  port: 19999
   udp: true
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: vuguVfag2Zt5GjVeOGAp4A
-- name: 🇸🇬 新加坡 02|cp甄选
-  server: 149.88.23.202
-  port: 18000
-  udp: true
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇬 新加坡 03|cp甄选
   server: 149.88.106.74
   port: 19999
@@ -27,61 +34,114 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇬 新加坡 04|cp甄选
-  server: 149.88.106.73
-  port: 19999
+  server: 172.237.73.233
+  port: 1081
   udp: true
   type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: chacha20-ietf-poly1305
+  password: -W2B5aIckISJpMBMz-NaTw
 - name: 🇸🇬 新加坡 05|cp甄选
-  server: 149.88.107.47
-  port: 19999
+  server: 149.88.23.207
+  port: 18000
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
 - name: 🇸🇬 新加坡 06|cp甄选
+  server: 149.88.23.202
+  port: 18000
+  udp: true
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+- name: 🇸🇬 新加坡 07|cp甄选
   server: 149.88.107.74
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬 新加坡 07|cp甄选
+- name: 🇸🇬 新加坡 08|cp甄选
   server: 129.150.59.74
   port: 14384
   udp: true
   type: ss
   cipher: 2022-blake3-aes-256-gcm
   password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
-- name: 🇸🇬 新加坡 08|cp甄选
-  server: 68.183.227.45
-  port: 8080
+- name: 🇸🇬 新加坡 09|cp甄选
+  server: 149.88.107.47
+  port: 19999
   udp: true
   type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 09|cp甄选
-  server: 163.128.99.186
-  port: 443
-  udp: true
-  type: vless
-  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00
-    short-id: 52cec7b7cc6880ad
-  servername: www.apple.com
-  client-fingerprint: safari
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇬 新加坡 10|cp甄选
-  server: 68.183.235.240
+  server: 68.183.227.4
   port: 8080
   udp: true
   type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
 - name: 🇸🇬 新加坡 11|cp甄选
+  server: 68.183.235.240
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 12|cp甄选
+  server: 128.199.172.224
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 13|cp甄选
+  server: 68.183.235.122
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 14|cp甄选
+  server: 68.183.227.236
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 15|cp甄选
+  server: 68.183.227.45
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 16|cp甄选
+  server: 128.1.186.132
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 17|cp甄选
+  server: 45.135.228.80
+  port: 443
+  udp: true
+  type: trojan
+  password: UX82473651
+  sni: faithful-lemming.otter826.click
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 18|cp甄选
+  server: 128.1.186.73
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇸🇬 新加坡 19|cp甄选
   server: 43.163.97.118
   port: 8443
   udp: true
@@ -94,66 +154,46 @@ proxies:
     short-id: 0123456789abcdef
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇸🇬 新加坡 12|cp甄选
-  server: 66.90.116.78
+- name: 🇸🇬 新加坡 20|cp甄选
+  server: 163.128.99.186
   port: 443
   udp: true
   type: vless
-  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
+  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
-    short-id: e148f71a25c7f167
+    public-key: PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00
+    short-id: 52cec7b7cc6880ad
   servername: www.apple.com
   client-fingerprint: chrome
-- name: 🇸🇬 新加坡 13|cp甄选
-  server: wokgdap4.509821.xyz
-  port: 32541
-  udp: true
-  type: vless
-  uuid: 708865d4-2268-4350-9403-6f8451a03225
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: GILOXPoeqQSp7hRGm0SPkgt0nu39h2sROC1NKo4GNj8
-    short-id: 8a01f2f8c1cf5cec
-  servername: www.hoyoverse.com
-  client-fingerprint: chrome
-- name: 🇸🇬 新加坡 14|cp甄选
-  server: vl.028.node-for-bigairport.com
+- name: 🇸🇬 新加坡 21|cp甄选
+  server: 66.90.116.135
   port: 443
   udp: true
   type: vless
-  uuid: b4f9985b-2809-4e20-89d0-9255107ee4a1
+  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: D3a_NnikQ-57lNkBoJfq1KriMbG_GHHZi6Vj_LXdYVA
-    short-id: d796e1154e
-  servername: ap-southeast-1.console.aws.amazon.com
-  client-fingerprint: firefox
-- name: 🇸🇬 新加坡 15|cp甄选
-  server: 163.128.98.245
-  port: 443
-  udp: true
-  type: vless
-  uuid: 999ccd5a-7f5d-4cd2-8686-176bb0dc507b
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM
-    short-id: f85930b7b7fd1b57
+    public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
+    short-id: 3694f3a8e358a29d
   servername: www.apple.com
-  client-fingerprint: firefox
-- name: 🇸🇬 新加坡 16|cp甄选
-  server: 128.199.172.224
-  port: 8080
+  client-fingerprint: chrome
+- name: 🇸🇬 新加坡 22|cp甄选
+  server: 163.128.98.104
+  port: 443
   udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 17|cp甄选
+  type: vless
+  uuid: ea4aec36-df85-4369-b8f1-1d8da83ab1c7
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs
+    short-id: 147ee475565ba91c
+  servername: www.apple.com
+  client-fingerprint: safari
+- name: 🇸🇬 新加坡 23|cp甄选
   server: 149.88.107.51
   port: 1270
   udp: true
@@ -164,7 +204,23 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇬 新加坡 18|cp甄选
+- name: 🇸🇬 新加坡 24|cp甄选
+  server: f01.fzvip1.com
+  port: 27200
+  udp: true
+  type: trojan
+  password: fad9c91a-2f3e-4c44-aa99-d46d695575f0
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 25|cp甄选
+  server: 138.2.73.238
+  port: 50160
+  udp: true
+  type: hysteria2
+  password: f87376e17da040ed04c9665ce8972930
+  sni: www.bing.com
+  skip-cert-verify: true
+- name: 🇸🇬 新加坡 26|cp甄选
   server: 149.88.106.72
   port: 52014
   udp: true
@@ -177,107 +233,63 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇸🇬 新加坡 19|cp甄选
-  server: 13.212.215.138
-  port: 443
-  udp: true
-  type: hysteria2
-  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
-  sni: vpn-sg-001.fastervpn.world
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 20|cp甄选
-  server: 13.212.58.68
-  port: 443
-  udp: true
-  type: hysteria2
-  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
-  sni: vpn-sg-001.fastervpn.world
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 21|cp甄选
-  server: 163.128.98.104
-  port: 443
-  udp: true
-  type: vless
-  uuid: ea4aec36-df85-4369-b8f1-1d8da83ab1c7
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: fWP9KP0Wscz-lyLv3xq36KCSM6vdVtvG2zWu66wHZVs
-    short-id: 147ee475565ba91c
-  servername: www.apple.com
-  client-fingerprint: firefox
-- name: 🇸🇬 新加坡 22|cp甄选
-  server: 45.135.228.80
-  port: 443
-  udp: true
-  type: trojan
-  password: UX82473651
-  sni: faithful-lemming.otter826.click
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 23|cp甄选
-  server: 68.183.227.4
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇸🇬 新加坡 24|cp甄选
-  server: 149.88.23.207
-  port: 18000
-  udp: true
-  type: vmess
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-- name: 🇸🇬 新加坡 25|cp甄选
-  server: 138.2.73.238
-  port: 50160
-  udp: true
-  type: hysteria2
-  password: f87376e17da040ed04c9665ce8972930
-  sni: 'off'
-  skip-cert-verify: true
-- name: 🇸🇬 新加坡 26|cp甄选
+- name: 🇸🇬 新加坡 27|cp甄选
   server: 66.90.116.144
   port: 443
   udp: true
   type: hysteria2
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   sni: app.streamru30.net
-  skip-cert-verify: false
-- name: 🇸🇬 新加坡 27|cp甄选
-  server: 66.90.116.135
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
-    short-id: 3694f3a8e358a29d
-  servername: www.apple.com
-  client-fingerprint: safari
+  skip-cert-verify: true
 - name: 🇸🇬 新加坡 28|cp甄选
-  server: 128.1.186.132
-  port: 8080
+  server: 45.77.241.190
+  port: 8441
   udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
+  type: vless
+  uuid: 3011e40c-228f-4f2e-9dbf-5b256887e071
+  tls: true
+  servername: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: jln31qtswdkut5.60kohcognywybguuq3ouc818oofnxfvn35daott.workers.dev
 - name: 🇸🇬 新加坡 29|cp甄选
-  server: 5.34.177.164
+  server: 163.128.98.245
   port: 443
   udp: true
   type: vless
-  uuid: ca678d26-5435-4d13-b378-06c4c3b070ff
+  uuid: 999ccd5a-7f5d-4cd2-8686-176bb0dc507b
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: cwWhNuekusD1iPZZ--7G891dU9PCacxyCYwsZxOApHA
-    short-id: b2efed6d157e7bb0
-  servername: gateway.icloud.com
-  client-fingerprint: chrome
+    public-key: ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM
+    short-id: f85930b7b7fd1b57
+  servername: www.apple.com
+  client-fingerprint: firefox
+- name: 🇸🇬 新加坡 30|cp甄选
+  server: 31.56.184.37
+  port: 37447
+  udp: true
+  type: hysteria2
+  password: 4e6e5846-ba8a-4282-8ba4-83f7512ea07a
+  sni: sin.wolfrzb.com
+  skip-cert-verify: false
+- name: 🇸🇬 新加坡 31|cp甄选
+  server: 66.90.116.78
+  port: 443
+  udp: true
+  type: vless
+  uuid: 29fa207c-e157-4aac-b0fb-1eda28031788
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: 2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I
+    short-id: e148f71a25c7f167
+  servername: www.apple.com
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -312,6 +324,8 @@ proxy-groups:
   - 🇸🇬 新加坡 27|cp甄选
   - 🇸🇬 新加坡 28|cp甄选
   - 🇸🇬 新加坡 29|cp甄选
+  - 🇸🇬 新加坡 30|cp甄选
+  - 🇸🇬 新加坡 31|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -346,5 +360,7 @@ proxy-groups:
   - 🇸🇬 新加坡 27|cp甄选
   - 🇸🇬 新加坡 28|cp甄选
   - 🇸🇬 新加坡 29|cp甄选
+  - 🇸🇬 新加坡 30|cp甄选
+  - 🇸🇬 新加坡 31|cp甄选
 rules:
 - MATCH,PROXIES
