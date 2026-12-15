@@ -4,27 +4,109 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇭🇰 中国香港 01|cp甄选",
+      "server": "85.121.245.164",
+      "server_port": 2096,
+      "method": "chacha20-ietf-poly1305",
+      "password": "a636a030-7049-4352-8a42-ff58e2cf3010"
+    },
+    {
+      "type": "vless",
+      "tag": "🇭🇰 中国香港 02|cp甄选",
       "server": "156.226.168.118",
       "server_port": 56045,
       "uuid": "d482e657-ef11-45d1-8fc9-1533a26ae35a"
     },
     {
+      "type": "trojan",
+      "tag": "🇭🇰 中国香港 03|cp甄选",
+      "server": "85.121.245.164",
+      "server_port": 2087,
+      "password": "d4cf1c56-4852-4b27-8592-ff5e28056d14",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk.juzivpn.icu",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇭🇰 中国香港 04|cp甄选",
+      "server": "151.247.44.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 02|cp甄选",
-      "server": "202.146.222.174",
+      "tag": "🇭🇰 中国香港 05|cp甄选",
+      "server": "202.146.222.89",
       "server_port": 443,
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
       "tls": {
         "enabled": true,
-        "server_name": "https://t.me/wangcai2🇨🇳",
+        "server_name": "off",
+        "insecure": true
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇭🇰 中国香港 06|cp甄选",
+      "server": "185.14.47.138",
+      "server_port": 443,
+      "password": "UX82473651",
+      "tls": {
+        "enabled": true,
+        "server_name": "peaceful-lamprey.otter826.click",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇭🇰 中国香港 07|cp甄选",
+      "server": "151.247.44.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇭🇰 中国香港 08|cp甄选",
+      "server": "202.146.222.29",
+      "server_port": 443,
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "tls": {
+        "enabled": true,
+        "server_name": "https://t.me/wangcai2üá®üá≥",
+        "insecure": true
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇭🇰 中国香港 09|cp甄选",
+      "server": "vpn-hk-004.fastervpn.world",
+      "server_port": 443,
+      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
+      "tls": {
+        "enabled": true,
+        "server_name": "vpn-hk-004.fastervpn.world",
         "insecure": true
       }
     },
     {
       "type": "vless",
-      "tag": "🇭🇰 中国香港 03|cp甄选",
+      "tag": "🇭🇰 中国香港 10|cp甄选",
       "server": "hk3n.wxgqlfx.vip",
       "server_port": 35193,
       "uuid": "35cbae61-ee10-4cb9-abb8-4950b35e9851",
@@ -44,83 +126,6 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 04|cp甄选",
-      "server": "202.146.222.89",
-      "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
-      "tls": {
-        "enabled": true,
-        "server_name": "202.146.222.89",
-        "insecure": true
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇭🇰 中国香港 05|cp甄选",
-      "server": "202.146.222.29",
-      "server_port": 443,
-      "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
-      "tls": {
-        "enabled": true,
-        "server_name": "https://t.me/wangcai2≡ƒç",
-        "insecure": true
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇭🇰 中国香港 06|cp甄选",
-      "server": "185.14.47.138",
-      "server_port": 443,
-      "password": "UX82473651",
-      "tls": {
-        "enabled": true,
-        "server_name": "peaceful-lamprey.otter826.click",
-        "insecure": true
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇭🇰 中国香港 07|cp甄选",
-      "server": "8.217.1.203",
-      "server_port": 8443,
-      "uuid": "8b17beac-b143-447d-aa68-14cbb121a602",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38",
-          "short_id": "0bf55f64"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇭🇰 中国香港 08|cp甄选",
-      "server": "202.144.192.76",
-      "server_port": 13779,
-      "uuid": "928e6cce-8ced-4243-9a48-a6642edd09b0",
-      "tls": {
-        "enabled": true,
-        "server_name": "tesla.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "llTyp52oRXnJmQ3I9UUrmlwbMA79B-wLCRHCu-8dLGg",
-          "short_id": "af1bdd293097b664"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -132,7 +137,9 @@
         "🇭🇰 中国香港 05|cp甄选",
         "🇭🇰 中国香港 06|cp甄选",
         "🇭🇰 中国香港 07|cp甄选",
-        "🇭🇰 中国香港 08|cp甄选"
+        "🇭🇰 中国香港 08|cp甄选",
+        "🇭🇰 中国香港 09|cp甄选",
+        "🇭🇰 中国香港 10|cp甄选"
       ]
     },
     {
@@ -146,7 +153,9 @@
         "🇭🇰 中国香港 05|cp甄选",
         "🇭🇰 中国香港 06|cp甄选",
         "🇭🇰 中国香港 07|cp甄选",
-        "🇭🇰 中国香港 08|cp甄选"
+        "🇭🇰 中国香港 08|cp甄选",
+        "🇭🇰 中国香港 09|cp甄选",
+        "🇭🇰 中国香港 10|cp甄选"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

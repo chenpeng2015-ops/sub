@@ -6,34 +6,20 @@
     {
       "type": "vless",
       "tag": "🇹🇭 泰国 01|cp甄选",
-      "server": "13.227.65.121",
+      "server": "aisplay.ais.co.th",
       "server_port": 80,
-      "uuid": "c8c991f5-78b3-4224-918c-3b973fc1b42a",
+      "uuid": "1c5c61e1-af38-4424-a445-fe0f607de15c",
       "transport": {
         "type": "ws",
-        "path": "/zaya",
+        "path": "/put",
         "headers": {
-          "Host": "d18hybc8il36ui.cloudfront.net"
+          "Host": "ds6fb3q8fg3nh.cloudfront.net"
         }
       }
     },
     {
       "type": "vless",
       "tag": "🇹🇭 泰国 02|cp甄选",
-      "server": "aisplay.ais.co.th",
-      "server_port": 80,
-      "uuid": "376a3c7f-f765-403d-ab16-b8ff7fed1f1a",
-      "transport": {
-        "type": "ws",
-        "path": "/yay",
-        "headers": {
-          "Host": "d37bawnvqx75hf.cloudfront.net"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇭 泰国 03|cp甄选",
       "server": "aisplay.ais.co.th",
       "server_port": 80,
       "uuid": "12a4595e-70f1-4bbe-8ae8-eae3363c4891",
@@ -43,6 +29,18 @@
         "headers": {
           "Host": "dz1wsoabehhmc.cloudfront.net"
         }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇹🇭 泰国 03|cp甄选",
+      "server": "8.213.215.69",
+      "server_port": 53612,
+      "uuid": "7128f6c8-785b-4b6e-ea19-c54334e36341",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/111"
       }
     },
     {

@@ -7,36 +7,32 @@
       "type": "shadowsocks",
       "tag": "🇵🇱 波兰 01|cp甄选",
       "server": "217.30.10.44",
-      "server_port": 9071,
-      "method": "aes-256-cfb",
-      "password": "mENfxTFQpRKKh4As"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 02|cp甄选",
-      "server": "217.30.10.44",
-      "server_port": 9006,
-      "method": "aes-256-cfb",
-      "password": "FAdUvMJUq5vDgKEq"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 03|cp甄选",
-      "server": "217.30.10.44",
       "server_port": 9063,
       "method": "aes-256-cfb",
       "password": "aQqJbtwFGcCCaeL3"
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇵🇱 波兰 02|cp甄选",
+      "server": "217.30.10.44",
+      "server_port": 9071,
+      "method": "aes-256-cfb",
+      "password": "mENfxTFQpRKKh4As"
+    },
+    {
       "type": "vless",
-      "tag": "🇵🇱 波兰 04|cp甄选",
-      "server": "144.31.171.1",
+      "tag": "🇵🇱 波兰 03|cp甄选",
+      "server": "144.31.171.12",
       "server_port": 443,
-      "uuid": "aa3a0bcb-41e9-42cf-b083-b1fce7fc950f",
+      "uuid": "9c26c094-b48e-4be7-9c91-f960daace09a",
       "tls": {
         "enabled": true,
         "server_name": "pl2.omgcloud.ru",
-        "insecure": false
+        "insecure": true,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
       },
       "transport": {
         "type": "grpc"
@@ -44,10 +40,10 @@
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 05|cp甄选",
+      "tag": "🇵🇱 波兰 04|cp甄选",
       "server": "177.3.252.240",
       "server_port": 8443,
-      "uuid": "5ea74f77-96e6-447e-9f7a-4d7e6d370d3e",
+      "uuid": "54269103-6299-4578-bcd2-6e00bf22c66f",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
@@ -65,7 +61,40 @@
     },
     {
       "type": "vless",
+      "tag": "🇵🇱 波兰 05|cp甄选",
+      "server": "177.3.252.155",
+      "server_port": 443,
+      "uuid": "019c3410-5bef-4be8-997b-41a80ce2391e",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "media-155.cdcult.ru",
+        "insecure": false,
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      }
+    },
+    {
+      "type": "trojan",
       "tag": "🇵🇱 波兰 06|cp甄选",
+      "server": "151.115.101.142",
+      "server_port": 443,
+      "password": "GpypB9ZZPsMGwZaVaP1wSTrW8d6jRtN1",
+      "tls": {
+        "enabled": true,
+        "server_name": "151.115.101.142",
+        "insecure": true
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 07|cp甄选",
       "server": "45.198.0.190",
       "server_port": 2224,
       "uuid": "a6730fb5-a88f-4e9d-992d-e11d19c370d9",
@@ -75,7 +104,7 @@
         "server_name": "www.nvidia.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -86,91 +115,46 @@
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 07|cp甄选",
-      "server": "144.31.4.162",
-      "server_port": 443,
-      "uuid": "cdfcd841-47f1-4002-a235-362538bc6e81",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "utukij.ultra-page.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JaP4bhvIMW-l7T0_RkLra59DeBYI6W9XemKa8MyRPSY",
-          "short_id": "6c6082a2223c1d03"
-        }
-      }
-    },
-    {
-      "type": "shadowsocks",
       "tag": "🇵🇱 波兰 08|cp甄选",
-      "server": "217.30.10.44",
-      "server_port": 9062,
-      "method": "aes-256-cfb",
-      "password": "tkhHVxxfM2QErBWe"
-    },
-    {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 09|cp甄选",
-      "server": "rn.q1t.fun",
+      "server": "195.206.235.114",
       "server_port": 443,
-      "uuid": "6b8c81fc-a8a8-4888-b063-163b35eb93d5",
-      "flow": "xtls-rprx-vision",
+      "uuid": "e3a5bf36-5607-4fc7-bd56-a11d335e204b",
       "tls": {
         "enabled": true,
-        "server_name": "rn.q1t.fun",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 10|cp甄选",
-      "server": "103.112.70.144",
-      "server_port": 32812,
-      "uuid": "77fe9ae4-4f51-407e-bfe5-26ea32988f98",
-      "tls": {
-        "enabled": true,
-        "server_name": "pl2.jetstoreapp.ru",
+        "server_name": "85d9e9g.pl17.hopnode.icu",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "rQ9qSUUEQCECErU7IKTfEg_EQ1ZSyQUoSxiOLACaJ0E",
-          "short_id": "d43a51d6b0196f97"
+          "public_key": "ZT7jFrVK18lKfTYBoht7frfoK66Uqbt1Venu9wgLn1w",
+          "short_id": "5cbfeb6eeec6c9d0"
         }
       },
       "transport": {
         "type": "grpc",
-        "service_name": "9d0812dacc59"
+        "service_name": "df97e0be0d84"
       }
     },
     {
-      "type": "trojan",
-      "tag": "🇵🇱 波兰 11|cp甄选",
-      "server": "151.115.101.137",
+      "type": "vless",
+      "tag": "🇵🇱 波兰 09|cp甄选",
+      "server": "plk.milas.click",
       "server_port": 443,
-      "password": "2wVh7zEyoTHQ6VXyzWq_2spKGsGaXhKh",
+      "uuid": "bd433ebf-41a3-44e1-98d7-4d5006b93def",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "static.24ip.me",
-        "insecure": false,
-        "alpn": [
-          "h2",
-          "http/1.1"
-        ],
+        "server_name": "plk.milas.click",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY",
+          "short_id": "4fa44664f6a566d3"
         }
       }
     },
@@ -187,9 +171,7 @@
         "🇵🇱 波兰 06|cp甄选",
         "🇵🇱 波兰 07|cp甄选",
         "🇵🇱 波兰 08|cp甄选",
-        "🇵🇱 波兰 09|cp甄选",
-        "🇵🇱 波兰 10|cp甄选",
-        "🇵🇱 波兰 11|cp甄选"
+        "🇵🇱 波兰 09|cp甄选"
       ]
     },
     {
@@ -204,9 +186,7 @@
         "🇵🇱 波兰 06|cp甄选",
         "🇵🇱 波兰 07|cp甄选",
         "🇵🇱 波兰 08|cp甄选",
-        "🇵🇱 波兰 09|cp甄选",
-        "🇵🇱 波兰 10|cp甄选",
-        "🇵🇱 波兰 11|cp甄选"
+        "🇵🇱 波兰 09|cp甄选"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
