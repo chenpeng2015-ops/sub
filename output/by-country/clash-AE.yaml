@@ -30,8 +30,34 @@ proxies:
     public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
     short-id: 4fa44664f6a566d3
   servername: eng.milas.top
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇦🇪 阿联酋 04|cp甄选
+  server: 31.58.212.162
+  port: 443
+  udp: true
+  type: vless
+  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY
+    short-id: 4fa44664f6a566d3
+  servername: eng.milas.top
+  client-fingerprint: firefox
+- name: 🇦🇪 阿联酋 05|cp甄选
+  server: 217.60.132.11
+  port: 443
+  udp: true
+  type: vless
+  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: aWaA6-GFKPXkYr9S6_wKIJxgznaU_Czmokv1lTswVxg
+    short-id: c787e06189a11366
+  servername: fra.milas.top
+  client-fingerprint: chrome
+- name: 🇦🇪 阿联酋 06|cp甄选
   server: 31.59.169.173
   port: 443
   udp: true
@@ -46,32 +72,6 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: grpc
-- name: 🇦🇪 阿联酋 05|cp甄选
-  server: 217.60.132.14
-  port: 443
-  udp: true
-  type: vless
-  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: aWaA6-GFKPXkYr9S6_wKIJxgznaU_Czmokv1lTswVxg
-    short-id: c787e06189a11366
-  servername: fra.milas.top
-  client-fingerprint: firefox
-- name: 🇦🇪 阿联酋 06|cp甄选
-  server: 217.60.132.11
-  port: 443
-  udp: true
-  type: vless
-  uuid: 95967c4e-f3ed-441c-b593-1b1e70f6154a
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: aWaA6-GFKPXkYr9S6_wKIJxgznaU_Czmokv1lTswVxg
-    short-id: c787e06189a11366
-  servername: fra.milas.top
-  client-fingerprint: chrome
 - name: 🇦🇪 阿联酋 07|cp甄选
   server: 95.174.68.188
   port: 14430

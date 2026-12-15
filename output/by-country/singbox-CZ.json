@@ -6,16 +6,20 @@
     {
       "type": "vless",
       "tag": "🇨🇿 捷克 01|cp甄选",
-      "server": "144.31.174.8",
+      "server": "89.105.208.118",
       "server_port": 2083,
-      "uuid": "c1683f53-2f49-46a7-8ed5-7920ccafeec8",
+      "uuid": "34cc7dc4-021d-4dc1-852a-a432c4c01750",
       "tls": {
         "enabled": true,
         "server_name": "onecloudstream.com",
         "insecure": false,
         "alpn": [
           "http/1.1"
-        ]
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
       },
       "transport": {
         "type": "ws",
@@ -47,12 +51,33 @@
       }
     },
     {
+      "type": "vless",
+      "tag": "🇨🇿 捷克 03|cp甄选",
+      "server": "95.182.80.144",
+      "server_port": 8443,
+      "uuid": "2db97b2a-8ce7-484c-99b2-51d96e563937",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.speedtest.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "yIpL6HUCUCvLQFSqgDwVGKW6V-w5DnRqItA8nwd3VCI",
+          "short_id": "52c46bf7fdd3b5be"
+        }
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
         "🇨🇿 捷克 01|cp甄选",
-        "🇨🇿 捷克 02|cp甄选"
+        "🇨🇿 捷克 02|cp甄选",
+        "🇨🇿 捷克 03|cp甄选"
       ]
     },
     {
@@ -60,7 +85,8 @@
       "tag": "auto",
       "outbounds": [
         "🇨🇿 捷克 01|cp甄选",
-        "🇨🇿 捷克 02|cp甄选"
+        "🇨🇿 捷克 02|cp甄选",
+        "🇨🇿 捷克 03|cp甄选"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
