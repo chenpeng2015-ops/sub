@@ -4,17 +4,22 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
+      "type": "vmess",
       "tag": "🇵🇱 波兰 01|cp甄选",
-      "server": "217.30.10.44",
-      "server_port": 9071,
-      "method": "aes-256-cfb",
-      "password": "mENfxTFQpRKKh4As"
+      "server": "178.95.224.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
     },
     {
       "type": "vless",
       "tag": "🇵🇱 波兰 02|cp甄选",
-      "server": "31.59.159.27",
+      "server": "31.59.159.30",
       "server_port": 443,
       "uuid": "bd433ebf-41a3-44e1-98d7-4d5006b93def",
       "flow": "xtls-rprx-vision",
@@ -35,9 +40,9 @@
     {
       "type": "vless",
       "tag": "🇵🇱 波兰 03|cp甄选",
-      "server": "31.59.159.24",
+      "server": "31.59.159.28",
       "server_port": 443,
-      "uuid": "f9817ce9-0df4-4440-b58f-62349e0a2b6c",
+      "uuid": "a341fa62-790d-47d5-919d-33d7c183b9a1",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
@@ -56,9 +61,30 @@
     {
       "type": "vless",
       "tag": "🇵🇱 波兰 04|cp甄选",
-      "server": "31.59.159.22",
+      "server": "31.59.159.28",
       "server_port": 443,
-      "uuid": "232b03ee-d460-44be-95c9-75cae57d527b",
+      "uuid": "bd433ebf-41a3-44e1-98d7-4d5006b93def",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "plk.milas.click",
+        "utls": {
+          "enabled": true,
+          "fingerprint": ""
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY",
+          "short_id": "4fa44664f6a566d3"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 05|cp甄选",
+      "server": "31.59.159.32",
+      "server_port": 443,
+      "uuid": "bd433ebf-41a3-44e1-98d7-4d5006b93def",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
@@ -76,8 +102,8 @@
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 05|cp甄选",
-      "server": "31.59.159.21",
+      "tag": "🇵🇱 波兰 06|cp甄选",
+      "server": "31.59.159.31",
       "server_port": 443,
       "uuid": "bd433ebf-41a3-44e1-98d7-4d5006b93def",
       "flow": "xtls-rprx-vision",
@@ -97,49 +123,45 @@
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 波兰 06|cp甄选",
-      "server": "144.31.171.20",
+      "tag": "🇵🇱 波兰 07|cp甄选",
+      "server": "31.59.159.27",
       "server_port": 443,
-      "uuid": "743064d5-f1d6-4c04-bc2d-280eb047a750",
+      "uuid": "bd433ebf-41a3-44e1-98d7-4d5006b93def",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "pl2.omgcloud.ru",
-        "insecure": false,
+        "server_name": "plk.milas.click",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY",
+          "short_id": "4fa44664f6a566d3"
         }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 波兰 08|cp甄选",
+      "server": "144.31.171.1",
+      "server_port": 443,
+      "uuid": "aa3a0bcb-41e9-42cf-b083-b1fce7fc950f",
+      "tls": {
+        "enabled": true,
+        "server_name": "pl2.omgcloud.ru",
+        "insecure": false
       },
       "transport": {
         "type": "grpc"
       }
     },
     {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 07|cp甄选",
-      "server": "83.168.122.242",
-      "server_port": 443,
-      "uuid": "3328f319-dc53-4d89-99b7-fa3168382aad",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "pine-cabinet-l26.river-fishing.org",
-        "insecure": false
-      }
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇵🇱 波兰 08|cp甄选",
-      "server": "31.77.75.78.sslip.io",
-      "server_port": 8388,
-      "method": "2022-blake3-aes-256-gcm",
-      "password": "Twv+IASvMUJl7Or3sWhn1ztVXPrNyUp7UOW9YG0kTDo=:6KgFDITwnwyJPqXFRhQO7viuOREWwtYb6WEI1d8dKr8="
-    },
-    {
       "type": "vmess",
       "tag": "🇵🇱 波兰 09|cp甄选",
-      "server": "178.95.224.6",
-      "server_port": 11371,
+      "server": "178.95.224.8",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -151,21 +173,21 @@
     {
       "type": "vless",
       "tag": "🇵🇱 波兰 10|cp甄选",
-      "server": "plk.milas.click",
-      "server_port": 443,
-      "uuid": "bd433ebf-41a3-44e1-98d7-4d5006b93def",
+      "server": "178.95.224.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "plk.milas.click",
+        "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": ""
         },
         "reality": {
           "enabled": true,
-          "public_key": "DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY",
-          "short_id": "4fa44664f6a566d3"
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
         }
       }
     },
@@ -183,86 +205,6 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 12|cp甄选",
-      "server": "45.198.0.190",
-      "server_port": 8443,
-      "uuid": "a6730fb5-a88f-4e9d-992d-e11d19c370d9",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.nvidia.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "Vx1LTie9IvEvJbf6hdaAraSMQlMl44RxfMuq1i4wQSs",
-          "short_id": "cd"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 13|cp甄选",
-      "server": "45.198.0.190",
-      "server_port": 2224,
-      "uuid": "a6730fb5-a88f-4e9d-992d-e11d19c370d9",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.nvidia.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "YoM_AINm6WInMozWPkYI4wDq0gl1JD352WNnRQ39kx0",
-          "short_id": "cd"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 14|cp甄选",
-      "server": "84.75.64.147",
-      "server_port": 443,
-      "uuid": "90b92c89-a06d-4e83-8ea9-75f95bdb3824",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "6a64d6t.pl1.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA",
-          "short_id": "ade1cf236f098397"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇵🇱 波兰 15|cp甄选",
-      "server": "177.3.252.155",
-      "server_port": 443,
-      "uuid": "019c3410-5bef-4be8-997b-41a80ce2391e",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "media-155.cdcult.ru",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -277,11 +219,7 @@
         "🇵🇱 波兰 08|cp甄选",
         "🇵🇱 波兰 09|cp甄选",
         "🇵🇱 波兰 10|cp甄选",
-        "🇵🇱 波兰 11|cp甄选",
-        "🇵🇱 波兰 12|cp甄选",
-        "🇵🇱 波兰 13|cp甄选",
-        "🇵🇱 波兰 14|cp甄选",
-        "🇵🇱 波兰 15|cp甄选"
+        "🇵🇱 波兰 11|cp甄选"
       ]
     },
     {
@@ -298,11 +236,7 @@
         "🇵🇱 波兰 08|cp甄选",
         "🇵🇱 波兰 09|cp甄选",
         "🇵🇱 波兰 10|cp甄选",
-        "🇵🇱 波兰 11|cp甄选",
-        "🇵🇱 波兰 12|cp甄选",
-        "🇵🇱 波兰 13|cp甄选",
-        "🇵🇱 波兰 14|cp甄选",
-        "🇵🇱 波兰 15|cp甄选"
+        "🇵🇱 波兰 11|cp甄选"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
