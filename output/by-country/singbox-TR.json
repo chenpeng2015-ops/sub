@@ -4,21 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
-      "tag": "🇹🇷 土耳其 01|cp甄选",
-      "server": "168.222.66.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇹🇷 土耳其 02|cp甄选",
+      "tag": "🇹🇷 土耳其 01|cp甄选",
       "server": "79.182.72.146",
       "server_port": 443,
       "uuid": "45e66283-51ea-4184-8104-bef27b73b989",
@@ -38,30 +25,18 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇹🇷 土耳其 03|cp甄选",
-      "server": "155.103.70.195",
-      "server_port": 26779,
-      "uuid": "82648b5b-b01f-4bee-b9dd-260144fe6be4",
-      "security": "auto"
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇷 土耳其 01|cp甄选",
-        "🇹🇷 土耳其 02|cp甄选",
-        "🇹🇷 土耳其 03|cp甄选"
+        "🇹🇷 土耳其 01|cp甄选"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇷 土耳其 01|cp甄选",
-        "🇹🇷 土耳其 02|cp甄选",
-        "🇹🇷 土耳其 03|cp甄选"
+        "🇹🇷 土耳其 01|cp甄选"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

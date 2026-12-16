@@ -11,26 +11,6 @@ proxies:
   type: vless
   uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
 - name: 🇫🇮 芬兰 02|cp甄选
-  server: 213.176.92.148
-  port: 40647
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-- name: 🇫🇮 芬兰 03|cp甄选
-  server: 109.172.54.170
-  port: 8443
-  udp: true
-  type: vless
-  uuid: 9f195b92-1122-51ce-84de-13f339786fed
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 4ZZ8wkNxaBDq2Y9DhPFg9tK3JUGX4Oo2xZGsMIe-xAc
-    short-id: 36a7c1d53916950c
-  servername: fi.illusion-vpn.ru
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 04|cp甄选
   server: 107.149.35.16
   port: 52014
   udp: true
@@ -43,7 +23,14 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇫🇮 芬兰 05|cp甄选
+- name: 🇫🇮 芬兰 03|cp甄选
+  server: 213.176.92.148
+  port: 40647
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+- name: 🇫🇮 芬兰 04|cp甄选
   server: 77.83.247.149
   port: 443
   udp: true
@@ -55,38 +42,6 @@ proxies:
     public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
     short-id: 1b430b2d
   servername: www.cloudflare.com
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 06|cp甄选
-  server: 95.216.27.15
-  port: 2054
-  udp: true
-  type: vless
-  uuid: 68015e8f-7a89-458d-88e0-fb31d607c3e0
-  tls: true
-  reality-opts:
-    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
-    short-id: abc0f18b2c98bc7e
-  servername: www.google.com
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 07|cp甄选
-  server: fnq1.sublinkplas.ir
-  port: 53731
-  udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: gB12cJeOH0lxBKr_vfAyOvfNDoFnLoag
-- name: 🇫🇮 芬兰 08|cp甄选
-  server: 82.24.145.172
-  port: 443
-  udp: true
-  type: vless
-  uuid: e21179eb-07f0-4ca9-85ad-85abb02f5275
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs
-    short-id: e4df9a46ae4246b7
-  servername: f0d6a8t.fi11.hopnode.icu
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
@@ -97,10 +52,6 @@ proxy-groups:
   - 🇫🇮 芬兰 02|cp甄选
   - 🇫🇮 芬兰 03|cp甄选
   - 🇫🇮 芬兰 04|cp甄选
-  - 🇫🇮 芬兰 05|cp甄选
-  - 🇫🇮 芬兰 06|cp甄选
-  - 🇫🇮 芬兰 07|cp甄选
-  - 🇫🇮 芬兰 08|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -110,9 +61,5 @@ proxy-groups:
   - 🇫🇮 芬兰 02|cp甄选
   - 🇫🇮 芬兰 03|cp甄选
   - 🇫🇮 芬兰 04|cp甄选
-  - 🇫🇮 芬兰 05|cp甄选
-  - 🇫🇮 芬兰 06|cp甄选
-  - 🇫🇮 芬兰 07|cp甄选
-  - 🇫🇮 芬兰 08|cp甄选
 rules:
 - MATCH,PROXIES
