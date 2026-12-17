@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇬🇧 英国 01|cp甄选",
-      "server": "172.99.190.64",
+      "server": "38.114.120.191",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇬🇧 英国 02|cp甄选",
-      "server": "38.114.120.191",
+      "server": "38.114.120.221",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -30,7 +30,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇬🇧 英国 04|cp甄选",
-      "server": "38.114.120.221",
+      "server": "87.82.61.36",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -38,63 +38,72 @@
     {
       "type": "shadowsocks",
       "tag": "🇬🇧 英国 05|cp甄选",
-      "server": "66.163.117.245",
-      "server_port": 443,
-      "method": "chacha20-ietf-poly1305",
-      "password": "n87cM0Lv7Y3T"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇬🇧 英国 06|cp甄选",
-      "server": "142.202.51.22",
+      "server": "172.99.190.64",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
+      "type": "vless",
+      "tag": "🇬🇧 英国 06|cp甄选",
+      "server": "57.129.131.200",
+      "server_port": 4443,
+      "uuid": "d300b913-0df9-47f9-a3eb-fec6bb879872"
+    },
+    {
       "type": "shadowsocks",
       "tag": "🇬🇧 英国 07|cp甄选",
-      "server": "141.98.101.181",
-      "server_port": 443,
-      "method": "aes-128-gcm",
-      "password": "shadowsocks"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇬🇧 英国 08|cp甄选",
-      "server": "141.98.101.178",
-      "server_port": 443,
-      "method": "aes-128-gcm",
-      "password": "shadowsocks"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇬🇧 英国 09|cp甄选",
-      "server": "141.98.101.179",
-      "server_port": 443,
-      "method": "aes-128-gcm",
-      "password": "shadowsocks"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇬🇧 英国 10|cp甄选",
-      "server": "141.98.101.182",
-      "server_port": 443,
-      "method": "aes-128-gcm",
-      "password": "shadowsocks"
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇬🇧 英国 11|cp甄选",
       "server": "67.159.56.5",
       "server_port": 8388,
       "method": "chacha20-ietf-poly1305",
       "password": "~4HT,}bC@heiRai"
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇬🇧 英国 08|cp甄选",
+      "server": "141.98.101.181",
+      "server_port": 443,
+      "method": "aes-128-gcm",
+      "password": "shadowsocks"
+    },
+    {
+      "type": "vless",
+      "tag": "🇬🇧 英国 09|cp甄选",
+      "server": "38.114.120.48",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
       "type": "vmess",
-      "tag": "🇬🇧 英国 12|cp甄选",
-      "server": "142.202.51.42",
+      "tag": "🇬🇧 英国 10|cp甄选",
+      "server": "87.82.61.69",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇬🇧 英国 11|cp甄选",
+      "server": "83.245.45.8",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -102,6 +111,18 @@
         "enabled": true,
         "server_name": "xmfhlpy.com",
         "insecure": false
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇬🇧 英国 12|cp甄选",
+      "server": "128.254.186.146",
+      "server_port": 13337,
+      "password": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe",
+      "tls": {
+        "enabled": true,
+        "server_name": "off",
+        "insecure": true
       }
     },
     {
@@ -118,15 +139,29 @@
       }
     },
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇬🇧 英国 14|cp甄选",
-      "server": "57.129.131.200",
-      "server_port": 4443,
-      "uuid": "d300b913-0df9-47f9-a3eb-fec6bb879872"
+      "server": "66.163.117.245",
+      "server_port": 443,
+      "method": "chacha20-ietf-poly1305",
+      "password": "n87cM0Lv7Y3T"
+    },
+    {
+      "type": "vmess",
+      "tag": "🇬🇧 英国 15|cp甄选",
+      "server": "142.202.51.42",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
     },
     {
       "type": "vless",
-      "tag": "🇬🇧 英国 15|cp甄选",
+      "tag": "🇬🇧 英国 16|cp甄选",
       "server": "87.82.61.97",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -136,7 +171,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -146,21 +181,60 @@
       }
     },
     {
+      "type": "shadowsocks",
+      "tag": "🇬🇧 英国 17|cp甄选",
+      "server": "142.202.51.22",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
       "type": "vmess",
-      "tag": "🇬🇧 英国 16|cp甄选",
-      "server": "38.114.120.212",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "tag": "🇬🇧 英国 18|cp甄选",
+      "server": "57.128.164.21",
+      "server_port": 80,
+      "uuid": "d94c0c3e-94cc-4177-ae6d-9a2ead84cd97",
       "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/d3d3LmlyYW5ob3N0LmNvbQ==",
+        "headers": {
+          "Host": "https.http.www.net.com.ramseyv2.ir."
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇬🇧 英国 19|cp甄选",
+      "server": "149.7.16.66",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
+      "tag": "🇬🇧 英国 20|cp甄选",
+      "server": "38.114.120.35",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
       }
     },
     {
       "type": "vless",
-      "tag": "🇬🇧 英国 17|cp甄选",
+      "tag": "🇬🇧 英国 21|cp甄选",
       "server": "172.99.190.240",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -170,174 +244,22 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇬🇧 英国 18|cp甄选",
-      "server": "38.114.120.48",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇬🇧 英国 19|cp甄选",
-      "server": "128.254.186.38",
-      "server_port": 13337,
-      "password": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe",
-      "tls": {
-        "enabled": true,
-        "server_name": "128.254.186.38",
-        "insecure": true
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇬🇧 英国 20|cp甄选",
-      "server": "149.7.16.228",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇬🇧 英国 21|cp甄选",
-      "server": "83.245.45.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇬🇧 英国 22|cp甄选",
-      "server": "46.250.240.80",
-      "server_port": 2053,
-      "uuid": "f7fa5a16-1279-46ba-ac18-001b41884080",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE",
-          "short_id": "3611e663b53177f2"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇬🇧 英国 23|cp甄选",
-      "server": "51.20.160.11",
-      "server_port": 443,
-      "uuid": "fda89998-7e9a-4494-857a-cd0d00661b58",
-      "tls": {
-        "enabled": true,
-        "server_name": "uk1.connectsuite.org",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/cdn-cgi/ws",
-        "headers": {
-          "Host": "uk1.connectsuite.org"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇬🇧 英国 24|cp甄选",
-      "server": "194.147.173.117",
-      "server_port": 443,
-      "uuid": "fda89998-7e9a-4494-857a-cd0d00661b58",
-      "tls": {
-        "enabled": true,
-        "server_name": "uk1.connectsuite.org",
-        "insecure": false
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/cdn-cgi/ws",
-        "headers": {
-          "Host": "uk1.connectsuite.org"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇬🇧 英国 25|cp甄选",
-      "server": "46.250.250.149",
-      "server_port": 2053,
-      "uuid": "e7109e79-7211-445a-a8e5-8a2c914bee9c",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "zitRNbwTR9MOToLwIhWjBsSfPD1h4ZJqOXLaLq_anGE",
-          "short_id": "1ae3e2a180b2e0f8"
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
         }
       }
     },
     {
       "type": "shadowsocks",
-      "tag": "🇬🇧 英国 26|cp甄选",
-      "server": "94.156.250.148",
-      "server_port": 7001,
-      "method": "aes-256-gcm",
-      "password": "RexnBgU7EV5ADxG"
-    },
-    {
-      "type": "vless",
-      "tag": "🇬🇧 英国 27|cp甄选",
-      "server": "57.129.132.223",
-      "server_port": 80,
-      "uuid": "dbb78c94-9f87-4d7d-b945-2000b60352fd",
-      "transport": {
-        "type": "ws",
-        "path": "/vless/"
-      }
+      "tag": "🇬🇧 英国 22|cp甄选",
+      "server": "141.98.101.178",
+      "server_port": 443,
+      "method": "aes-128-gcm",
+      "password": "shadowsocks"
     },
     {
       "type": "selector",
@@ -365,12 +287,7 @@
         "🇬🇧 英国 19|cp甄选",
         "🇬🇧 英国 20|cp甄选",
         "🇬🇧 英国 21|cp甄选",
-        "🇬🇧 英国 22|cp甄选",
-        "🇬🇧 英国 23|cp甄选",
-        "🇬🇧 英国 24|cp甄选",
-        "🇬🇧 英国 25|cp甄选",
-        "🇬🇧 英国 26|cp甄选",
-        "🇬🇧 英国 27|cp甄选"
+        "🇬🇧 英国 22|cp甄选"
       ]
     },
     {
@@ -398,12 +315,7 @@
         "🇬🇧 英国 19|cp甄选",
         "🇬🇧 英国 20|cp甄选",
         "🇬🇧 英国 21|cp甄选",
-        "🇬🇧 英国 22|cp甄选",
-        "🇬🇧 英国 23|cp甄选",
-        "🇬🇧 英国 24|cp甄选",
-        "🇬🇧 英国 25|cp甄选",
-        "🇬🇧 英国 26|cp甄选",
-        "🇬🇧 英国 27|cp甄选"
+        "🇬🇧 英国 22|cp甄选"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
