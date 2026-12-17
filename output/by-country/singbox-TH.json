@@ -4,16 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇹🇭 泰国 01|cp甄选",
-      "server": "158.173.247.130",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
       "type": "vmess",
-      "tag": "🇹🇭 泰国 02|cp甄选",
+      "tag": "🇹🇭 泰国 01|cp甄选",
       "server": "158.173.247.130",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -26,7 +18,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇹🇭 泰国 03|cp甄选",
+      "tag": "🇹🇭 泰国 02|cp甄选",
       "server": "aisplay.ais.co.th",
       "server_port": 80,
       "uuid": "1c5c61e1-af38-4424-a445-fe0f607de15c",
@@ -39,32 +31,12 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇹🇭 泰国 04|cp甄选",
-      "server": "aisplay.ais.co.th",
-      "server_port": 80,
-      "uuid": "376a3c7f-f765-403d-ab16-b8ff7fed1f1a",
-      "transport": {
-        "type": "ws",
-        "path": "/yay",
-        "headers": {
-          "Host": "d37bawnvqx75hf.cloudfront.net"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇹🇭 泰国 05|cp甄选",
-      "server": "aisplay.ais.co.th",
-      "server_port": 80,
-      "uuid": "c8c991f5-78b3-4224-918c-3b973fc1b42a",
-      "transport": {
-        "type": "ws",
-        "path": "/zaya",
-        "headers": {
-          "Host": "d18hybc8il36ui.cloudfront.net"
-        }
-      }
+      "type": "shadowsocks",
+      "tag": "🇹🇭 泰国 03|cp甄选",
+      "server": "158.173.247.130",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "selector",
@@ -73,9 +45,7 @@
         "auto",
         "🇹🇭 泰国 01|cp甄选",
         "🇹🇭 泰国 02|cp甄选",
-        "🇹🇭 泰国 03|cp甄选",
-        "🇹🇭 泰国 04|cp甄选",
-        "🇹🇭 泰国 05|cp甄选"
+        "🇹🇭 泰国 03|cp甄选"
       ]
     },
     {
@@ -84,9 +54,7 @@
       "outbounds": [
         "🇹🇭 泰国 01|cp甄选",
         "🇹🇭 泰国 02|cp甄选",
-        "🇹🇭 泰国 03|cp甄选",
-        "🇹🇭 泰国 04|cp甄选",
-        "🇹🇭 泰国 05|cp甄选"
+        "🇹🇭 泰国 03|cp甄选"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

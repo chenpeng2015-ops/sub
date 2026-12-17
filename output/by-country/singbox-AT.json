@@ -22,8 +22,8 @@
     {
       "type": "vmess",
       "tag": "🇦🇹 奥地利 03|cp甄选",
-      "server": "154.47.19.226",
-      "server_port": 11371,
+      "server": "95.177.87.46",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -35,33 +35,7 @@
     {
       "type": "vmess",
       "tag": "🇦🇹 奥地利 04|cp甄选",
-      "server": "95.177.87.56",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇦🇹 奥地利 05|cp甄选",
-      "server": "95.177.87.46",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇦🇹 奥地利 06|cp甄选",
-      "server": "95.177.87.46",
+      "server": "31.77.117.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -79,9 +53,7 @@
         "🇦🇹 奥地利 01|cp甄选",
         "🇦🇹 奥地利 02|cp甄选",
         "🇦🇹 奥地利 03|cp甄选",
-        "🇦🇹 奥地利 04|cp甄选",
-        "🇦🇹 奥地利 05|cp甄选",
-        "🇦🇹 奥地利 06|cp甄选"
+        "🇦🇹 奥地利 04|cp甄选"
       ]
     },
     {
@@ -91,9 +63,7 @@
         "🇦🇹 奥地利 01|cp甄选",
         "🇦🇹 奥地利 02|cp甄选",
         "🇦🇹 奥地利 03|cp甄选",
-        "🇦🇹 奥地利 04|cp甄选",
-        "🇦🇹 奥地利 05|cp甄选",
-        "🇦🇹 奥地利 06|cp甄选"
+        "🇦🇹 奥地利 04|cp甄选"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

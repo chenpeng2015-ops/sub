@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇳 印度 01|cp甄选
+  server: 172.105.39.124
+  port: 7002
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: RexnBgU7EV5ADxG
+- name: 🇮🇳 印度 02|cp甄选
   server: 13.140.56.100
   port: 14430
   udp: true
@@ -13,9 +20,7 @@ proxies:
   network: ws
   ws-opts:
     path: /vless
-    headers:
-      Host: 13.140.56.100
-- name: 🇮🇳 印度 02|cp甄选
+- name: 🇮🇳 印度 03|cp甄选
   server: 194.61.31.126
   port: 2053
   udp: true
@@ -27,8 +32,8 @@ proxies:
     short-id: 83877c9bc8b1934e
   servername: www.apple.com
   client-fingerprint: firefox
-- name: 🇮🇳 印度 03|cp甄选
-  server: 178.212.35.198
+- name: 🇮🇳 印度 04|cp甄选
+  server: in.smrtai.top
   port: 443
   udp: true
   type: vless
@@ -38,7 +43,7 @@ proxies:
     public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
     short-id: 6bdc8320
   servername: www.cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
@@ -47,6 +52,7 @@ proxy-groups:
   - 🇮🇳 印度 01|cp甄选
   - 🇮🇳 印度 02|cp甄选
   - 🇮🇳 印度 03|cp甄选
+  - 🇮🇳 印度 04|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -55,5 +61,6 @@ proxy-groups:
   - 🇮🇳 印度 01|cp甄选
   - 🇮🇳 印度 02|cp甄选
   - 🇮🇳 印度 03|cp甄选
+  - 🇮🇳 印度 04|cp甄选
 rules:
 - MATCH,PROXIES
