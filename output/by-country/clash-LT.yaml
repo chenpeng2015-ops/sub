@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇹 立陶宛 01|cp甄选
-  server: 87.86.208.16
+  server: 87.86.208.7
   port: 52014
   udp: true
   type: vless
@@ -18,17 +18,6 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇱🇹 立陶宛 02|cp甄选
-  server: 87.86.208.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇱🇹 立陶宛 03|cp甄选
   server: 87.86.208.8
   port: 1270
   udp: true
@@ -46,7 +35,6 @@ proxy-groups:
   - AUTO
   - 🇱🇹 立陶宛 01|cp甄选
   - 🇱🇹 立陶宛 02|cp甄选
-  - 🇱🇹 立陶宛 03|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -54,6 +42,5 @@ proxy-groups:
   proxies:
   - 🇱🇹 立陶宛 01|cp甄选
   - 🇱🇹 立陶宛 02|cp甄选
-  - 🇱🇹 立陶宛 03|cp甄选
 rules:
 - MATCH,PROXIES
