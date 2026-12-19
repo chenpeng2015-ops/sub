@@ -38,23 +38,16 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇱🇻 拉脱维亚 03|cp甄选",
-      "server": "82.24.145.222",
-      "server_port": 443,
-      "uuid": "c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd",
+      "server": "87.82.206.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "e842det.lv1.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "7EdAyo2noqBOpvAUkbE8mhYDHUzSmO_d0_tI5VpWbDw",
-          "short_id": "0b33dbeefa773325"
-        }
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
@@ -70,19 +63,6 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇱🇻 拉脱维亚 05|cp甄选",
-      "server": "87.82.206.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -90,8 +70,7 @@
         "🇱🇻 拉脱维亚 01|cp甄选",
         "🇱🇻 拉脱维亚 02|cp甄选",
         "🇱🇻 拉脱维亚 03|cp甄选",
-        "🇱🇻 拉脱维亚 04|cp甄选",
-        "🇱🇻 拉脱维亚 05|cp甄选"
+        "🇱🇻 拉脱维亚 04|cp甄选"
       ]
     },
     {
@@ -101,8 +80,7 @@
         "🇱🇻 拉脱维亚 01|cp甄选",
         "🇱🇻 拉脱维亚 02|cp甄选",
         "🇱🇻 拉脱维亚 03|cp甄选",
-        "🇱🇻 拉脱维亚 04|cp甄选",
-        "🇱🇻 拉脱维亚 05|cp甄选"
+        "🇱🇻 拉脱维亚 04|cp甄选"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
