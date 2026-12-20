@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇰🇷 韩国 01|cp甄选",
-      "server": "158.247.233.85",
+      "server": "141.164.37.134",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇰🇷 韩国 02|cp甄选",
-      "server": "141.164.34.105",
+      "server": "158.247.233.85",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -22,7 +22,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇰🇷 韩国 03|cp甄选",
-      "server": "141.164.37.134",
+      "server": "141.164.34.105",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -30,19 +30,6 @@
     {
       "type": "vmess",
       "tag": "🇰🇷 韩国 04|cp甄选",
-      "server": "158.247.233.85",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇷 韩国 05|cp甄选",
       "server": "141.164.54.56",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -55,19 +42,8 @@
     },
     {
       "type": "vmess",
-      "tag": "🇰🇷 韩国 06|cp甄选",
-      "server": "161.118.136.62",
-      "server_port": 23620,
-      "uuid": "6843fee4-fb63-4e90-bda9-039e68aa0c43",
-      "security": "auto",
-      "transport": {
-        "type": "ws"
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇰🇷 韩国 07|cp甄选",
-      "server": "141.164.37.134",
+      "tag": "🇰🇷 韩国 05|cp甄选",
+      "server": "141.164.34.105",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -79,7 +55,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇰🇷 韩国 08|cp甄选",
+      "tag": "🇰🇷 韩国 06|cp甄选",
       "server": "203.227.191.97",
       "server_port": 443,
       "uuid": "a816c16c-e49c-4504-b57c-8b984ba79c65",
@@ -100,7 +76,20 @@
     },
     {
       "type": "vmess",
-      "tag": "🇰🇷 韩国 09|cp甄选",
+      "tag": "🇰🇷 韩国 07|cp甄选",
+      "server": "158.247.233.85",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇰🇷 韩国 08|cp甄选",
       "server": "158.247.225.206",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -113,8 +102,8 @@
     },
     {
       "type": "vmess",
-      "tag": "🇰🇷 韩国 10|cp甄选",
-      "server": "141.164.34.105",
+      "tag": "🇰🇷 韩国 09|cp甄选",
+      "server": "141.164.37.134",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -126,24 +115,44 @@
     },
     {
       "type": "hysteria2",
-      "tag": "🇰🇷 韩国 11|cp甄选",
+      "tag": "🇰🇷 韩国 10|cp甄选",
       "server": "132.226.226.189",
       "server_port": 50160,
       "password": "1671a252e2a97dc2bda4e515475931da",
       "tls": {
         "enabled": true,
-        "server_name": "off",
+        "server_name": "132.226.226.189,kr,kr",
         "insecure": true
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
+      "tag": "🇰🇷 韩国 11|cp甄选",
+      "server": "161.118.136.62",
+      "server_port": 23620,
+      "uuid": "6843fee4-fb63-4e90-bda9-039e68aa0c43",
+      "security": "auto",
+      "transport": {
+        "type": "ws"
+      }
+    },
+    {
+      "type": "shadowsocks",
       "tag": "🇰🇷 韩国 12|cp甄选",
+      "server": "115.161.136.145",
+      "server_port": 10099,
+      "method": "chacha20-ietf-poly1305",
+      "password": "12242"
+    },
+    {
+      "type": "vless",
+      "tag": "🇰🇷 韩国 13|cp甄选",
       "server": "152.69.226.63",
       "server_port": 25555,
       "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
       "transport": {
-        "type": "ws"
+        "type": "ws",
+        "path": "/"
       }
     },
     {
@@ -162,7 +171,8 @@
         "🇰🇷 韩国 09|cp甄选",
         "🇰🇷 韩国 10|cp甄选",
         "🇰🇷 韩国 11|cp甄选",
-        "🇰🇷 韩国 12|cp甄选"
+        "🇰🇷 韩国 12|cp甄选",
+        "🇰🇷 韩国 13|cp甄选"
       ]
     },
     {
@@ -180,7 +190,8 @@
         "🇰🇷 韩国 09|cp甄选",
         "🇰🇷 韩国 10|cp甄选",
         "🇰🇷 韩国 11|cp甄选",
-        "🇰🇷 韩国 12|cp甄选"
+        "🇰🇷 韩国 12|cp甄选",
+        "🇰🇷 韩国 13|cp甄选"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
