@@ -4,24 +4,12 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "shadowsocks",
       "tag": "🇿🇦 南非 01|cp甄选",
-      "server": "187.55.160.9",
-      "server_port": 443,
-      "uuid": "d2ef6158-cbfc-4821-aac7-c162b536077a",
-      "tls": {
-        "enabled": true,
-        "server_name": "alder-fen.cdn.cachefleet.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "qq"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "lqf494l6wg00q71y"
-      }
+      "server": "102.133.165.160",
+      "server_port": 16233,
+      "method": "chacha20-ietf-poly1305",
+      "password": "Xsy8Ox4yOV3xLlpxtjzs3X"
     },
     {
       "type": "shadowsocks",
@@ -32,30 +20,9 @@
       "password": "aduB9HGxQHjA2SBMRjkHX6"
     },
     {
-      "type": "shadowsocks",
+      "type": "vmess",
       "tag": "🇿🇦 南非 03|cp甄选",
-      "server": "102.133.165.160",
-      "server_port": 16233,
-      "method": "chacha20-ietf-poly1305",
-      "password": "Xsy8Ox4yOV3xLlpxtjzs3X"
-    },
-    {
-      "type": "vmess",
-      "tag": "🇿🇦 南非 04|cp甄选",
       "server": "217.217.207.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇿🇦 南非 05|cp甄选",
-      "server": "217.217.207.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -72,9 +39,7 @@
         "auto",
         "🇿🇦 南非 01|cp甄选",
         "🇿🇦 南非 02|cp甄选",
-        "🇿🇦 南非 03|cp甄选",
-        "🇿🇦 南非 04|cp甄选",
-        "🇿🇦 南非 05|cp甄选"
+        "🇿🇦 南非 03|cp甄选"
       ]
     },
     {
@@ -83,9 +48,7 @@
       "outbounds": [
         "🇿🇦 南非 01|cp甄选",
         "🇿🇦 南非 02|cp甄选",
-        "🇿🇦 南非 03|cp甄选",
-        "🇿🇦 南非 04|cp甄选",
-        "🇿🇦 南非 05|cp甄选"
+        "🇿🇦 南非 03|cp甄选"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
