@@ -12,23 +12,7 @@ proxies:
   password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
   sni: iikk.j7qe.47mb.a.rros.cc
   skip-cert-verify: true
-- name: 🇰🇷 韩国 02 (家宽)|cp甄选
-  server: f01.fzvip1.com
-  port: 27190
-  udp: true
-  type: trojan
-  password: bd596c57-76fe-4da7-8832-4fa46c67d02d
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- name: 🇭🇰 中国香港 03 (家宽)|cp甄选
-  server: f01.fzvip1.com
-  port: 27120
-  udp: true
-  type: trojan
-  password: bd596c57-76fe-4da7-8832-4fa46c67d02d
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- name: 🇻🇳 越南 04 (家宽)|cp甄选
+- name: 🇻🇳 越南 02 (家宽)|cp甄选
   server: 123.31.38.177
   port: 19999
   udp: true
@@ -41,17 +25,13 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇹🇼 中国台湾 01 (家宽)|cp甄选
-  - 🇰🇷 韩国 02 (家宽)|cp甄选
-  - 🇭🇰 中国香港 03 (家宽)|cp甄选
-  - 🇻🇳 越南 04 (家宽)|cp甄选
+  - 🇻🇳 越南 02 (家宽)|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇹🇼 中国台湾 01 (家宽)|cp甄选
-  - 🇰🇷 韩国 02 (家宽)|cp甄选
-  - 🇭🇰 中国香港 03 (家宽)|cp甄选
-  - 🇻🇳 越南 04 (家宽)|cp甄选
+  - 🇻🇳 越南 02 (家宽)|cp甄选
 rules:
 - MATCH,PROXIES
