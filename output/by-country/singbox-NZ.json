@@ -4,21 +4,8 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
-      "tag": "🇳🇿 新西兰 01|cp甄选",
-      "server": "62.93.164.113",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "shadowsocks",
-      "tag": "🇳🇿 新西兰 02|cp甄选",
+      "tag": "🇳🇿 新西兰 01|cp甄选",
       "server": "151.241.36.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -26,35 +13,9 @@
     },
     {
       "type": "vmess",
-      "tag": "🇳🇿 新西兰 03|cp甄选",
-      "server": "151.241.36.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇳🇿 新西兰 04|cp甄选",
+      "tag": "🇳🇿 新西兰 02|cp甄选",
       "server": "151.241.36.15",
       "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇳🇿 新西兰 05|cp甄选",
-      "server": "151.241.36.8",
-      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -69,10 +30,7 @@
       "outbounds": [
         "auto",
         "🇳🇿 新西兰 01|cp甄选",
-        "🇳🇿 新西兰 02|cp甄选",
-        "🇳🇿 新西兰 03|cp甄选",
-        "🇳🇿 新西兰 04|cp甄选",
-        "🇳🇿 新西兰 05|cp甄选"
+        "🇳🇿 新西兰 02|cp甄选"
       ]
     },
     {
@@ -80,10 +38,7 @@
       "tag": "auto",
       "outbounds": [
         "🇳🇿 新西兰 01|cp甄选",
-        "🇳🇿 新西兰 02|cp甄选",
-        "🇳🇿 新西兰 03|cp甄选",
-        "🇳🇿 新西兰 04|cp甄选",
-        "🇳🇿 新西兰 05|cp甄选"
+        "🇳🇿 新西兰 02|cp甄选"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
