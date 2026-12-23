@@ -20,8 +20,21 @@
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇹🇷 土耳其 03|cp甄选",
+      "server": "168.222.66.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇷 土耳其 04|cp甄选",
       "server": "168.222.66.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -42,19 +55,6 @@
     },
     {
       "type": "vmess",
-      "tag": "🇹🇷 土耳其 04|cp甄选",
-      "server": "168.222.66.15",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
       "tag": "🇹🇷 土耳其 05|cp甄选",
       "server": "168.222.66.17",
       "server_port": 1270,
@@ -67,8 +67,23 @@
       }
     },
     {
-      "type": "trojan",
+      "type": "vmess",
       "tag": "🇹🇷 土耳其 06|cp甄选",
+      "server": "153.52.92.229",
+      "server_port": 11652,
+      "uuid": "a98a1e56-1e67-41a8-854d-1fab53760019",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "SwagMeli",
+        "headers": {
+          "Host": "SwagMeli"
+        }
+      }
+    },
+    {
+      "type": "trojan",
+      "tag": "🇹🇷 土耳其 07|cp甄选",
       "server": "152.175.12.244",
       "server_port": 55619,
       "password": "2c9c8720-b76c-4249-a4dc-612732d6a469",
@@ -88,7 +103,8 @@
         "🇹🇷 土耳其 03|cp甄选",
         "🇹🇷 土耳其 04|cp甄选",
         "🇹🇷 土耳其 05|cp甄选",
-        "🇹🇷 土耳其 06|cp甄选"
+        "🇹🇷 土耳其 06|cp甄选",
+        "🇹🇷 土耳其 07|cp甄选"
       ]
     },
     {
@@ -100,7 +116,8 @@
         "🇹🇷 土耳其 03|cp甄选",
         "🇹🇷 土耳其 04|cp甄选",
         "🇹🇷 土耳其 05|cp甄选",
-        "🇹🇷 土耳其 06|cp甄选"
+        "🇹🇷 土耳其 06|cp甄选",
+        "🇹🇷 土耳其 07|cp甄选"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
