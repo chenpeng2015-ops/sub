@@ -22,19 +22,6 @@
     {
       "type": "vmess",
       "tag": "🇮🇳 印度 03|cp甄选",
-      "server": "155.117.141.8",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇮🇳 印度 04|cp甄选",
       "server": "155.117.141.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -46,30 +33,48 @@
       }
     },
     {
-      "type": "vless",
-      "tag": "🇮🇳 印度 05|cp甄选",
-      "server": "155.117.141.16",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
+      "type": "vmess",
+      "tag": "🇮🇳 印度 04|cp甄选",
+      "server": "155.117.141.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 05|cp甄选",
+      "server": "155.117.141.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 06|cp甄选",
+      "server": "155.117.141.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
       "type": "vless",
-      "tag": "🇮🇳 印度 06|cp甄选",
-      "server": "155.117.141.7",
+      "tag": "🇮🇳 印度 07|cp甄选",
+      "server": "155.117.141.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -88,28 +93,59 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇮🇳 印度 07|cp甄选",
-      "server": "155.117.141.6",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
+      "type": "vless",
+      "tag": "🇮🇳 印度 08|cp甄选",
+      "server": "155.117.141.7",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
       }
     },
     {
-      "type": "trojan",
-      "tag": "🇮🇳 印度 08|cp甄选",
-      "server": "152.175.12.244",
-      "server_port": 55619,
-      "password": "02e79dc6-40ed-41f6-b810-1c59980da3fe",
+      "type": "vless",
+      "tag": "🇮🇳 印度 09|cp甄选",
+      "server": "in.smrtai.top",
+      "server_port": 443,
+      "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8",
       "tls": {
         "enabled": true,
-        "server_name": "www.biliimg.com",
-        "insecure": true
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q",
+          "short_id": "6bdc8320"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇮🇳 印度 10|cp甄选",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "in-152.67.8.205-0202"
+        }
       }
     },
     {
@@ -124,7 +160,9 @@
         "🇮🇳 印度 05|cp甄选",
         "🇮🇳 印度 06|cp甄选",
         "🇮🇳 印度 07|cp甄选",
-        "🇮🇳 印度 08|cp甄选"
+        "🇮🇳 印度 08|cp甄选",
+        "🇮🇳 印度 09|cp甄选",
+        "🇮🇳 印度 10|cp甄选"
       ]
     },
     {
@@ -138,7 +176,9 @@
         "🇮🇳 印度 05|cp甄选",
         "🇮🇳 印度 06|cp甄选",
         "🇮🇳 印度 07|cp甄选",
-        "🇮🇳 印度 08|cp甄选"
+        "🇮🇳 印度 08|cp甄选",
+        "🇮🇳 印度 09|cp甄选",
+        "🇮🇳 印度 10|cp甄选"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
