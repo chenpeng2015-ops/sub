@@ -12,8 +12,8 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇧🇪 比利时 02|cp甄选
-  server: 188.191.111.26
-  port: 11371
+  server: 82.152.192.118
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -23,8 +23,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇪 比利时 03|cp甄选
-  server: 82.152.192.167
-  port: 11371
+  server: 82.152.192.233
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -34,7 +34,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇪 比利时 04|cp甄选
-  server: 82.152.192.52
+  server: 82.152.192.38
   port: 1270
   udp: true
   type: vmess
@@ -45,7 +45,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇪 比利时 05|cp甄选
-  server: 188.191.111.18
+  server: 82.152.192.79
   port: 1270
   udp: true
   type: vmess
@@ -56,8 +56,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇪 比利时 06|cp甄选
-  server: 188.191.111.28
-  port: 1270
+  server: 82.152.192.21
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -78,8 +78,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇪 比利时 08|cp甄选
-  server: 82.152.192.21
-  port: 11371
+  server: 82.152.192.94
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -89,28 +89,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇪 比利时 09|cp甄选
-  server: 82.152.192.233
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇪 比利时 10|cp甄选
-  server: 82.152.192.118
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇪 比利时 11|cp甄选
   server: 188.191.111.38
   port: 1270
   udp: true
@@ -121,9 +99,9 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇪 比利时 12|cp甄选
-  server: 82.152.192.225
-  port: 1270
+- name: 🇧🇪 比利时 10|cp甄选
+  server: 82.152.192.223
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -132,7 +110,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇪 比利时 13|cp甄选
+- name: 🇧🇪 比利时 11|cp甄选
   server: 82.152.192.161
   port: 1270
   udp: true
@@ -143,8 +121,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇧🇪 比利时 14|cp甄选
-  server: 82.152.192.151
+- name: 🇧🇪 比利时 12|cp甄选
+  server: 82.152.192.209
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 13|cp甄选
+  server: 188.191.111.56
   port: 11371
   udp: true
   type: vmess
@@ -154,8 +143,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇧🇪 比利时 14|cp甄选
+  server: 82.152.192.225
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇧🇪 比利时 15|cp甄选
-  server: 188.191.111.58
+  server: 188.191.111.8
   port: 1270
   udp: true
   type: vmess
@@ -166,8 +166,30 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇪 比利时 16|cp甄选
-  server: 82.152.192.45
-  port: 1270
+  server: 188.191.111.26
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 17|cp甄选
+  server: 188.191.111.36
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇧🇪 比利时 18|cp甄选
+  server: 82.152.192.64
+  port: 11371
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -197,6 +219,8 @@ proxy-groups:
   - 🇧🇪 比利时 14|cp甄选
   - 🇧🇪 比利时 15|cp甄选
   - 🇧🇪 比利时 16|cp甄选
+  - 🇧🇪 比利时 17|cp甄选
+  - 🇧🇪 比利时 18|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -218,5 +242,7 @@ proxy-groups:
   - 🇧🇪 比利时 14|cp甄选
   - 🇧🇪 比利时 15|cp甄选
   - 🇧🇪 比利时 16|cp甄选
+  - 🇧🇪 比利时 17|cp甄选
+  - 🇧🇪 比利时 18|cp甄选
 rules:
 - MATCH,PROXIES
