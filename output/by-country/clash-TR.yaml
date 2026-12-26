@@ -15,17 +15,34 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇹🇷 土耳其 02|cp甄选
+  server: 104.17.148.22
+  port: 8443
+  udp: true
+  type: vless
+  uuid: 06f8e342-d637-490e-9cb4-f47e2a53563e
+  tls: true
+  servername: tr63.msi-tech.ir
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: tr63.msi-tech.ir
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇹🇷 土耳其 01|cp甄选
+  - 🇹🇷 土耳其 02|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇹🇷 土耳其 01|cp甄选
+  - 🇹🇷 土耳其 02|cp甄选
 rules:
 - MATCH,PROXIES

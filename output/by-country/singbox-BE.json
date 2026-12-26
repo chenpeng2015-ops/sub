@@ -14,71 +14,6 @@
     {
       "type": "vmess",
       "tag": "🇧🇪 比利时 02|cp甄选",
-      "server": "82.152.192.118",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇧🇪 比利时 03|cp甄选",
-      "server": "82.152.192.233",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇧🇪 比利时 04|cp甄选",
-      "server": "82.152.192.38",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇧🇪 比利时 05|cp甄选",
-      "server": "82.152.192.79",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇧🇪 比利时 06|cp甄选",
-      "server": "82.152.192.21",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇧🇪 比利时 07|cp甄选",
       "server": "82.152.192.110",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -91,34 +26,8 @@
     },
     {
       "type": "vmess",
-      "tag": "🇧🇪 比利时 08|cp甄选",
-      "server": "82.152.192.94",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇧🇪 比利时 09|cp甄选",
-      "server": "188.191.111.38",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇧🇪 比利时 10|cp甄选",
-      "server": "82.152.192.223",
+      "tag": "🇧🇪 比利时 03|cp甄选",
+      "server": "82.152.192.64",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -130,9 +39,9 @@
     },
     {
       "type": "vmess",
-      "tag": "🇧🇪 比利时 11|cp甄选",
-      "server": "82.152.192.161",
-      "server_port": 1270,
+      "tag": "🇧🇪 比利时 04|cp甄选",
+      "server": "188.191.111.36",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -143,20 +52,7 @@
     },
     {
       "type": "vmess",
-      "tag": "🇧🇪 比利时 12|cp甄选",
-      "server": "82.152.192.209",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇧🇪 比利时 13|cp甄选",
+      "tag": "🇧🇪 比利时 05|cp甄选",
       "server": "188.191.111.56",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -169,8 +65,120 @@
     },
     {
       "type": "vmess",
-      "tag": "🇧🇪 比利时 14|cp甄选",
+      "tag": "🇧🇪 比利时 06|cp甄选",
+      "server": "82.152.192.233",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇧🇪 比利时 07|cp甄选",
+      "server": "82.152.192.38",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇧🇪 比利时 08|cp甄选",
+      "server": "82.152.192.58",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇧🇪 比利时 09|cp甄选",
       "server": "82.152.192.225",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇧🇪 比利时 10|cp甄选",
+      "server": "82.152.192.209",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇧🇪 比利时 11|cp甄选",
+      "server": "188.191.111.26",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇧🇪 比利时 12|cp甄选",
+      "server": "82.152.192.94",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇧🇪 比利时 13|cp甄选",
+      "server": "82.152.192.79",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇧🇪 比利时 14|cp甄选",
+      "server": "82.152.192.118",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -196,8 +204,8 @@
     {
       "type": "vmess",
       "tag": "🇧🇪 比利时 16|cp甄选",
-      "server": "188.191.111.26",
-      "server_port": 11371,
+      "server": "188.191.111.38",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -209,8 +217,8 @@
     {
       "type": "vmess",
       "tag": "🇧🇪 比利时 17|cp甄选",
-      "server": "188.191.111.36",
-      "server_port": 11371,
+      "server": "82.152.192.161",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -222,7 +230,20 @@
     {
       "type": "vmess",
       "tag": "🇧🇪 比利时 18|cp甄选",
-      "server": "82.152.192.64",
+      "server": "82.152.192.21",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇧🇪 比利时 19|cp甄选",
+      "server": "82.152.192.223",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -254,7 +275,8 @@
         "🇧🇪 比利时 15|cp甄选",
         "🇧🇪 比利时 16|cp甄选",
         "🇧🇪 比利时 17|cp甄选",
-        "🇧🇪 比利时 18|cp甄选"
+        "🇧🇪 比利时 18|cp甄选",
+        "🇧🇪 比利时 19|cp甄选"
       ]
     },
     {
@@ -278,7 +300,8 @@
         "🇧🇪 比利时 15|cp甄选",
         "🇧🇪 比利时 16|cp甄选",
         "🇧🇪 比利时 17|cp甄选",
-        "🇧🇪 比利时 18|cp甄选"
+        "🇧🇪 比利时 18|cp甄选",
+        "🇧🇪 比利时 19|cp甄选"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
