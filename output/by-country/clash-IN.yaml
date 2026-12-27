@@ -5,18 +5,12 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇮🇳 印度 01|cp甄选
-  server: 155.117.141.7
-  port: 52014
+  server: 155.117.141.9
+  port: 19999
   udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: chrome
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇳 印度 02|cp甄选
   server: 155.117.141.6
   port: 11371
@@ -40,18 +34,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇮🇳 印度 04|cp甄选
-  server: 155.117.141.15
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇮🇳 印度 05|cp甄选
-  server: 155.117.141.16
+  server: 155.117.141.7
   port: 52014
   udp: true
   type: vless
@@ -62,19 +45,20 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
-- name: 🇮🇳 印度 06|cp甄选
-  server: 178.212.35.198
+  client-fingerprint: firefox
+- name: 🇮🇳 印度 05|cp甄选
+  server: 217.217.250.170
   port: 443
   udp: true
   type: vless
-  uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
+  uuid: 0fcaa241-ef61-41a2-89b8-55e8e668ead8
+  flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
-    short-id: 6bdc8320
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
+    public-key: wzyuVMzVnJzVqc-3JTjMNq_Rzpr4HnOTQmPofxuM_Ro
+    short-id: 79ce32eef8138ae8
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -85,7 +69,6 @@ proxy-groups:
   - 🇮🇳 印度 03|cp甄选
   - 🇮🇳 印度 04|cp甄选
   - 🇮🇳 印度 05|cp甄选
-  - 🇮🇳 印度 06|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -96,6 +79,5 @@ proxy-groups:
   - 🇮🇳 印度 03|cp甄选
   - 🇮🇳 印度 04|cp甄选
   - 🇮🇳 印度 05|cp甄选
-  - 🇮🇳 印度 06|cp甄选
 rules:
 - MATCH,PROXIES
