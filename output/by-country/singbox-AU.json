@@ -46,6 +46,32 @@
       }
     },
     {
+      "type": "hysteria2",
+      "tag": "🇦🇺 澳大利亚 05|cp甄选",
+      "server": "159.13.55.48",
+      "server_port": 20000,
+      "password": "b42d90fa667942aebc734d60",
+      "tls": {
+        "enabled": true,
+        "server_name": "hy2-au2.whuiy.xyz",
+        "insecure": false
+      },
+      "obfs": {
+        "type": "salamander",
+        "password": "b42d90fa667942aebc734d60"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇺 澳大利亚 06|cp甄选",
+      "server": "203.57.51.177",
+      "server_port": 8443,
+      "uuid": "cc6d1712-d08a-4462-b468-772f3aa772d9",
+      "transport": {
+        "type": "ws"
+      }
+    },
+    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -53,7 +79,9 @@
         "🇦🇺 澳大利亚 01|cp甄选",
         "🇦🇺 澳大利亚 02|cp甄选",
         "🇦🇺 澳大利亚 03|cp甄选",
-        "🇦🇺 澳大利亚 04|cp甄选"
+        "🇦🇺 澳大利亚 04|cp甄选",
+        "🇦🇺 澳大利亚 05|cp甄选",
+        "🇦🇺 澳大利亚 06|cp甄选"
       ]
     },
     {
@@ -63,7 +91,9 @@
         "🇦🇺 澳大利亚 01|cp甄选",
         "🇦🇺 澳大利亚 02|cp甄选",
         "🇦🇺 澳大利亚 03|cp甄选",
-        "🇦🇺 澳大利亚 04|cp甄选"
+        "🇦🇺 澳大利亚 04|cp甄选",
+        "🇦🇺 澳大利亚 05|cp甄选",
+        "🇦🇺 澳大利亚 06|cp甄选"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
