@@ -23,28 +23,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇷🇴 罗马尼亚 03|cp甄选
-  server: 172.111.130.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇷🇴 罗马尼亚 04|cp甄选
-  server: 172.111.130.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇷🇴 罗马尼亚 05|cp甄选
   server: 85.90.196.146
   port: 443
   udp: true
@@ -65,8 +43,6 @@ proxy-groups:
   - 🇷🇴 罗马尼亚 01|cp甄选
   - 🇷🇴 罗马尼亚 02|cp甄选
   - 🇷🇴 罗马尼亚 03|cp甄选
-  - 🇷🇴 罗马尼亚 04|cp甄选
-  - 🇷🇴 罗马尼亚 05|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -75,7 +51,5 @@ proxy-groups:
   - 🇷🇴 罗马尼亚 01|cp甄选
   - 🇷🇴 罗马尼亚 02|cp甄选
   - 🇷🇴 罗马尼亚 03|cp甄选
-  - 🇷🇴 罗马尼亚 04|cp甄选
-  - 🇷🇴 罗马尼亚 05|cp甄选
 rules:
 - MATCH,PROXIES

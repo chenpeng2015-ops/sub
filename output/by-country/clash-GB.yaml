@@ -5,61 +5,121 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇬🇧 英国 01|cp甄选
-  server: 38.114.120.42
-  port: 19999
+  server: 66.163.117.245
+  port: 443
   udp: true
   type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: chacha20-ietf-poly1305
+  password: n87cM0Lv7Y3T
 - name: 🇬🇧 英国 02|cp甄选
-  server: 149.7.16.27
-  port: 19999
+  server: 57.129.131.200
+  port: 4443
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  type: vless
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
 - name: 🇬🇧 英国 03|cp甄选
-  server: 38.114.120.100
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧 英国 04|cp甄选
   server: 158.173.134.9
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧 英国 05|cp甄选
-  server: 57.129.131.200
-  port: 4443
+- name: 🇬🇧 英国 04|cp甄选
+  server: 141.98.101.181
+  port: 443
   udp: true
-  type: vless
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: 🇬🇧 英国 05|cp甄选
+  server: 172.99.190.149
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇬🇧 英国 06|cp甄选
-  server: 185.176.206.9
+  server: 149.7.16.30
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇬🇧 英国 07|cp甄选
-  server: 38.114.120.191
+  server: 142.202.51.113
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇬🇧 英国 08|cp甄选
-  server: 149.7.16.66
+  server: 141.98.101.182
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: 🇬🇧 英国 09|cp甄选
+  server: 38.114.120.221
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧 英国 09|cp甄选
+- name: 🇬🇧 英国 10|cp甄选
+  server: 38.114.120.191
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 英国 11|cp甄选
+  server: 172.99.190.13
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 英国 12|cp甄选
+  server: 172.99.190.64
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 英国 13|cp甄选
+  server: 185.176.206.9
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 英国 14|cp甄选
+  server: 141.98.101.178
+  port: 443
+  udp: true
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- name: 🇬🇧 英国 15|cp甄选
+  server: 142.202.51.22
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 英国 16|cp甄选
+  server: 149.7.16.85
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇬🇧 英国 17|cp甄选
   server: 158.173.134.208
   port: 1270
   udp: true
@@ -70,26 +130,20 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇬🇧 英国 10|cp甄选
-  server: 172.99.190.149
-  port: 19999
+- name: 🇬🇧 英国 18|cp甄选
+  server: 51.89.194.151
+  port: 2053
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧 英国 11|cp甄选
-  server: 149.7.16.108
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 2cbb723b-c5d3-4edb-8952-c7c9f14390df
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇬🇧 英国 12|cp甄选
-  server: 87.83.1.15
+  reality-opts:
+    public-key: OZR8SI6JUFl7nNcJHJb9gMFs_l9so3FRoYVHGNE9MFA
+    short-id: c36042c276917a43
+  servername: www.apple.com
+  client-fingerprint: chrome
+- name: 🇬🇧 英国 19|cp甄选
+  server: 87.83.1.42
   port: 11371
   udp: true
   type: vmess
@@ -99,18 +153,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇬🇧 英国 13|cp甄选
-  server: 149.7.16.228
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇬🇧 英国 14|cp甄选
+- name: 🇬🇧 英国 20|cp甄选
   server: 38.114.120.110
   port: 1270
   udp: true
@@ -121,22 +164,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇬🇧 英国 15|cp甄选
-  server: 66.163.117.245
-  port: 443
+- name: 🇬🇧 英国 21|cp甄选
+  server: 149.7.16.108
+  port: 1270
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: n87cM0Lv7Y3T
-- name: 🇬🇧 英国 16|cp甄选
-  server: 142.202.51.113
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧 英国 17|cp甄选
-  server: 87.83.1.24
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇬🇧 英国 22|cp甄选
+  server: 87.83.1.15
   port: 11371
   udp: true
   type: vmess
@@ -146,28 +186,18 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇬🇧 英国 18|cp甄选
-  server: 149.7.16.64
-  port: 19999
+- name: 🇬🇧 英国 23|cp甄选
+  server: 87.85.245.6
+  port: 11371
   udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧 英国 19|cp甄选
-  server: 38.114.120.221
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧 英国 20|cp甄选
-  server: 149.7.16.30
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧 英国 21|cp甄选
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇬🇧 英国 24|cp甄选
   server: 212.135.83.7
   port: 52014
   udp: true
@@ -180,27 +210,25 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇬🇧 英国 22|cp甄选
-  server: 172.99.190.64
+- name: 🇬🇧 英国 25|cp甄选
+  server: 149.7.16.66
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧 英国 23|cp甄选
-  server: 57.129.132.223
-  port: 80
+- name: 🇬🇧 英国 26|cp甄选
+  server: 149.7.16.228
+  port: 1270
   udp: true
   type: vmess
-  uuid: a25cbf11-2908-4a1b-a3a8-9a571777dca3
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
-  network: ws
-  ws-opts:
-    path: /vmess/
-    headers:
-      Host: 57.129.132.223
-- name: 🇬🇧 英国 24|cp甄选
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇬🇧 英国 27|cp甄选
   server: 87.85.245.8
   port: 1270
   udp: true
@@ -211,20 +239,92 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇬🇧 英国 25|cp甄选
-  server: 172.99.190.13
+- name: 🇬🇧 英国 28|cp甄选
+  server: 172.99.190.228
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇬🇧 英国 26|cp甄选
-  server: 142.202.51.22
+- name: 🇬🇧 英国 29|cp甄选
+  server: 38.114.120.100
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 英国 30|cp甄选
+  server: 87.83.1.24
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇬🇧 英国 31|cp甄选
+  server: 172.99.190.54
+  port: 19999
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇬🇧 英国 32|cp甄选
+  server: 87.83.1.33
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇬🇧 英国 33|cp甄选
+  server: 57.129.130.10
+  port: 52014
+  udp: true
+  type: vless
+  uuid: bca740c6-6704-48ba-99da-7d7a31768d73
+  tls: true
+  servername: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /@Marisa_kristi
+    headers:
+      Host: sxyyvihkektlx4rjxsdj.pkc73phpweu4rbxbatm444.workers.dev
+- name: 🇬🇧 英国 34|cp甄选
+  server: 158.220.84.72
+  port: 443
+  udp: true
+  type: vless
+  uuid: 9bcd93df-1076-4c4e-93da-b9cd6692883a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JXS-oitxdu898PMH3VT1UZAyxyIBk4esnynFM2o-cyk
+    short-id: afbd2910579c9849
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+- name: 🇬🇧 英国 35|cp甄选
+  server: sowt-analitics.me
+  port: 443
+  udp: true
+  type: vless
+  uuid: 3825dcb0-bc7e-4c8a-832e-b6d74c98e219
+  tls: true
+  servername: sowt-analitics.me
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /gateway/v1/ws/4988a090b20f2c75aede7e1984d20ad9
+    headers:
+      Host: sowt-analitics.me
 proxy-groups:
 - name: PROXIES
   type: select
@@ -256,6 +356,15 @@ proxy-groups:
   - 🇬🇧 英国 24|cp甄选
   - 🇬🇧 英国 25|cp甄选
   - 🇬🇧 英国 26|cp甄选
+  - 🇬🇧 英国 27|cp甄选
+  - 🇬🇧 英国 28|cp甄选
+  - 🇬🇧 英国 29|cp甄选
+  - 🇬🇧 英国 30|cp甄选
+  - 🇬🇧 英国 31|cp甄选
+  - 🇬🇧 英国 32|cp甄选
+  - 🇬🇧 英国 33|cp甄选
+  - 🇬🇧 英国 34|cp甄选
+  - 🇬🇧 英国 35|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -287,5 +396,14 @@ proxy-groups:
   - 🇬🇧 英国 24|cp甄选
   - 🇬🇧 英国 25|cp甄选
   - 🇬🇧 英国 26|cp甄选
+  - 🇬🇧 英国 27|cp甄选
+  - 🇬🇧 英国 28|cp甄选
+  - 🇬🇧 英国 29|cp甄选
+  - 🇬🇧 英国 30|cp甄选
+  - 🇬🇧 英国 31|cp甄选
+  - 🇬🇧 英国 32|cp甄选
+  - 🇬🇧 英国 33|cp甄选
+  - 🇬🇧 英国 34|cp甄选
+  - 🇬🇧 英国 35|cp甄选
 rules:
 - MATCH,PROXIES
