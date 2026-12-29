@@ -4,26 +4,30 @@
   },
   "outbounds": [
     {
-      "type": "shadowsocks",
-      "tag": "🇹🇷 土耳其 01 (移动家宽)|cp甄选",
-      "server": "206.1.96.242",
-      "server_port": 4050,
-      "method": "chacha20-ietf-poly1305",
-      "password": "H9vW7oL8UTevqoEvAZDf_iMhDY9QsleA"
+      "type": "vmess",
+      "tag": "🇯🇵 日本 01 (家宽)|cp甄选",
+      "server": "126.25.69.241",
+      "server_port": 2082,
+      "uuid": "3b819471-cb38-41a8-ad11-81325bc16ee3",
+      "security": "auto",
+      "transport": {
+        "type": "ws",
+        "path": "/3b819471-cb38-41a8-ad11-81325bc16ee3-vm"
+      }
     },
     {
       "type": "selector",
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇹🇷 土耳其 01 (移动家宽)|cp甄选"
+        "🇯🇵 日本 01 (家宽)|cp甄选"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇹🇷 土耳其 01 (移动家宽)|cp甄选"
+        "🇯🇵 日本 01 (家宽)|cp甄选"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
