@@ -16,19 +16,12 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇮🇪 爱尔兰 02|cp甄选
-  server: 34.255.236.200
-  port: 443
+  server: 151.245.149.18
+  port: 19999
   udp: true
-  type: vless
-  uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
-  tls: true
-  servername: aws23-5f99.ir-learn.com
-  skip-cert-verify: false
-  network: ws
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
-    headers:
-      Host: aws23-5f99.ir-learn.com
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇪 爱尔兰 03|cp甄选
   server: 149.33.28.231
   port: 443
@@ -43,13 +36,6 @@ proxies:
   servername: www.ubuntu.com
   client-fingerprint: chrome
 - name: 🇮🇪 爱尔兰 04|cp甄选
-  server: 151.245.149.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇮🇪 爱尔兰 05|cp甄选
   server: 63.33.112.153
   port: 443
   udp: true
@@ -58,11 +44,10 @@ proxies:
   tls: true
   servername: aws95-03d6.ir-learn.com
   skip-cert-verify: false
-  client-fingerprint: chrome
   network: ws
   ws-opts:
     path: /Cpanel/Api/Logs/key=5kap2udvc1mknx3k3idr8b2qftfu9tt4yf34tfjwj1ywglwzftk3r3yotu1sstbv
-- name: 🇮🇪 爱尔兰 06|cp甄选
+- name: 🇮🇪 爱尔兰 05|cp甄选
   server: 51.24.252.205
   port: 443
   udp: true
@@ -75,6 +60,21 @@ proxies:
   network: ws
   ws-opts:
     path: /Cpanel/Api/Logs/key=sizj2d94osy1kus5vapiph9bfy63clwxsri3zj23dsowmruep9scpmv2qeuofikw
+- name: 🇮🇪 爱尔兰 06|cp甄选
+  server: 34.255.236.200
+  port: 443
+  udp: true
+  type: vless
+  uuid: 8ebb90ec-bc3e-4a67-b230-040cb9fd2229
+  tls: true
+  servername: aws23-5f99.ir-learn.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
+    headers:
+      Host: aws23-5f99.ir-learn.com
 proxy-groups:
 - name: PROXIES
   type: select
