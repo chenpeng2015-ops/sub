@@ -6,8 +6,8 @@
     {
       "type": "vmess",
       "tag": "🇱🇻 拉脱维亚 01|cp甄选",
-      "server": "87.82.206.17",
-      "server_port": 1270,
+      "server": "87.82.206.6",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -32,8 +32,8 @@
     {
       "type": "vmess",
       "tag": "🇱🇻 拉脱维亚 03|cp甄选",
-      "server": "87.82.206.6",
-      "server_port": 11371,
+      "server": "87.82.206.8",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -45,7 +45,7 @@
     {
       "type": "vmess",
       "tag": "🇱🇻 拉脱维亚 04|cp甄选",
-      "server": "87.82.206.8",
+      "server": "87.82.206.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -58,33 +58,56 @@
     {
       "type": "vless",
       "tag": "🇱🇻 拉脱维亚 05|cp甄选",
-      "server": "195.123.208.230",
+      "server": "195.123.213.218",
       "server_port": 443,
-      "uuid": "703403ba-a2e8-48b4-9bb2-1afaa39694a6",
+      "uuid": "d59ebc9b-7dbb-4794-a033-c6688b986d70",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.ubuntu.com",
+        "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "AeXSoF7BJ5RmBfZ7VMvR1RbjFMDTR4cflSTTEiis5WM",
-          "short_id": "0487227ce0c90d69"
+          "public_key": "yPYdZ8v0Sq9aIWHXPQHzmYPLCCJEc4AHFC5FJrNzKSw",
+          "short_id": "3893b2c91ed5b2e3"
         }
       }
     },
     {
-      "type": "vless",
+      "type": "trojan",
       "tag": "🇱🇻 拉脱维亚 06|cp甄选",
-      "server": "31.56.197.165",
+      "server": "31.58.46.233",
       "server_port": 443,
-      "uuid": "b538377e-c372-414d-bd02-becfed21852f",
+      "password": "YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm",
       "tls": {
         "enabled": true,
-        "server_name": "shazam.wbciran.com",
+        "server_name": "lv.bloody-vpn.fun",
+        "insecure": false,
+        "alpn": [
+          "h2"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "reserve"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇻 拉脱维亚 07|cp甄选",
+      "server": "31.76.104.19",
+      "server_port": 2083,
+      "uuid": "c41d4411-a8d7-4ac4-83ed-4f0398f171ed",
+      "tls": {
+        "enabled": true,
+        "server_name": "onecloudstream.com",
         "insecure": false,
         "utls": {
           "enabled": true,
@@ -93,10 +116,7 @@
       },
       "transport": {
         "type": "ws",
-        "path": "/usiHjIz",
-        "headers": {
-          "Host": "shazam.wbciran.com"
-        }
+        "path": "/vless-ws"
       }
     },
     {
@@ -109,7 +129,8 @@
         "🇱🇻 拉脱维亚 03|cp甄选",
         "🇱🇻 拉脱维亚 04|cp甄选",
         "🇱🇻 拉脱维亚 05|cp甄选",
-        "🇱🇻 拉脱维亚 06|cp甄选"
+        "🇱🇻 拉脱维亚 06|cp甄选",
+        "🇱🇻 拉脱维亚 07|cp甄选"
       ]
     },
     {
@@ -121,7 +142,8 @@
         "🇱🇻 拉脱维亚 03|cp甄选",
         "🇱🇻 拉脱维亚 04|cp甄选",
         "🇱🇻 拉脱维亚 05|cp甄选",
-        "🇱🇻 拉脱维亚 06|cp甄选"
+        "🇱🇻 拉脱维亚 06|cp甄选",
+        "🇱🇻 拉脱维亚 07|cp甄选"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
