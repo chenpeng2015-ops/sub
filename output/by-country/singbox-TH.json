@@ -15,7 +15,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -27,7 +27,7 @@
     {
       "type": "vmess",
       "tag": "🇹🇭 泰国 02|cp甄选",
-      "server": "82.110.49.6",
+      "server": "82.110.49.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -38,21 +38,8 @@
       }
     },
     {
-      "type": "vmess",
-      "tag": "🇹🇭 泰国 03|cp甄选",
-      "server": "82.110.49.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
       "type": "vless",
-      "tag": "🇹🇭 泰国 04|cp甄选",
+      "tag": "🇹🇭 泰国 03|cp甄选",
       "server": "82.110.49.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
@@ -73,8 +60,21 @@
     },
     {
       "type": "vmess",
+      "tag": "🇹🇭 泰国 04|cp甄选",
+      "server": "82.110.49.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
       "tag": "🇹🇭 泰国 05|cp甄选",
-      "server": "82.110.49.15",
+      "server": "82.110.49.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -96,12 +96,26 @@
         "server_name": "www.ubuntu.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
           "public_key": "TIr-8ozyw0MyUFRLDa24E7suZGRpATO3wLyHcH-avEw",
           "short_id": "4cb9141a44121f49"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇹🇭 泰国 07|cp甄选",
+      "server": "aisplay.ais.co.th",
+      "server_port": 80,
+      "uuid": "1c5c61e1-af38-4424-a445-fe0f607de15c",
+      "transport": {
+        "type": "ws",
+        "path": "/put",
+        "headers": {
+          "Host": "ds6fb3q8fg3nh.cloudfront.net"
         }
       }
     },
@@ -115,7 +129,8 @@
         "🇹🇭 泰国 03|cp甄选",
         "🇹🇭 泰国 04|cp甄选",
         "🇹🇭 泰国 05|cp甄选",
-        "🇹🇭 泰国 06|cp甄选"
+        "🇹🇭 泰国 06|cp甄选",
+        "🇹🇭 泰国 07|cp甄选"
       ]
     },
     {
@@ -127,7 +142,8 @@
         "🇹🇭 泰国 03|cp甄选",
         "🇹🇭 泰国 04|cp甄选",
         "🇹🇭 泰国 05|cp甄选",
-        "🇹🇭 泰国 06|cp甄选"
+        "🇹🇭 泰国 06|cp甄选",
+        "🇹🇭 泰国 07|cp甄选"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

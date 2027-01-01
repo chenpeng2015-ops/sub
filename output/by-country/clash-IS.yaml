@@ -12,7 +12,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇸 冰岛 02|cp甄选
-  server: 158.173.199.16
+  server: 158.173.199.7
   port: 52014
   udp: true
   type: vless
@@ -25,7 +25,7 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇮🇸 冰岛 03|cp甄选
-  server: 158.173.199.17
+  server: 158.173.199.8
   port: 1270
   udp: true
   type: vmess
@@ -36,7 +36,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇮🇸 冰岛 04|cp甄选
-  server: 158.173.199.8
+  server: 158.173.199.17
   port: 1270
   udp: true
   type: vmess
