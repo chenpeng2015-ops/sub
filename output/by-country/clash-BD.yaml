@@ -23,17 +23,6 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇧🇩 孟加拉 03|cp甄选
-  server: 155.117.215.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇧🇩 孟加拉 04|cp甄选
   server: 155.117.215.8
   port: 1270
   udp: true
@@ -52,7 +41,6 @@ proxy-groups:
   - 🇧🇩 孟加拉 01|cp甄选
   - 🇧🇩 孟加拉 02|cp甄选
   - 🇧🇩 孟加拉 03|cp甄选
-  - 🇧🇩 孟加拉 04|cp甄选
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -61,6 +49,5 @@ proxy-groups:
   - 🇧🇩 孟加拉 01|cp甄选
   - 🇧🇩 孟加拉 02|cp甄选
   - 🇧🇩 孟加拉 03|cp甄选
-  - 🇧🇩 孟加拉 04|cp甄选
 rules:
 - MATCH,PROXIES
